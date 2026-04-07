@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="BilimScore">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="55%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="32" fill="url(#bg)" />
+  <path d="M36 28h28c18 0 30 10 30 24 0 10-6 17-15 20 12 3 19 11 19 23 0 17-13 29-34 29H36V28zm18 17v19h9c9 0 14-3 14-10 0-6-5-9-14-9h-9zm0 35v27h12c10 0 15-4 15-13 0-9-5-14-15-14H54z" fill="#fff"/>
+</svg>

@@ -1,0 +1,1127 @@
+[
+  {
+    "id": "sat_1",
+    "exam": "sat",
+    "topic": "Evidence",
+    "difficulty": "hard",
+    "question": "Which choice best supports the claim?",
+    "options": [
+      { "id": "a", "text": "A general opinion" },
+      { "id": "b", "text": "A specific quote from the text" },
+      { "id": "c", "text": "A vague idea" },
+      { "id": "d", "text": "An unrelated example" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Direct evidence is strongest."
+  },
+  {
+    "id": "sat_2",
+    "exam": "sat",
+    "topic": "Transitions",
+    "difficulty": "medium",
+    "question": "The experiment failed. ___, the researchers repeated it.",
+    "options": [
+      { "id": "a", "text": "However" },
+      { "id": "b", "text": "Therefore" },
+      { "id": "c", "text": "Similarly" },
+      { "id": "d", "text": "For example" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Therefore shows result."
+  },
+  {
+    "id": "sat_3",
+    "exam": "sat",
+    "topic": "Vocabulary",
+    "difficulty": "hard",
+    "question": "In context, 'yield' most nearly means:",
+    "options": [
+      { "id": "a", "text": "Refuse" },
+      { "id": "b", "text": "Produce" },
+      { "id": "c", "text": "Destroy" },
+      { "id": "d", "text": "Hide" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Yield = produce."
+  },
+  {
+    "id": "sat_4",
+    "exam": "sat",
+    "topic": "Rhetoric",
+    "difficulty": "hard",
+    "question": "Why would an author include an example?",
+    "options": [
+      { "id": "a", "text": "To confuse reader" },
+      { "id": "b", "text": "To support argument" },
+      { "id": "c", "text": "To change topic" },
+      { "id": "d", "text": "To shorten text" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Examples strengthen arguments."
+  },
+  {
+    "id": "sat_5",
+    "exam": "sat",
+    "topic": "Structure",
+    "difficulty": "medium",
+    "question": "Where should the main idea appear?",
+    "options": [
+      { "id": "a", "text": "Beginning" },
+      { "id": "b", "text": "End only" },
+      { "id": "c", "text": "Middle only" },
+      { "id": "d", "text": "Anywhere randomly" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Main idea usually at beginning."
+  },
+  {
+    "id": "sat_6",
+    "exam": "sat",
+    "topic": "Evidence",
+    "difficulty": "hard",
+    "question": "Best evidence must be:",
+    "options": [
+      { "id": "a", "text": "Long" },
+      { "id": "b", "text": "Precise" },
+      { "id": "c", "text": "Emotional" },
+      { "id": "d", "text": "Complex" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Precision is key."
+  },
+  {
+    "id": "sat_7",
+    "exam": "sat",
+    "topic": "Transitions",
+    "difficulty": "medium",
+    "question": "Choose contrast transition:",
+    "options": [
+      { "id": "a", "text": "However" },
+      { "id": "b", "text": "Therefore" },
+      { "id": "c", "text": "Also" },
+      { "id": "d", "text": "Because" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "However shows contrast."
+  },
+  {
+    "id": "sat_8",
+    "exam": "sat",
+    "topic": "Vocabulary",
+    "difficulty": "hard",
+    "question": "Which is most concise?",
+    "options": [
+      { "id": "a", "text": "Due to the fact that" },
+      { "id": "b", "text": "Because" },
+      { "id": "c", "text": "In light of the fact that" },
+      { "id": "d", "text": "On account of" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Concise = shortest."
+  },
+  {
+    "id": "sat_9",
+    "exam": "sat",
+    "topic": "Rhetoric",
+    "difficulty": "hard",
+    "question": "Removing repetition improves:",
+    "options": [
+      { "id": "a", "text": "Length" },
+      { "id": "b", "text": "Clarity" },
+      { "id": "c", "text": "Confusion" },
+      { "id": "d", "text": "Complexity" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Less repetition = clarity."
+  },
+  {
+    "id": "sat_10",
+    "exam": "sat",
+    "topic": "Structure",
+    "difficulty": "medium",
+    "question": "Paragraph should focus on:",
+    "options": [
+      { "id": "a", "text": "One idea" },
+      { "id": "b", "text": "Many ideas" },
+      { "id": "c", "text": "Random points" },
+      { "id": "d", "text": "Examples only" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "One paragraph = one idea."
+  },
+  {
+    "id": "sat_11",
+    "exam": "sat",
+    "topic": "Vocabulary",
+    "difficulty": "hard",
+    "question": "In context, 'mitigate' means:",
+    "options": [
+      { "id": "a", "text": "Increase" },
+      { "id": "b", "text": "Reduce" },
+      { "id": "c", "text": "Ignore" },
+      { "id": "d", "text": "Destroy" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Mitigate = reduce."
+  },
+  {
+    "id": "sat_12",
+    "exam": "sat",
+    "topic": "Evidence",
+    "difficulty": "hard",
+    "question": "Best answer must be:",
+    "options": [
+      { "id": "a", "text": "Emotional" },
+      { "id": "b", "text": "Text-based" },
+      { "id": "c", "text": "Opinionated" },
+      { "id": "d", "text": "Long" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "SAT = text-based."
+  },
+  {
+    "id": "sat_13",
+    "exam": "sat",
+    "topic": "Transitions",
+    "difficulty": "medium",
+    "question": "Choose cause transition:",
+    "options": [
+      { "id": "a", "text": "Because" },
+      { "id": "b", "text": "However" },
+      { "id": "c", "text": "Instead" },
+      { "id": "d", "text": "Meanwhile" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Because shows cause."
+  },
+  {
+    "id": "sat_14",
+    "exam": "sat",
+    "topic": "Rhetoric",
+    "difficulty": "hard",
+    "question": "Why use formal tone?",
+    "options": [
+      { "id": "a", "text": "To be unclear" },
+      { "id": "b", "text": "To sound professional" },
+      { "id": "c", "text": "To confuse" },
+      { "id": "d", "text": "To shorten text" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Formal = professional."
+  },
+  {
+    "id": "sat_15",
+    "exam": "sat",
+    "topic": "Vocabulary",
+    "difficulty": "hard",
+    "question": "In context, 'facilitate' means:",
+    "options": [
+      { "id": "a", "text": "Make easier" },
+      { "id": "b", "text": "Stop" },
+      { "id": "c", "text": "Hide" },
+      { "id": "d", "text": "Destroy" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Facilitate = make easier."
+  },
+  {
+    "id": "sat_16",
+    "exam": "sat",
+    "topic": "Structure",
+    "difficulty": "medium",
+    "question": "Logical flow means:",
+    "options": [
+      { "id": "a", "text": "Random ideas" },
+      { "id": "b", "text": "Clear order" },
+      { "id": "c", "text": "No structure" },
+      { "id": "d", "text": "Short text" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Logical = clear order."
+  },
+  {
+    "id": "sat_17",
+    "exam": "sat",
+    "topic": "Evidence",
+    "difficulty": "hard",
+    "question": "Strong answer must:",
+    "options": [
+      { "id": "a", "text": "Guess" },
+      { "id": "b", "text": "Match passage exactly" },
+      { "id": "c", "text": "Be longest" },
+      { "id": "d", "text": "Be emotional" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Exact match needed."
+  },
+  {
+    "id": "sat_18",
+    "exam": "sat",
+    "topic": "Vocabulary",
+    "difficulty": "hard",
+    "question": "In context, 'justify' means:",
+    "options": [
+      { "id": "a", "text": "Explain reason" },
+      { "id": "b", "text": "Hide" },
+      { "id": "c", "text": "Ignore" },
+      { "id": "d", "text": "Destroy" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Justify = explain."
+  },
+  {
+    "id": "sat_19",
+    "exam": "sat",
+    "topic": "Transitions",
+    "difficulty": "medium",
+    "question": "Choose result transition:",
+    "options": [
+      { "id": "a", "text": "Therefore" },
+      { "id": "b", "text": "However" },
+      { "id": "c", "text": "Although" },
+      { "id": "d", "text": "Instead" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Therefore = result."
+  },
+  {
+    "id": "sat_20",
+    "exam": "sat",
+    "topic": "Rhetoric",
+    "difficulty": "hard",
+    "question": "Why add comparison?",
+    "options": [
+      { "id": "a", "text": "To confuse" },
+      { "id": "b", "text": "To clarify idea" },
+      { "id": "c", "text": "To shorten text" },
+      { "id": "d", "text": "To end text" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Comparison clarifies."
+  },
+  {
+    "id": "sat_21",
+    "exam": "sat",
+    "topic": "Vocabulary",
+    "difficulty": "hard",
+    "question": "In context, 'assert' means:",
+    "options": [
+      { "id": "a", "text": "Claim strongly" },
+      { "id": "b", "text": "Hide" },
+      { "id": "c", "text": "Reduce" },
+      { "id": "d", "text": "Ignore" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Assert = claim."
+  },
+  {
+    "id": "sat_22",
+    "exam": "sat",
+    "topic": "Structure",
+    "difficulty": "medium",
+    "question": "Conclusion should:",
+    "options": [
+      { "id": "a", "text": "Add new idea" },
+      { "id": "b", "text": "Summarize" },
+      { "id": "c", "text": "Repeat examples" },
+      { "id": "d", "text": "Be random" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Conclusion summarizes."
+  },
+  {
+    "id": "sat_23",
+    "exam": "sat",
+    "topic": "Evidence",
+    "difficulty": "hard",
+    "question": "Wrong answers often:",
+    "options": [
+      { "id": "a", "text": "Are precise" },
+      { "id": "b", "text": "Distort meaning" },
+      { "id": "c", "text": "Match exactly" },
+      { "id": "d", "text": "Are simple" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Trap answers distort."
+  },
+  {
+    "id": "sat_24",
+    "exam": "sat",
+    "topic": "Vocabulary",
+    "difficulty": "hard",
+    "question": "In context, 'derive' means:",
+    "options": [
+      { "id": "a", "text": "Obtain" },
+      { "id": "b", "text": "Lose" },
+      { "id": "c", "text": "Hide" },
+      { "id": "d", "text": "Break" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Derive = obtain."
+  },
+  {
+    "id": "sat_25",
+    "exam": "sat",
+    "topic": "Rhetoric",
+    "difficulty": "hard",
+    "question": "Strong argument must be:",
+    "options": [
+      { "id": "a", "text": "Emotional only" },
+      { "id": "b", "text": "Logical and supported" },
+      { "id": "c", "text": "Short" },
+      { "id": "d", "text": "Random" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Logic + evidence = strong argument."
+  },
+  {
+    "id": "sat_26",
+    "exam": "sat",
+    "topic": "Vocabulary",
+    "difficulty": "hard",
+    "question": "In context, 'undermine' most nearly means:",
+    "options": [
+      { "id": "a", "text": "Support" },
+      { "id": "b", "text": "Weaken" },
+      { "id": "c", "text": "Create" },
+      { "id": "d", "text": "Explain" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Undermine means weaken."
+  },
+  {
+    "id": "sat_27",
+    "exam": "sat",
+    "topic": "Evidence",
+    "difficulty": "hard",
+    "question": "Which evidence best supports a claim?",
+    "options": [
+      { "id": "a", "text": "Personal belief" },
+      { "id": "b", "text": "Textual proof" },
+      { "id": "c", "text": "Opinion" },
+      { "id": "d", "text": "Guess" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "SAT prefers textual evidence."
+  },
+  {
+    "id": "sat_28",
+    "exam": "sat",
+    "topic": "Transitions",
+    "difficulty": "medium",
+    "question": "The idea was simple. ___, it worked effectively.",
+    "options": [
+      { "id": "a", "text": "Nevertheless" },
+      { "id": "b", "text": "As a result" },
+      { "id": "c", "text": "Meanwhile" },
+      { "id": "d", "text": "Instead" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Result -> As a result."
+  },
+  {
+    "id": "sat_29",
+    "exam": "sat",
+    "topic": "Rhetoric",
+    "difficulty": "hard",
+    "question": "What is the purpose of a counterargument?",
+    "options": [
+      { "id": "a", "text": "Support claim" },
+      { "id": "b", "text": "Oppose and strengthen argument" },
+      { "id": "c", "text": "Repeat idea" },
+      { "id": "d", "text": "Change topic" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Counterarguments strengthen argument."
+  },
+  {
+    "id": "sat_30",
+    "exam": "sat",
+    "topic": "Structure",
+    "difficulty": "medium",
+    "question": "A sentence introducing a topic should:",
+    "options": [
+      { "id": "a", "text": "Be unclear" },
+      { "id": "b", "text": "State main idea" },
+      { "id": "c", "text": "Be long" },
+      { "id": "d", "text": "Be random" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Topic sentence = main idea."
+  },
+  {
+    "id": "sat_31",
+    "exam": "sat",
+    "topic": "Vocabulary",
+    "difficulty": "hard",
+    "question": "In context, 'coherent' means:",
+    "options": [
+      { "id": "a", "text": "Logical" },
+      { "id": "b", "text": "Confusing" },
+      { "id": "c", "text": "Short" },
+      { "id": "d", "text": "Long" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Coherent = logical."
+  },
+  {
+    "id": "sat_32",
+    "exam": "sat",
+    "topic": "Evidence",
+    "difficulty": "hard",
+    "question": "Which answer is most reliable?",
+    "options": [
+      { "id": "a", "text": "Guess" },
+      { "id": "b", "text": "Text-based answer" },
+      { "id": "c", "text": "Opinion" },
+      { "id": "d", "text": "Long answer" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Evidence must be from text."
+  },
+  {
+    "id": "sat_33",
+    "exam": "sat",
+    "topic": "Transitions",
+    "difficulty": "medium",
+    "question": "Choose contrast:",
+    "options": [
+      { "id": "a", "text": "However" },
+      { "id": "b", "text": "Therefore" },
+      { "id": "c", "text": "Also" },
+      { "id": "d", "text": "Because" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "However = contrast."
+  },
+  {
+    "id": "sat_34",
+    "exam": "sat",
+    "topic": "Vocabulary",
+    "difficulty": "hard",
+    "question": "In context, 'eliminate' means:",
+    "options": [
+      { "id": "a", "text": "Remove" },
+      { "id": "b", "text": "Add" },
+      { "id": "c", "text": "Keep" },
+      { "id": "d", "text": "Build" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Eliminate = remove."
+  },
+  {
+    "id": "sat_35",
+    "exam": "sat",
+    "topic": "Rhetoric",
+    "difficulty": "hard",
+    "question": "Why use analogy?",
+    "options": [
+      { "id": "a", "text": "Confuse" },
+      { "id": "b", "text": "Explain idea" },
+      { "id": "c", "text": "Shorten text" },
+      { "id": "d", "text": "End text" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Analogy clarifies."
+  },
+  {
+    "id": "sat_36",
+    "exam": "sat",
+    "topic": "Structure",
+    "difficulty": "medium",
+    "question": "Paragraph unity means:",
+    "options": [
+      { "id": "a", "text": "One idea" },
+      { "id": "b", "text": "Many ideas" },
+      { "id": "c", "text": "No structure" },
+      { "id": "d", "text": "Random ideas" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Unity = one idea."
+  },
+  {
+    "id": "sat_37",
+    "exam": "sat",
+    "topic": "Vocabulary",
+    "difficulty": "hard",
+    "question": "In context, 'allocate' means:",
+    "options": [
+      { "id": "a", "text": "Distribute" },
+      { "id": "b", "text": "Destroy" },
+      { "id": "c", "text": "Hide" },
+      { "id": "d", "text": "Lose" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Allocate = distribute."
+  },
+  {
+    "id": "sat_38",
+    "exam": "sat",
+    "topic": "Evidence",
+    "difficulty": "hard",
+    "question": "Incorrect answers often:",
+    "options": [
+      { "id": "a", "text": "Match text" },
+      { "id": "b", "text": "Distort meaning" },
+      { "id": "c", "text": "Are clear" },
+      { "id": "d", "text": "Are precise" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Trap answers distort meaning."
+  },
+  {
+    "id": "sat_39",
+    "exam": "sat",
+    "topic": "Transitions",
+    "difficulty": "medium",
+    "question": "Choose addition:",
+    "options": [
+      { "id": "a", "text": "Furthermore" },
+      { "id": "b", "text": "However" },
+      { "id": "c", "text": "Instead" },
+      { "id": "d", "text": "Although" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Furthermore = addition."
+  },
+  {
+    "id": "sat_40",
+    "exam": "sat",
+    "topic": "Vocabulary",
+    "difficulty": "hard",
+    "question": "In context, 'retain' means:",
+    "options": [
+      { "id": "a", "text": "Keep" },
+      { "id": "b", "text": "Lose" },
+      { "id": "c", "text": "Break" },
+      { "id": "d", "text": "Hide" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Retain = keep."
+  },
+  {
+    "id": "sat_41",
+    "exam": "sat",
+    "topic": "Rhetoric",
+    "difficulty": "hard",
+    "question": "Strong conclusion must:",
+    "options": [
+      { "id": "a", "text": "Introduce new idea" },
+      { "id": "b", "text": "Summarize argument" },
+      { "id": "c", "text": "Add examples" },
+      { "id": "d", "text": "Repeat words only" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Conclusion summarizes."
+  },
+  {
+    "id": "sat_42",
+    "exam": "sat",
+    "topic": "Structure",
+    "difficulty": "medium",
+    "question": "Clear writing requires:",
+    "options": [
+      { "id": "a", "text": "Organization" },
+      { "id": "b", "text": "Random ideas" },
+      { "id": "c", "text": "Length" },
+      { "id": "d", "text": "Repetition" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Organization improves clarity."
+  },
+  {
+    "id": "sat_43",
+    "exam": "sat",
+    "topic": "Vocabulary",
+    "difficulty": "hard",
+    "question": "In context, 'justify' means:",
+    "options": [
+      { "id": "a", "text": "Explain" },
+      { "id": "b", "text": "Hide" },
+      { "id": "c", "text": "Break" },
+      { "id": "d", "text": "Stop" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Justify = explain."
+  },
+  {
+    "id": "sat_44",
+    "exam": "sat",
+    "topic": "Evidence",
+    "difficulty": "hard",
+    "question": "Best answer must be:",
+    "options": [
+      { "id": "a", "text": "Based on text" },
+      { "id": "b", "text": "Opinion" },
+      { "id": "c", "text": "Guess" },
+      { "id": "d", "text": "Long" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "SAT = text-based."
+  },
+  {
+    "id": "sat_45",
+    "exam": "sat",
+    "topic": "Transitions",
+    "difficulty": "medium",
+    "question": "Choose cause:",
+    "options": [
+      { "id": "a", "text": "Because" },
+      { "id": "b", "text": "However" },
+      { "id": "c", "text": "Instead" },
+      { "id": "d", "text": "Meanwhile" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Because = cause."
+  },
+  {
+    "id": "sat_46",
+    "exam": "sat",
+    "topic": "Vocabulary",
+    "difficulty": "hard",
+    "question": "In context, 'enhance' means:",
+    "options": [
+      { "id": "a", "text": "Improve" },
+      { "id": "b", "text": "Reduce" },
+      { "id": "c", "text": "Destroy" },
+      { "id": "d", "text": "Hide" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Enhance = improve."
+  },
+  {
+    "id": "sat_47",
+    "exam": "sat",
+    "topic": "Rhetoric",
+    "difficulty": "hard",
+    "question": "Why include evidence?",
+    "options": [
+      { "id": "a", "text": "Confuse" },
+      { "id": "b", "text": "Support argument" },
+      { "id": "c", "text": "End text" },
+      { "id": "d", "text": "Shorten" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Evidence supports argument."
+  },
+  {
+    "id": "sat_48",
+    "exam": "sat",
+    "topic": "Structure",
+    "difficulty": "medium",
+    "question": "Coherence means:",
+    "options": [
+      { "id": "a", "text": "Logical flow" },
+      { "id": "b", "text": "Length" },
+      { "id": "c", "text": "Random" },
+      { "id": "d", "text": "Repetition" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Coherence = logical flow."
+  },
+  {
+    "id": "sat_49",
+    "exam": "sat",
+    "topic": "Vocabulary",
+    "difficulty": "hard",
+    "question": "In context, 'derive' means:",
+    "options": [
+      { "id": "a", "text": "Obtain" },
+      { "id": "b", "text": "Lose" },
+      { "id": "c", "text": "Break" },
+      { "id": "d", "text": "Hide" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Derive = obtain."
+  },
+  {
+    "id": "sat_50",
+    "exam": "sat",
+    "topic": "Evidence",
+    "difficulty": "hard",
+    "question": "Correct answer must:",
+    "options": [
+      { "id": "a", "text": "Match passage exactly" },
+      { "id": "b", "text": "Be longest" },
+      { "id": "c", "text": "Be emotional" },
+      { "id": "d", "text": "Be random" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Exact match is key."
+  },
+  {
+    "id": "sat_51",
+    "exam": "sat",
+    "topic": "Vocabulary",
+    "difficulty": "hard",
+    "question": "In context, 'ambiguous' most nearly means:",
+    "options": [
+      { "id": "a", "text": "Clear" },
+      { "id": "b", "text": "Unclear" },
+      { "id": "c", "text": "Short" },
+      { "id": "d", "text": "Accurate" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Ambiguous = unclear."
+  },
+  {
+    "id": "sat_52",
+    "exam": "sat",
+    "topic": "Evidence",
+    "difficulty": "hard",
+    "question": "Which answer is a trap?",
+    "options": [
+      { "id": "a", "text": "Matches text exactly" },
+      { "id": "b", "text": "Twists meaning slightly" },
+      { "id": "c", "text": "Direct quote" },
+      { "id": "d", "text": "Precise detail" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Trap answers distort meaning."
+  },
+  {
+    "id": "sat_53",
+    "exam": "sat",
+    "topic": "Transitions",
+    "difficulty": "medium",
+    "question": "He studied hard. ___, he failed.",
+    "options": [
+      { "id": "a", "text": "Therefore" },
+      { "id": "b", "text": "However" },
+      { "id": "c", "text": "Also" },
+      { "id": "d", "text": "Because" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "However shows contrast."
+  },
+  {
+    "id": "sat_54",
+    "exam": "sat",
+    "topic": "Rhetoric",
+    "difficulty": "hard",
+    "question": "Why remove redundancy?",
+    "options": [
+      { "id": "a", "text": "Add length" },
+      { "id": "b", "text": "Improve clarity" },
+      { "id": "c", "text": "Confuse reader" },
+      { "id": "d", "text": "Change tone" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Less repetition = clearer writing."
+  },
+  {
+    "id": "sat_55",
+    "exam": "sat",
+    "topic": "Structure",
+    "difficulty": "medium",
+    "question": "Best order of ideas:",
+    "options": [
+      { "id": "a", "text": "Random" },
+      { "id": "b", "text": "Logical sequence" },
+      { "id": "c", "text": "Longest first" },
+      { "id": "d", "text": "Shortest first" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Logical flow is key."
+  },
+  {
+    "id": "sat_56",
+    "exam": "sat",
+    "topic": "Vocabulary",
+    "difficulty": "hard",
+    "question": "In context, 'convey' means:",
+    "options": [
+      { "id": "a", "text": "Communicate" },
+      { "id": "b", "text": "Hide" },
+      { "id": "c", "text": "Stop" },
+      { "id": "d", "text": "Break" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Convey = communicate."
+  },
+  {
+    "id": "sat_57",
+    "exam": "sat",
+    "topic": "Evidence",
+    "difficulty": "hard",
+    "question": "Strong answer must avoid:",
+    "options": [
+      { "id": "a", "text": "Exact match" },
+      { "id": "b", "text": "Extreme wording" },
+      { "id": "c", "text": "Text reference" },
+      { "id": "d", "text": "Details" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Extreme words often wrong."
+  },
+  {
+    "id": "sat_58",
+    "exam": "sat",
+    "topic": "Transitions",
+    "difficulty": "medium",
+    "question": "Choose contrast:",
+    "options": [
+      { "id": "a", "text": "Although" },
+      { "id": "b", "text": "Therefore" },
+      { "id": "c", "text": "Also" },
+      { "id": "d", "text": "Because" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Although = contrast."
+  },
+  {
+    "id": "sat_59",
+    "exam": "sat",
+    "topic": "Vocabulary",
+    "difficulty": "hard",
+    "question": "In context, 'subsequent' means:",
+    "options": [
+      { "id": "a", "text": "Later" },
+      { "id": "b", "text": "Before" },
+      { "id": "c", "text": "Small" },
+      { "id": "d", "text": "Clear" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Subsequent = later."
+  },
+  {
+    "id": "sat_60",
+    "exam": "sat",
+    "topic": "Rhetoric",
+    "difficulty": "hard",
+    "question": "Best tone for academic writing:",
+    "options": [
+      { "id": "a", "text": "Formal" },
+      { "id": "b", "text": "Casual" },
+      { "id": "c", "text": "Slang" },
+      { "id": "d", "text": "Emotional" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Academic = formal tone."
+  },
+  {
+    "id": "sat_61",
+    "exam": "sat",
+    "topic": "Structure",
+    "difficulty": "medium",
+    "question": "Topic sentence should:",
+    "options": [
+      { "id": "a", "text": "Be unclear" },
+      { "id": "b", "text": "State main idea" },
+      { "id": "c", "text": "Be long only" },
+      { "id": "d", "text": "Be random" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Topic sentence = main idea."
+  },
+  {
+    "id": "sat_62",
+    "exam": "sat",
+    "topic": "Vocabulary",
+    "difficulty": "hard",
+    "question": "In context, 'enhance' means:",
+    "options": [
+      { "id": "a", "text": "Improve" },
+      { "id": "b", "text": "Reduce" },
+      { "id": "c", "text": "Hide" },
+      { "id": "d", "text": "Break" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Enhance = improve."
+  },
+  {
+    "id": "sat_63",
+    "exam": "sat",
+    "topic": "Evidence",
+    "difficulty": "hard",
+    "question": "Correct answer must:",
+    "options": [
+      { "id": "a", "text": "Be opinion" },
+      { "id": "b", "text": "Be supported by text" },
+      { "id": "c", "text": "Be longest" },
+      { "id": "d", "text": "Be guess" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "SAT = text support."
+  },
+  {
+    "id": "sat_64",
+    "exam": "sat",
+    "topic": "Transitions",
+    "difficulty": "medium",
+    "question": "Choose result:",
+    "options": [
+      { "id": "a", "text": "Therefore" },
+      { "id": "b", "text": "However" },
+      { "id": "c", "text": "Although" },
+      { "id": "d", "text": "Instead" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Therefore = result."
+  },
+  {
+    "id": "sat_65",
+    "exam": "sat",
+    "topic": "Vocabulary",
+    "difficulty": "hard",
+    "question": "In context, 'retain' means:",
+    "options": [
+      { "id": "a", "text": "Keep" },
+      { "id": "b", "text": "Lose" },
+      { "id": "c", "text": "Break" },
+      { "id": "d", "text": "Hide" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Retain = keep."
+  },
+  {
+    "id": "sat_66",
+    "exam": "sat",
+    "topic": "Rhetoric",
+    "difficulty": "hard",
+    "question": "Strong argument requires:",
+    "options": [
+      { "id": "a", "text": "Opinion only" },
+      { "id": "b", "text": "Logic + evidence" },
+      { "id": "c", "text": "Length" },
+      { "id": "d", "text": "Emotion only" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Logic + evidence."
+  },
+  {
+    "id": "sat_67",
+    "exam": "sat",
+    "topic": "Structure",
+    "difficulty": "medium",
+    "question": "Coherence means:",
+    "options": [
+      { "id": "a", "text": "Logical flow" },
+      { "id": "b", "text": "Random ideas" },
+      { "id": "c", "text": "Length" },
+      { "id": "d", "text": "Repetition" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Coherence = flow."
+  },
+  {
+    "id": "sat_68",
+    "exam": "sat",
+    "topic": "Vocabulary",
+    "difficulty": "hard",
+    "question": "In context, 'derive' means:",
+    "options": [
+      { "id": "a", "text": "Obtain" },
+      { "id": "b", "text": "Lose" },
+      { "id": "c", "text": "Break" },
+      { "id": "d", "text": "Hide" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Derive = obtain."
+  },
+  {
+    "id": "sat_69",
+    "exam": "sat",
+    "topic": "Evidence",
+    "difficulty": "hard",
+    "question": "Trap answers usually:",
+    "options": [
+      { "id": "a", "text": "Match text" },
+      { "id": "b", "text": "Distort meaning" },
+      { "id": "c", "text": "Are clear" },
+      { "id": "d", "text": "Are precise" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Trap = distortion."
+  },
+  {
+    "id": "sat_70",
+    "exam": "sat",
+    "topic": "Transitions",
+    "difficulty": "medium",
+    "question": "Choose addition:",
+    "options": [
+      { "id": "a", "text": "Furthermore" },
+      { "id": "b", "text": "However" },
+      { "id": "c", "text": "Instead" },
+      { "id": "d", "text": "Although" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Addition."
+  },
+  {
+    "id": "sat_71",
+    "exam": "sat",
+    "topic": "Vocabulary",
+    "difficulty": "hard",
+    "question": "In context, 'assert' means:",
+    "options": [
+      { "id": "a", "text": "Claim strongly" },
+      { "id": "b", "text": "Hide" },
+      { "id": "c", "text": "Break" },
+      { "id": "d", "text": "Ignore" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Assert = claim."
+  },
+  {
+    "id": "sat_72",
+    "exam": "sat",
+    "topic": "Rhetoric",
+    "difficulty": "hard",
+    "question": "Why include statistics?",
+    "options": [
+      { "id": "a", "text": "Confuse" },
+      { "id": "b", "text": "Increase credibility" },
+      { "id": "c", "text": "Shorten" },
+      { "id": "d", "text": "Change topic" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Stats = credibility."
+  },
+  {
+    "id": "sat_73",
+    "exam": "sat",
+    "topic": "Structure",
+    "difficulty": "medium",
+    "question": "Conclusion should:",
+    "options": [
+      { "id": "a", "text": "Add new idea" },
+      { "id": "b", "text": "Summarize" },
+      { "id": "c", "text": "Repeat randomly" },
+      { "id": "d", "text": "Be unclear" }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Conclusion summarizes."
+  },
+  {
+    "id": "sat_74",
+    "exam": "sat",
+    "topic": "Vocabulary",
+    "difficulty": "hard",
+    "question": "In context, 'facilitate' means:",
+    "options": [
+      { "id": "a", "text": "Make easier" },
+      { "id": "b", "text": "Stop" },
+      { "id": "c", "text": "Break" },
+      { "id": "d", "text": "Hide" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Facilitate = ease."
+  },
+  {
+    "id": "sat_75",
+    "exam": "sat",
+    "topic": "Evidence",
+    "difficulty": "hard",
+    "question": "Best answer must:",
+    "options": [
+      { "id": "a", "text": "Match text exactly" },
+      { "id": "b", "text": "Be emotional" },
+      { "id": "c", "text": "Be long" },
+      { "id": "d", "text": "Be guess" }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Exact match = correct."
+  }
+]

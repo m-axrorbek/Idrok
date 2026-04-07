@@ -1,0 +1,1487 @@
+[
+    {
+        "id":  "cefr_1",
+        "exam":  "cefr",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose the correct form: She ___ to work every day.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "go"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "goes"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "going"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "gone"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Present simple -\u003e goes."
+    },
+    {
+        "id":  "cefr_2",
+        "exam":  "cefr",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027difficult\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Hard"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Easy"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Clear"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Fast"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Difficult = hard."
+    },
+    {
+        "id":  "cefr_3",
+        "exam":  "cefr",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose correct: If I ___ more time, I would study.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "have"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "had"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "having"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "will have"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Second conditional."
+    },
+    {
+        "id":  "cefr_4",
+        "exam":  "cefr",
+        "topic":  "Reading",
+        "difficulty":  "medium",
+        "question":  "If a text says \u0027rapid growth\u0027, it means:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Slow increase"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Fast increase"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "No change"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Decrease"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Rapid = fast."
+    },
+    {
+        "id":  "cefr_5",
+        "exam":  "cefr",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If someone hesitates, they:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Are confident"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Are unsure"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Are happy"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Are angry"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Hesitate = unsure."
+    },
+    {
+        "id":  "cefr_6",
+        "exam":  "cefr",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose meaning of \u0027improve\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Enhance"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Break"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Stop"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Lose"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Improve = enhance."
+    },
+    {
+        "id":  "cefr_7",
+        "exam":  "cefr",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose correct: They ___ finished homework.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "has"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "have"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "is"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "are"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "They -\u003e have."
+    },
+    {
+        "id":  "cefr_8",
+        "exam":  "cefr",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose antonym of \u0027increase\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Decrease"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Grow"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Rise"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Expand"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Opposite of increase = decrease."
+    },
+    {
+        "id":  "cefr_9",
+        "exam":  "cefr",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose correct: She ___ reading now.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "is"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "are"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "am"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "be"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "She -\u003e is."
+    },
+    {
+        "id":  "cefr_10",
+        "exam":  "cefr",
+        "topic":  "Reading",
+        "difficulty":  "medium",
+        "question":  "Main idea of text means:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Central point"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Example"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Ending"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Title only"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Main idea = central point."
+    },
+    {
+        "id":  "cefr_26",
+        "exam":  "cefr",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027quick\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Fast"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Slow"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Late"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Weak"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Quick = fast."
+    },
+    {
+        "id":  "cefr_27",
+        "exam":  "cefr",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose correct: I ___ him yesterday.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "see"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "saw"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "seen"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "seeing"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Past simple -\u003e saw."
+    },
+    {
+        "id":  "cefr_28",
+        "exam":  "cefr",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If someone smiles, they are likely:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Happy"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Angry"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Sad"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Tired"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Smile = happiness."
+    },
+    {
+        "id":  "cefr_29",
+        "exam":  "cefr",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose meaning of \u0027challenge\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Difficulty"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Easy task"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Nothing"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Answer"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Challenge = difficulty."
+    },
+    {
+        "id":  "cefr_30",
+        "exam":  "cefr",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose correct: If I ___ rich, I would travel.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "am"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "were"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "was"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "be"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Second conditional uses \u0027were\u0027."
+    },
+    {
+        "id":  "cefr_31",
+        "exam":  "cefr",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027important\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Significant"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Small"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Weak"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Short"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Important = significant."
+    },
+    {
+        "id":  "cefr_32",
+        "exam":  "cefr",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose correct: They ___ playing football.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "is"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "are"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "am"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "be"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "They -\u003e are."
+    },
+    {
+        "id":  "cefr_33",
+        "exam":  "cefr",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If someone is confused, they:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Understand clearly"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Do not understand"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Are happy"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Are fast"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Confused = not understanding."
+    },
+    {
+        "id":  "cefr_34",
+        "exam":  "cefr",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose antonym of \u0027strong\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Weak"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Powerful"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Fast"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Hard"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Opposite of strong = weak."
+    },
+    {
+        "id":  "cefr_35",
+        "exam":  "cefr",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose correct: She ___ already left.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "has"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "have"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "had"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "is"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Present perfect."
+    },
+    {
+        "id":  "cefr_36",
+        "exam":  "cefr",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027begin\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Start"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "End"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Stop"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Close"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Begin = start."
+    },
+    {
+        "id":  "cefr_37",
+        "exam":  "cefr",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose correct: He ___ to school yesterday.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "go"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "went"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "gone"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "going"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Past simple -\u003e went."
+    },
+    {
+        "id":  "cefr_38",
+        "exam":  "cefr",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If someone is confident, they:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Are unsure"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Are certain"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Are tired"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Are confused"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Confidence = certainty."
+    },
+    {
+        "id":  "cefr_39",
+        "exam":  "cefr",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose meaning of \u0027increase\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Grow"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Stop"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Break"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Lose"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Increase = grow."
+    },
+    {
+        "id":  "cefr_40",
+        "exam":  "cefr",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose correct: They ___ watching TV now.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "is"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "are"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "am"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "be"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "They -\u003e are."
+    },
+    {
+        "id":  "cefr_41",
+        "exam":  "cefr",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027reduce\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Decrease"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Grow"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Expand"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Rise"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Reduce = decrease."
+    },
+    {
+        "id":  "cefr_42",
+        "exam":  "cefr",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose correct: If I ___ more money, I would buy it.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "have"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "had"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "having"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "will have"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Second conditional."
+    },
+    {
+        "id":  "cefr_43",
+        "exam":  "cefr",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If someone is bored, they:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Are interested"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Feel uninterested"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Are excited"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Are happy"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Bored = uninterested."
+    },
+    {
+        "id":  "cefr_44",
+        "exam":  "cefr",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose antonym of \u0027fast\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Slow"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Quick"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Rapid"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Speedy"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Fast opposite = slow."
+    },
+    {
+        "id":  "cefr_45",
+        "exam":  "cefr",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose correct: She ___ finished her work.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "has"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "have"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "had"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "is"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Present perfect -\u003e has."
+    },
+    {
+        "id":  "cefr_46",
+        "exam":  "cefr",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027smart\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Intelligent"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Slow"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Weak"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Lazy"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Smart = intelligent."
+    },
+    {
+        "id":  "cefr_47",
+        "exam":  "cefr",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose correct: We ___ going to the park.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "is"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "are"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "am"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "be"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "We -\u003e are."
+    },
+    {
+        "id":  "cefr_48",
+        "exam":  "cefr",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If someone is angry, they:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Are calm"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Feel upset"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Are happy"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Are relaxed"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Angry = upset."
+    },
+    {
+        "id":  "cefr_49",
+        "exam":  "cefr",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose meaning of \u0027finish\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "End"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Start"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Open"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Begin"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Finish = end."
+    },
+    {
+        "id":  "cefr_50",
+        "exam":  "cefr",
+        "topic":  "Structure",
+        "difficulty":  "medium",
+        "question":  "A good paragraph should:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Be logical"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Be random"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Have no idea"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Be unclear"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Logical structure is key."
+    },
+    {
+        "id":  "cefr_51",
+        "exam":  "cefr",
+        "topic":  "Vocabulary",
+        "difficulty":  "hard",
+        "question":  "In context, \u0027achieve\u0027 most nearly means:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Reach a goal"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Lose"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Avoid"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Hide"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Achieve = reach a goal."
+    },
+    {
+        "id":  "cefr_52",
+        "exam":  "cefr",
+        "topic":  "Grammar",
+        "difficulty":  "hard",
+        "question":  "Choose correct: Hardly ___ arrived when it started raining.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "I had"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "had I"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "I have"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "have I"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Inversion after \u0027hardly\u0027."
+    },
+    {
+        "id":  "cefr_53",
+        "exam":  "cefr",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If a person is optimistic, they:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Expect good results"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Expect bad results"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Are confused"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Are tired"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Optimistic = positive expectation."
+    },
+    {
+        "id":  "cefr_54",
+        "exam":  "cefr",
+        "topic":  "Vocabulary",
+        "difficulty":  "hard",
+        "question":  "Choose synonym of \u0027decline\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Decrease"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Increase"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Grow"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Expand"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Decline = decrease."
+    },
+    {
+        "id":  "cefr_55",
+        "exam":  "cefr",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose correct: She suggested ___ earlier.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "leave"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "to leave"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "leaving"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "left"
+                        }
+                    ],
+        "correctAnswer":  "c",
+        "explanation":  "Suggest + gerund."
+    },
+    {
+        "id":  "cefr_56",
+        "exam":  "cefr",
+        "topic":  "Vocabulary",
+        "difficulty":  "hard",
+        "question":  "In context, \u0027maintain\u0027 means:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Keep"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Break"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Destroy"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Lose"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Maintain = keep."
+    },
+    {
+        "id":  "cefr_57",
+        "exam":  "cefr",
+        "topic":  "Grammar",
+        "difficulty":  "hard",
+        "question":  "Choose correct: Not only ___ late, but he also forgot his notes.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "he was"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "was he"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "he is"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "is he"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Inversion after \u0027not only\u0027."
+    },
+    {
+        "id":  "cefr_58",
+        "exam":  "cefr",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If someone is reliable, they:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Can be trusted"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Are lazy"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Are weak"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Are confused"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Reliable = trustworthy."
+    },
+    {
+        "id":  "cefr_59",
+        "exam":  "cefr",
+        "topic":  "Vocabulary",
+        "difficulty":  "hard",
+        "question":  "Choose synonym of \u0027significant\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Important"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Small"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Weak"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Minor"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Significant = important."
+    },
+    {
+        "id":  "cefr_60",
+        "exam":  "cefr",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose correct: I wish I ___ more time.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "have"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "had"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "will have"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "having"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Wish -\u003e past form."
+    },
+    {
+        "id":  "cefr_61",
+        "exam":  "cefr",
+        "topic":  "Vocabulary",
+        "difficulty":  "hard",
+        "question":  "In context, \u0027approximate\u0027 means:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Nearly correct"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Exact"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Wrong"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Clear"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Approximate = nearly."
+    },
+    {
+        "id":  "cefr_62",
+        "exam":  "cefr",
+        "topic":  "Grammar",
+        "difficulty":  "hard",
+        "question":  "Choose correct: Had I known, I ___ helped you.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "will"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "would have"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "would"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "have"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Third conditional."
+    },
+    {
+        "id":  "cefr_63",
+        "exam":  "cefr",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If someone is exhausted, they:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Very tired"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Very active"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Very happy"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Very calm"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Exhausted = very tired."
+    },
+    {
+        "id":  "cefr_64",
+        "exam":  "cefr",
+        "topic":  "Vocabulary",
+        "difficulty":  "hard",
+        "question":  "Choose synonym of \u0027require\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Need"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Avoid"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Lose"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Hide"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Require = need."
+    },
+    {
+        "id":  "cefr_65",
+        "exam":  "cefr",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose correct: He made me ___ the task again.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "do"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "to do"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "doing"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "did"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Make + base verb."
+    },
+    {
+        "id":  "cefr_66",
+        "exam":  "cefr",
+        "topic":  "Vocabulary",
+        "difficulty":  "hard",
+        "question":  "In context, \u0027consequence\u0027 means:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Result"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Reason"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Cause"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Idea"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Consequence = result."
+    },
+    {
+        "id":  "cefr_67",
+        "exam":  "cefr",
+        "topic":  "Grammar",
+        "difficulty":  "hard",
+        "question":  "Choose correct: Rarely ___ such a beautiful place.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "I have seen"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "have I seen"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "I saw"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "I see"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Inversion with \u0027rarely\u0027."
+    },
+    {
+        "id":  "cefr_68",
+        "exam":  "cefr",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If someone is cautious, they:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Are careful"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Are careless"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Are fast"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Are angry"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Cautious = careful."
+    },
+    {
+        "id":  "cefr_69",
+        "exam":  "cefr",
+        "topic":  "Vocabulary",
+        "difficulty":  "hard",
+        "question":  "Choose synonym of \u0027complex\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Complicated"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Simple"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Clear"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Easy"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Complex = complicated."
+    },
+    {
+        "id":  "cefr_70",
+        "exam":  "cefr",
+        "topic":  "Structure",
+        "difficulty":  "medium",
+        "question":  "A well-written text must:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Be logical and clear"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Be long only"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Be random"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Be unclear"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Clarity + logic = good writing."
+    }
+]

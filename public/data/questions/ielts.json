@@ -1,0 +1,2702 @@
+﻿[
+    {
+        "id":  "ielts_1",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose the closest meaning of \u0027decline\u0027 in an economic context.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Increase"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Decrease"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Predict"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Change"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Decline means a decrease in value or quantity."
+    },
+    {
+        "id":  "ielts_2",
+        "exam":  "ielts",
+        "topic":  "Skimming",
+        "difficulty":  "easy",
+        "question":  "Skimming is mainly used to:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Understand details"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Find grammar mistakes"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Get the general idea"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Translate text"
+                        }
+                    ],
+        "correctAnswer":  "c",
+        "explanation":  "Skimming helps to quickly understand the main idea."
+    },
+    {
+        "id":  "ielts_3",
+        "exam":  "ielts",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If an author describes a plan as \u0027ambitious\u0027, what is implied?",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Impossible"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Very easy"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Challenging but positive"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Irrelevant"
+                        }
+                    ],
+        "correctAnswer":  "c",
+        "explanation":  "Ambitious implies something difficult but achievable."
+    },
+    {
+        "id":  "ielts_4",
+        "exam":  "ielts",
+        "topic":  "Detail",
+        "difficulty":  "easy",
+        "question":  "Scanning is best used to:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Read everything carefully"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Find specific information quickly"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Understand tone"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Analyze grammar"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Scanning is used for finding specific details quickly."
+    },
+    {
+        "id":  "ielts_5",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose the best meaning of \u0027sustainable\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Temporary"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Maintainable long-term"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Expensive"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Weak"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Sustainable means able to continue long-term."
+    },
+    {
+        "id":  "ielts_6",
+        "exam":  "ielts",
+        "topic":  "Paraphrase",
+        "difficulty":  "medium",
+        "question":  "Which phrase best matches \u0027rapid growth\u0027?",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Slow increase"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Fast development"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Stable level"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Minimal change"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Rapid means fast."
+    },
+    {
+        "id":  "ielts_7",
+        "exam":  "ielts",
+        "topic":  "Reference",
+        "difficulty":  "medium",
+        "question":  "In \u0027This causes problems\u0027, \u0027This\u0027 refers to:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "A previous idea"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Future idea"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "A person"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Nothing"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Reference words point to previous ideas."
+    },
+    {
+        "id":  "ielts_8",
+        "exam":  "ielts",
+        "topic":  "Structure",
+        "difficulty":  "easy",
+        "question":  "A topic sentence usually:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Ends the paragraph"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Introduces main idea"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Adds examples only"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Lists references"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Topic sentence presents main idea."
+    },
+    {
+        "id":  "ielts_9",
+        "exam":  "ielts",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If research is described as \u0027limited\u0027, it means:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Perfect"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Incomplete"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Huge"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Copied"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Limited means not complete."
+    },
+    {
+        "id":  "ielts_10",
+        "exam":  "ielts",
+        "topic":  "Detail",
+        "difficulty":  "easy",
+        "question":  "NO MORE THAN TWO WORDS means:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Write paragraph"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Max two words"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Any length"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Three words minimum"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Instruction must be followed strictly."
+    },
+    {
+        "id":  "ielts_11",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose the closest meaning of \u0027substantial\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Small"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Significant"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Temporary"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Weak"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Substantial means large or important."
+    },
+    {
+        "id":  "ielts_12",
+        "exam":  "ielts",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If a report is \u0027controversial\u0027, it is:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Widely accepted"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Debated or disputed"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Very simple"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Ignored"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Controversial means causing disagreement."
+    },
+    {
+        "id":  "ielts_13",
+        "exam":  "ielts",
+        "topic":  "Detail",
+        "difficulty":  "easy",
+        "question":  "Scanning helps you locate:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Main idea"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Specific details"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Grammar rules"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Tone"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Scanning is used to find exact information quickly."
+    },
+    {
+        "id":  "ielts_14",
+        "exam":  "ielts",
+        "topic":  "Paraphrase",
+        "difficulty":  "medium",
+        "question":  "Which phrase matches \u0027a large number of\u0027?",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Few"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Many"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "None"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Rare"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Large number means many."
+    },
+    {
+        "id":  "ielts_15",
+        "exam":  "ielts",
+        "topic":  "Structure",
+        "difficulty":  "easy",
+        "question":  "A conclusion paragraph mainly:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Adds new ideas"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Summarizes key points"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Lists examples"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Gives references only"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Conclusion restates main ideas."
+    },
+    {
+        "id":  "ielts_16",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose the closest meaning of \u0027efficient\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Wasteful"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Productive"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Slow"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Confusing"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Efficient means working well without waste."
+    },
+    {
+        "id":  "ielts_17",
+        "exam":  "ielts",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If a trend is \u0027declining steadily\u0027, it is:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Increasing fast"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Decreasing gradually"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Unchanging"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Exploding"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Declining steadily means gradual decrease."
+    },
+    {
+        "id":  "ielts_18",
+        "exam":  "ielts",
+        "topic":  "Reference",
+        "difficulty":  "medium",
+        "question":  "In \u0027These results are surprising\u0027, \u0027These\u0027 refers to:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Previous findings"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Future predictions"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "The reader"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Unknown concept"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Reference words point to earlier ideas."
+    },
+    {
+        "id":  "ielts_19",
+        "exam":  "ielts",
+        "topic":  "Detail",
+        "difficulty":  "easy",
+        "question":  "Instructions in IELTS reading must be:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Ignored"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Followed carefully"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Guessed"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Translated only"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Instructions are critical for correct answers."
+    },
+    {
+        "id":  "ielts_20",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose the best meaning of \u0027accurate\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Precise"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Wrong"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Flexible"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Unclear"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Accurate means correct and precise."
+    },
+    {
+        "id":  "ielts_21",
+        "exam":  "ielts",
+        "topic":  "Paraphrase",
+        "difficulty":  "medium",
+        "question":  "Which matches \u0027due to\u0027?",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Because of"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Despite"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Instead of"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Before"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Due to means because of."
+    },
+    {
+        "id":  "ielts_22",
+        "exam":  "ielts",
+        "topic":  "Structure",
+        "difficulty":  "easy",
+        "question":  "A paragraph usually contains:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "One main idea"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Many unrelated ideas"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Only questions"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Only examples"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Paragraph focuses on one idea."
+    },
+    {
+        "id":  "ielts_23",
+        "exam":  "ielts",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If data is \u0027insufficient\u0027, it is:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Enough"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Not enough"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Perfect"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Clear"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Insufficient means not enough."
+    },
+    {
+        "id":  "ielts_24",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027beneficial\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Harmful"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Useful"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Weak"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Dangerous"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Beneficial means helpful."
+    },
+    {
+        "id":  "ielts_25",
+        "exam":  "ielts",
+        "topic":  "Detail",
+        "difficulty":  "easy",
+        "question":  "You should read questions before the passage to:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Save time"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Confuse yourself"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Skip reading"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Avoid answers"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Reading questions first improves efficiency."
+    },
+    {
+        "id":  "ielts_26",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose the closest meaning of \u0027inevitable\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Avoidable"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Certain to happen"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Unlikely"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Optional"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Inevitable means something that cannot be avoided."
+    },
+    {
+        "id":  "ielts_27",
+        "exam":  "ielts",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If an argument is described as \u0027flawed\u0027, it is:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Perfect"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Incorrect or weak"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Simple"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Clear"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Flawed means having mistakes or weaknesses."
+    },
+    {
+        "id":  "ielts_28",
+        "exam":  "ielts",
+        "topic":  "Paraphrase",
+        "difficulty":  "easy",
+        "question":  "Which matches \u0027in order to\u0027?",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "So that"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Despite"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Although"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Instead"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "\u0027In order to\u0027 expresses purpose."
+    },
+    {
+        "id":  "ielts_29",
+        "exam":  "ielts",
+        "topic":  "Structure",
+        "difficulty":  "easy",
+        "question":  "Supporting sentences in a paragraph:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Introduce topic"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Explain main idea"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "End essay"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Give title"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "They support and explain the topic sentence."
+    },
+    {
+        "id":  "ielts_30",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027increase\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Reduce"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Grow"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Stop"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Break"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Increase means grow."
+    },
+    {
+        "id":  "ielts_31",
+        "exam":  "ielts",
+        "topic":  "Detail",
+        "difficulty":  "easy",
+        "question":  "Keywords in questions help you:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Ignore text"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Find answers faster"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Translate"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Guess randomly"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Keywords guide you to correct location."
+    },
+    {
+        "id":  "ielts_32",
+        "exam":  "ielts",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If something is \u0027rare\u0027, it is:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Common"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Unusual"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Frequent"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Regular"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Rare means uncommon."
+    },
+    {
+        "id":  "ielts_33",
+        "exam":  "ielts",
+        "topic":  "Reference",
+        "difficulty":  "medium",
+        "question":  "In \u0027It causes pollution\u0027, \u0027It\u0027 refers to:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Previous subject"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Reader"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Future idea"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Unknown"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Pronouns refer back to earlier nouns."
+    },
+    {
+        "id":  "ielts_34",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose meaning of \u0027maintain\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Destroy"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Keep in good condition"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Forget"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Lose"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Maintain means keep."
+    },
+    {
+        "id":  "ielts_35",
+        "exam":  "ielts",
+        "topic":  "Structure",
+        "difficulty":  "easy",
+        "question":  "An essay introduction should:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Summarize everything"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Introduce topic"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Give references"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Add examples only"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Introduction presents topic."
+    },
+    {
+        "id":  "ielts_36",
+        "exam":  "ielts",
+        "topic":  "Paraphrase",
+        "difficulty":  "medium",
+        "question":  "Which matches \u0027a large amount of\u0027?",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Few"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "A lot of"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "None"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Little"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Large amount = a lot."
+    },
+    {
+        "id":  "ielts_37",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027reliable\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Uncertain"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Trustworthy"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Weak"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Temporary"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Reliable means dependable."
+    },
+    {
+        "id":  "ielts_38",
+        "exam":  "ielts",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If something is \u0027controversial\u0027, people:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Agree"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Disagree"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Ignore"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Forget"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Controversial means debated."
+    },
+    {
+        "id":  "ielts_39",
+        "exam":  "ielts",
+        "topic":  "Detail",
+        "difficulty":  "easy",
+        "question":  "Time management in IELTS is:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Not important"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Very important"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Optional"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Ignored"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Time is limited in IELTS."
+    },
+    {
+        "id":  "ielts_40",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose meaning of \u0027expand\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Shrink"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Grow larger"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Stop"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Break"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Expand means increase in size."
+    },
+    {
+        "id":  "ielts_41",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose the closest meaning of \u0027impact\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Effect"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Cause"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Reason"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Example"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Impact means effect or influence."
+    },
+    {
+        "id":  "ielts_42",
+        "exam":  "ielts",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If a solution is described as \u0027temporary\u0027, it is:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Permanent"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Short-term"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Final"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Complete"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Temporary means not lasting long."
+    },
+    {
+        "id":  "ielts_43",
+        "exam":  "ielts",
+        "topic":  "Paraphrase",
+        "difficulty":  "easy",
+        "question":  "Which matches \u0027in addition\u0027?",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "However"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Also"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Instead"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Because"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "\u0027In addition\u0027 means also."
+    },
+    {
+        "id":  "ielts_44",
+        "exam":  "ielts",
+        "topic":  "Structure",
+        "difficulty":  "easy",
+        "question":  "A body paragraph should:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Introduce topic only"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Develop main idea"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "End essay"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Give title"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Body paragraphs develop ideas."
+    },
+    {
+        "id":  "ielts_45",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027rapid\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Slow"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Fast"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Weak"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Small"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Rapid means fast."
+    },
+    {
+        "id":  "ielts_46",
+        "exam":  "ielts",
+        "topic":  "Detail",
+        "difficulty":  "easy",
+        "question":  "Reading instructions carefully helps:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Waste time"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Avoid mistakes"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Confuse"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Skip answers"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Instructions guide correct answers."
+    },
+    {
+        "id":  "ielts_47",
+        "exam":  "ielts",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If a policy is \u0027effective\u0027, it:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Fails"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Works well"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Is unclear"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Is temporary"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Effective means successful."
+    },
+    {
+        "id":  "ielts_48",
+        "exam":  "ielts",
+        "topic":  "Reference",
+        "difficulty":  "medium",
+        "question":  "In \u0027They solved it\u0027, \u0027They\u0027 refers to:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Previous people"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Future idea"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Reader"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Unknown"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Pronouns refer back."
+    },
+    {
+        "id":  "ielts_49",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose meaning of \u0027challenge\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Problem"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Easy task"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Nothing"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Break"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Challenge often means difficulty."
+    },
+    {
+        "id":  "ielts_50",
+        "exam":  "ielts",
+        "topic":  "Structure",
+        "difficulty":  "easy",
+        "question":  "A conclusion should:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Introduce new topic"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Summarize ideas"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Give examples only"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Repeat title"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Conclusion summarizes."
+    },
+    {
+        "id":  "ielts_51",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027essential\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Optional"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Important"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Useless"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Small"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Essential means necessary."
+    },
+    {
+        "id":  "ielts_52",
+        "exam":  "ielts",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If something is \u0027uncertain\u0027, it is:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Sure"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Not sure"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Fast"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Clear"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Uncertain means not sure."
+    },
+    {
+        "id":  "ielts_53",
+        "exam":  "ielts",
+        "topic":  "Paraphrase",
+        "difficulty":  "easy",
+        "question":  "Which matches \u0027as a result\u0027?",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Therefore"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "However"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Instead"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Although"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "As a result = therefore."
+    },
+    {
+        "id":  "ielts_54",
+        "exam":  "ielts",
+        "topic":  "Structure",
+        "difficulty":  "easy",
+        "question":  "Examples in a paragraph:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Support idea"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Introduce topic"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "End essay"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Replace topic"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Examples support ideas."
+    },
+    {
+        "id":  "ielts_55",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose meaning of \u0027decline\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Increase"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Decrease"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Stay same"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Break"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Decline means decrease."
+    },
+    {
+        "id":  "ielts_56",
+        "exam":  "ielts",
+        "topic":  "Detail",
+        "difficulty":  "easy",
+        "question":  "Reading quickly helps when:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Time is limited"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "No exam"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Relaxing"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Sleeping"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Time pressure requires speed."
+    },
+    {
+        "id":  "ielts_57",
+        "exam":  "ielts",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If something is \u0027significant\u0027, it is:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Important"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Small"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Hidden"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Rare"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Significant means important."
+    },
+    {
+        "id":  "ielts_58",
+        "exam":  "ielts",
+        "topic":  "Reference",
+        "difficulty":  "medium",
+        "question":  "In \u0027This improved results\u0027, \u0027This\u0027 refers to:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Previous action"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Future plan"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Reader"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Unknown"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Reference to earlier idea."
+    },
+    {
+        "id":  "ielts_59",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027reduce\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Increase"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Decrease"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Grow"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Expand"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Reduce means decrease."
+    },
+    {
+        "id":  "ielts_60",
+        "exam":  "ielts",
+        "topic":  "Structure",
+        "difficulty":  "easy",
+        "question":  "Essay structure includes:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Intro, body, conclusion"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Only body"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Only intro"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Only conclusion"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Standard essay structure."
+    },
+    {
+        "id":  "ielts_61",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose the closest meaning of \u0027approach\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Method"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Problem"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Result"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Mistake"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Approach means method or way."
+    },
+    {
+        "id":  "ielts_62",
+        "exam":  "ielts",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If a study is \u0027inconclusive\u0027, it:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Gives clear result"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Has no final answer"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Is perfect"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Is simple"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Inconclusive means no clear conclusion."
+    },
+    {
+        "id":  "ielts_63",
+        "exam":  "ielts",
+        "topic":  "Paraphrase",
+        "difficulty":  "easy",
+        "question":  "Which matches \u0027in contrast\u0027?",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Similarly"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "However"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Because"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Therefore"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "In contrast shows difference."
+    },
+    {
+        "id":  "ielts_64",
+        "exam":  "ielts",
+        "topic":  "Structure",
+        "difficulty":  "easy",
+        "question":  "A thesis statement:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Summarizes essay"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Presents main argument"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Gives example"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Adds reference"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Thesis = main argument."
+    },
+    {
+        "id":  "ielts_65",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027complex\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Simple"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Complicated"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Clear"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Easy"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Complex means complicated."
+    },
+    {
+        "id":  "ielts_66",
+        "exam":  "ielts",
+        "topic":  "Detail",
+        "difficulty":  "easy",
+        "question":  "Careful reading helps:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Miss answers"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Understand correctly"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Skip text"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Guess randomly"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Careful reading improves accuracy."
+    },
+    {
+        "id":  "ielts_67",
+        "exam":  "ielts",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If something is \u0027essential\u0027, it is:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Optional"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Necessary"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Small"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Weak"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Essential means necessary."
+    },
+    {
+        "id":  "ielts_68",
+        "exam":  "ielts",
+        "topic":  "Reference",
+        "difficulty":  "medium",
+        "question":  "In \u0027They improved it\u0027, \u0027They\u0027 refers to:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "People mentioned before"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Future subject"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Reader"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Unknown"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Pronouns refer to earlier nouns."
+    },
+    {
+        "id":  "ielts_69",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose meaning of \u0027benefit\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Advantage"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Problem"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Mistake"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Loss"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Benefit means advantage."
+    },
+    {
+        "id":  "ielts_70",
+        "exam":  "ielts",
+        "topic":  "Structure",
+        "difficulty":  "easy",
+        "question":  "Linking words are used to:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Connect ideas"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Stop sentences"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Repeat text"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Translate"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Linkers connect ideas."
+    },
+    {
+        "id":  "ielts_71",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027improve\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Enhance"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Reduce"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Break"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Stop"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Enhance means improve."
+    },
+    {
+        "id":  "ielts_72",
+        "exam":  "ielts",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If something is \u0027limited\u0027, it is:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Full"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Restricted"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Large"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Perfect"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Limited means restricted."
+    },
+    {
+        "id":  "ielts_73",
+        "exam":  "ielts",
+        "topic":  "Paraphrase",
+        "difficulty":  "easy",
+        "question":  "Which matches \u0027even though\u0027?",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Although"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Because"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "So"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "If"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Even though = although."
+    },
+    {
+        "id":  "ielts_74",
+        "exam":  "ielts",
+        "topic":  "Structure",
+        "difficulty":  "easy",
+        "question":  "A clear essay must:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Be organized"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Be long only"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Repeat ideas"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Avoid structure"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Organization ensures clarity."
+    },
+    {
+        "id":  "ielts_75",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose meaning of \u0027trend\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Pattern"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Mistake"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Problem"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Answer"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Trend means general direction."
+    },
+    {
+        "id":  "ielts_76",
+        "exam":  "ielts",
+        "topic":  "Detail",
+        "difficulty":  "easy",
+        "question":  "Checking answers helps:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Increase mistakes"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Improve accuracy"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Waste time"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Confuse"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Reviewing answers improves correctness."
+    },
+    {
+        "id":  "ielts_77",
+        "exam":  "ielts",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If a task is \u0027challenging\u0027, it is:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Easy"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Difficult"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Quick"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Simple"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Challenging means difficult."
+    },
+    {
+        "id":  "ielts_78",
+        "exam":  "ielts",
+        "topic":  "Reference",
+        "difficulty":  "medium",
+        "question":  "In \u0027It affects people\u0027, \u0027It\u0027 refers to:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Previous subject"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Future idea"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Reader"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Unknown"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Pronouns refer back."
+    },
+    {
+        "id":  "ielts_79",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027result\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Outcome"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Start"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Reason"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Cause"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Result = outcome."
+    },
+    {
+        "id":  "ielts_80",
+        "exam":  "ielts",
+        "topic":  "Structure",
+        "difficulty":  "easy",
+        "question":  "Coherence in writing means:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Logical flow"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Length"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Speed"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Random ideas"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Coherence means logical connection."
+    },
+    {
+        "id":  "ielts_81",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose the closest meaning of \u0027significant\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Minor"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Important"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Temporary"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Weak"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Significant means important."
+    },
+    {
+        "id":  "ielts_82",
+        "exam":  "ielts",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If a statement is \u0027unclear\u0027, it is:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Easy to understand"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Difficult to understand"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Perfect"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Short"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Unclear means not easy to understand."
+    },
+    {
+        "id":  "ielts_83",
+        "exam":  "ielts",
+        "topic":  "Paraphrase",
+        "difficulty":  "easy",
+        "question":  "Which matches \u0027for example\u0027?",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "For instance"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "However"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Because"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Although"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "For example = for instance."
+    },
+    {
+        "id":  "ielts_84",
+        "exam":  "ielts",
+        "topic":  "Structure",
+        "difficulty":  "easy",
+        "question":  "A clear paragraph should:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Be disorganized"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Have one main idea"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Contain random ideas"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Avoid structure"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Each paragraph should focus on one idea."
+    },
+    {
+        "id":  "ielts_85",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027increase\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Decrease"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Grow"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Stop"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Break"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Increase means grow."
+    },
+    {
+        "id":  "ielts_86",
+        "exam":  "ielts",
+        "topic":  "Detail",
+        "difficulty":  "easy",
+        "question":  "Reading quickly helps:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Save time"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Waste time"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Confuse"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Skip questions"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Fast reading helps manage time."
+    },
+    {
+        "id":  "ielts_87",
+        "exam":  "ielts",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If something is \u0027effective\u0027, it is:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Useless"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Successful"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Slow"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Confusing"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Effective means works well."
+    },
+    {
+        "id":  "ielts_88",
+        "exam":  "ielts",
+        "topic":  "Reference",
+        "difficulty":  "medium",
+        "question":  "In \u0027This improved results\u0027, \u0027This\u0027 refers to:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Previous idea"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Future plan"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Reader"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Unknown"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Reference to earlier concept."
+    },
+    {
+        "id":  "ielts_89",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose meaning of \u0027reduce\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Increase"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Decrease"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Grow"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Expand"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Reduce means decrease."
+    },
+    {
+        "id":  "ielts_90",
+        "exam":  "ielts",
+        "topic":  "Structure",
+        "difficulty":  "easy",
+        "question":  "A good essay must be:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Unclear"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Well organized"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Random"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Short only"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Organization improves clarity."
+    },
+    {
+        "id":  "ielts_91",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027beneficial\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Helpful"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Harmful"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Weak"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Useless"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Beneficial means helpful."
+    },
+    {
+        "id":  "ielts_92",
+        "exam":  "ielts",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If something is \u0027rare\u0027, it is:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Common"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Uncommon"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Frequent"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Regular"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Rare means uncommon."
+    },
+    {
+        "id":  "ielts_93",
+        "exam":  "ielts",
+        "topic":  "Paraphrase",
+        "difficulty":  "easy",
+        "question":  "Which matches \u0027because of\u0027?",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Due to"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "However"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Instead"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Although"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Because of = due to."
+    },
+    {
+        "id":  "ielts_94",
+        "exam":  "ielts",
+        "topic":  "Structure",
+        "difficulty":  "easy",
+        "question":  "A conclusion paragraph:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Adds new ideas"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Summarizes main points"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Gives examples"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Introduces topic"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Conclusion restates ideas."
+    },
+    {
+        "id":  "ielts_95",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose meaning of \u0027expand\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Grow"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Shrink"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Stop"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Break"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Expand means grow."
+    },
+    {
+        "id":  "ielts_96",
+        "exam":  "ielts",
+        "topic":  "Detail",
+        "difficulty":  "easy",
+        "question":  "Reviewing answers helps:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Increase mistakes"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Improve accuracy"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Waste time"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Confuse"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Checking answers improves results."
+    },
+    {
+        "id":  "ielts_97",
+        "exam":  "ielts",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If something is \u0027critical\u0027, it is:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Unimportant"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Very important"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Optional"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Small"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Critical means very important."
+    },
+    {
+        "id":  "ielts_98",
+        "exam":  "ielts",
+        "topic":  "Reference",
+        "difficulty":  "medium",
+        "question":  "In \u0027They solved it\u0027, \u0027it\u0027 refers to:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Previous problem"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Future plan"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Reader"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Unknown"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Refers to earlier noun."
+    },
+    {
+        "id":  "ielts_99",
+        "exam":  "ielts",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027method\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Way"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Problem"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Answer"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Result"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Method means way."
+    },
+    {
+        "id":  "ielts_100",
+        "exam":  "ielts",
+        "topic":  "Structure",
+        "difficulty":  "easy",
+        "question":  "Clear writing requires:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Random ideas"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Logical structure"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Long sentences only"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "No organization"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Structure improves clarity."
+    }
+]

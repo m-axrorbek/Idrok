@@ -1,0 +1,2027 @@
+﻿[
+    {
+        "id":  "ms_1",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "easy",
+        "question":  "Choose the correct sentence.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "She go to school every day."
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "She goes to school every day."
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "She going to school every day."
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "She gone to school every day."
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Present simple tense requires \u0027goes\u0027 with \u0027she\u0027."
+    },
+    {
+        "id":  "ms_2",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Vocabulary",
+        "difficulty":  "easy",
+        "question":  "Choose the synonym of \u0027big\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Small"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Large"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Short"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Tiny"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Big and large have similar meanings."
+    },
+    {
+        "id":  "ms_3",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose the correct form: If I ___ time, I would help you.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "have"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "had"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "will have"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "having"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Second conditional uses \u0027had\u0027."
+    },
+    {
+        "id":  "ms_4",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Reading",
+        "difficulty":  "medium",
+        "question":  "If a text says \u0027the city never sleeps\u0027, it means:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "People are always active"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "The city is quiet"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Everyone sleeps early"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "The city is closed"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "It means the city is active all the time."
+    },
+    {
+        "id":  "ms_5",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Word Choice",
+        "difficulty":  "medium",
+        "question":  "Choose the best connector: He was tired, ___ he continued working.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "because"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "however"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "so"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "and"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "However shows contrast."
+    },
+    {
+        "id":  "ms_6",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose the correct sentence.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Neither he nor his friends is coming."
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Neither he nor his friends are coming."
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Neither he nor his friends be coming."
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Neither he nor his friends coming."
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Verb agrees with the closest subject."
+    },
+    {
+        "id":  "ms_7",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Vocabulary",
+        "difficulty":  "easy",
+        "question":  "Choose antonym of \u0027easy\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Hard"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Simple"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Clear"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Light"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Hard is opposite of easy."
+    },
+    {
+        "id":  "ms_8",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If a student hesitates while speaking, it means:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "He is confident"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "He is unsure"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "He finished early"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "He is bored"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Hesitation shows uncertainty."
+    },
+    {
+        "id":  "ms_9",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "easy",
+        "question":  "Choose correct tense: She ___ already finished.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "has"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "have"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "had"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "is"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Present perfect uses \u0027has\u0027."
+    },
+    {
+        "id":  "ms_10",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose the closest meaning of \u0027important\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Significant"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Small"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Weak"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Slow"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Important = significant."
+    },
+    {
+        "id":  "ms_26",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose the correct sentence.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "She don\u0027t like coffee."
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "She doesn\u0027t like coffee."
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "She not like coffee."
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "She no like coffee."
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Correct form: does not -\u003e doesn\u0027t."
+    },
+    {
+        "id":  "ms_27",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Vocabulary",
+        "difficulty":  "easy",
+        "question":  "Choose synonym of \u0027fast\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Quick"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Slow"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Late"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Long"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Fast = quick."
+    },
+    {
+        "id":  "ms_28",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose correct form: He ___ playing football.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "like"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "likes"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "liked"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "liking"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "He + likes."
+    },
+    {
+        "id":  "ms_29",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Reading",
+        "difficulty":  "medium",
+        "question":  "If text says \u0027widely used\u0027, it means:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Rare"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Popular"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Unknown"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Old"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Widely used = popular."
+    },
+    {
+        "id":  "ms_30",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Word Choice",
+        "difficulty":  "medium",
+        "question":  "Choose correct connector: It was raining, ___ we stayed home.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "so"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "but"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "because"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "although"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "So shows result."
+    },
+    {
+        "id":  "ms_31",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose correct tense: They ___ to school yesterday.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "go"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "went"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "gone"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "going"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Past simple -\u003e went."
+    },
+    {
+        "id":  "ms_32",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Vocabulary",
+        "difficulty":  "easy",
+        "question":  "Choose antonym of \u0027hot\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Cold"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Warm"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Cool"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Light"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Hot opposite is cold."
+    },
+    {
+        "id":  "ms_33",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If someone speaks fluently, they:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Speak slowly"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Speak smoothly"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Speak badly"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Speak loudly"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Fluently = smoothly."
+    },
+    {
+        "id":  "ms_34",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "easy",
+        "question":  "Choose correct form: I ___ a book now.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "read"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "am reading"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "reads"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "reading"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Present continuous -\u003e am reading."
+    },
+    {
+        "id":  "ms_35",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027happy\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Sad"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Glad"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Angry"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Tired"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Happy = glad."
+    },
+    {
+        "id":  "ms_36",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose correct: If she ___ earlier, she would catch the bus.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "leave"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "left"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "leaves"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "leaving"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Second conditional."
+    },
+    {
+        "id":  "ms_37",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Reading",
+        "difficulty":  "medium",
+        "question":  "Main idea of paragraph is:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Example"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Central point"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Title"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Ending"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Main idea = central point."
+    },
+    {
+        "id":  "ms_38",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose meaning of \u0027develop\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Grow"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Stop"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Break"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Lose"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Develop = grow."
+    },
+    {
+        "id":  "ms_39",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Word Choice",
+        "difficulty":  "medium",
+        "question":  "Choose correct connector: He studied hard, ___ he passed.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "so"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "but"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "although"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "however"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "So shows result."
+    },
+    {
+        "id":  "ms_40",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "easy",
+        "question":  "Choose correct sentence.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "He have a car."
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "He has a car."
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "He having a car."
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "He hading a car."
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "He -\u003e has."
+    },
+    {
+        "id":  "ms_51",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "easy",
+        "question":  "Choose correct: They ___ playing now.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "is"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "are"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "am"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "be"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "They -\u003e are."
+    },
+    {
+        "id":  "ms_52",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Vocabulary",
+        "difficulty":  "easy",
+        "question":  "Choose synonym of \u0027small\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Tiny"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Big"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Large"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Tall"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Small = tiny."
+    },
+    {
+        "id":  "ms_53",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose correct tense: I ___ him yesterday.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "see"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "saw"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "seen"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "seeing"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Past simple -\u003e saw."
+    },
+    {
+        "id":  "ms_54",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Reading",
+        "difficulty":  "medium",
+        "question":  "Supporting details are:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Main idea"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Extra explanations"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Title"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Conclusion"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "They support main idea."
+    },
+    {
+        "id":  "ms_55",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Word Choice",
+        "difficulty":  "medium",
+        "question":  "Choose connector: She was tired, ___ she finished work.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "but"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "so"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "because"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "and"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "But shows contrast."
+    },
+    {
+        "id":  "ms_56",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "easy",
+        "question":  "Choose correct: He ___ a student.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "are"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "is"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "am"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "be"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "He -\u003e is."
+    },
+    {
+        "id":  "ms_57",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose meaning of \u0027important\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Necessary"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Small"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Weak"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Short"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Important = necessary."
+    },
+    {
+        "id":  "ms_58",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If someone speaks confidently, they:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Are unsure"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Are sure"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Are tired"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Are bored"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Confidence shows certainty."
+    },
+    {
+        "id":  "ms_59",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "easy",
+        "question":  "Choose correct: We ___ happy.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "is"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "are"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "am"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "be"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "We -\u003e are."
+    },
+    {
+        "id":  "ms_60",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027start\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Begin"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Stop"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "End"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Close"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Start = begin."
+    },
+    {
+        "id":  "ms_61",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose correct: If I ___ rich, I would travel.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "am"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "was"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "were"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "be"
+                        }
+                    ],
+        "correctAnswer":  "c",
+        "explanation":  "Second conditional -\u003e were."
+    },
+    {
+        "id":  "ms_62",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Reading",
+        "difficulty":  "medium",
+        "question":  "Conclusion means:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Beginning"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Ending summary"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Example"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Title"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Conclusion summarizes."
+    },
+    {
+        "id":  "ms_63",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose meaning of \u0027improve\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Enhance"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Destroy"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Break"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Stop"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Improve = enhance."
+    },
+    {
+        "id":  "ms_64",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Word Choice",
+        "difficulty":  "medium",
+        "question":  "Choose correct: He was late ___ traffic.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "because"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "because of"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "so"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "but"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Because of + noun."
+    },
+    {
+        "id":  "ms_65",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "easy",
+        "question":  "Choose correct: She ___ English.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "study"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "studies"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "studying"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "studied"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "She -\u003e studies."
+    },
+    {
+        "id":  "ms_66",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose correct: They ___ finished their work.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "has"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "have"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "had"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "is"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "They -\u003e have (present perfect)."
+    },
+    {
+        "id":  "ms_67",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027important\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Necessary"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Small"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Weak"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Short"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Important = necessary."
+    },
+    {
+        "id":  "ms_68",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If a person is confident, they:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Feel unsure"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Feel certain"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Feel tired"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Feel bored"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Confidence means certainty."
+    },
+    {
+        "id":  "ms_69",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "easy",
+        "question":  "Choose correct: She ___ playing piano.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "is"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "are"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "am"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "be"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "She -\u003e is."
+    },
+    {
+        "id":  "ms_70",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Vocabulary",
+        "difficulty":  "easy",
+        "question":  "Choose antonym of \u0027happy\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Sad"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Glad"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Joyful"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Excited"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Happy opposite is sad."
+    },
+    {
+        "id":  "ms_71",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose correct: If I ___ more time, I would travel.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "have"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "had"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "will have"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "having"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Second conditional uses \u0027had\u0027."
+    },
+    {
+        "id":  "ms_72",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Reading",
+        "difficulty":  "medium",
+        "question":  "Main idea means:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Central point"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Example"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Title"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Ending"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Main idea = central idea."
+    },
+    {
+        "id":  "ms_73",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027start\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Begin"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "End"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Stop"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Finish"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Start = begin."
+    },
+    {
+        "id":  "ms_74",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Word Choice",
+        "difficulty":  "medium",
+        "question":  "Choose connector: He was tired, ___ he continued.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "however"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "so"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "because"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "and"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "However shows contrast."
+    },
+    {
+        "id":  "ms_75",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "easy",
+        "question":  "Choose correct: We ___ going home.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "is"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "are"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "am"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "be"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "We -\u003e are."
+    },
+    {
+        "id":  "ms_76",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027result\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Outcome"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Start"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Reason"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Cause"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Result = outcome."
+    },
+    {
+        "id":  "ms_77",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "easy",
+        "question":  "Choose correct: I ___ happy.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "is"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "am"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "are"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "be"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "I -\u003e am."
+    },
+    {
+        "id":  "ms_78",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If someone is nervous, they:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Are calm"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Feel worried"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Are happy"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Are confident"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Nervous = worried."
+    },
+    {
+        "id":  "ms_79",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose meaning of \u0027challenge\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Difficulty"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Easy task"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Nothing"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Answer"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Challenge = difficulty."
+    },
+    {
+        "id":  "ms_80",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Structure",
+        "difficulty":  "easy",
+        "question":  "A good essay should:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Be organized"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Be random"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Be short only"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Be unclear"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Organization is key."
+    },
+    {
+        "id":  "ms_81",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027help\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Assist"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Stop"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Break"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Leave"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Help = assist."
+    },
+    {
+        "id":  "ms_82",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "easy",
+        "question":  "Choose correct: He ___ my friend.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "are"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "is"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "am"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "be"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "He -\u003e is."
+    },
+    {
+        "id":  "ms_83",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If someone is tired, they:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Have energy"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Need rest"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Are happy"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Are excited"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Tired people need rest."
+    },
+    {
+        "id":  "ms_84",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose meaning of \u0027finish\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Start"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "End"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Break"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Open"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Finish = end."
+    },
+    {
+        "id":  "ms_85",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "easy",
+        "question":  "Choose correct: I ___ a student.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "is"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "are"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "am"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "be"
+                        }
+                    ],
+        "correctAnswer":  "c",
+        "explanation":  "I -\u003e am."
+    },
+    {
+        "id":  "ms_86",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Vocabulary",
+        "difficulty":  "easy",
+        "question":  "Choose antonym of \u0027old\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "New"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Ancient"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Long"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Wide"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Old opposite is new."
+    },
+    {
+        "id":  "ms_87",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose correct: They ___ finished homework.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "has"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "have"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "is"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "are"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "They -\u003e have."
+    },
+    {
+        "id":  "ms_88",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If a task is easy, it is:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Difficult"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Simple"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Hard"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Complex"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Easy = simple."
+    },
+    {
+        "id":  "ms_89",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027quick\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Fast"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Slow"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Late"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Weak"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Quick = fast."
+    },
+    {
+        "id":  "ms_90",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Structure",
+        "difficulty":  "easy",
+        "question":  "A paragraph should have:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "One main idea"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Many unrelated ideas"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Only questions"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Only answers"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "One paragraph = one idea."
+    },
+    {
+        "id":  "ms_91",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "medium",
+        "question":  "Choose correct: If I ___ rich, I would buy a house.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "am"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "was"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "were"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "be"
+                        }
+                    ],
+        "correctAnswer":  "c",
+        "explanation":  "Second conditional uses \u0027were\u0027."
+    },
+    {
+        "id":  "ms_92",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose meaning of \u0027increase\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Grow"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Stop"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Break"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Lose"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Increase = grow."
+    },
+    {
+        "id":  "ms_93",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If someone smiles, they are likely:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Happy"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Angry"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Sad"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Tired"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Smile shows happiness."
+    },
+    {
+        "id":  "ms_94",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027smart\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Intelligent"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Weak"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Slow"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Lazy"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Smart = intelligent."
+    },
+    {
+        "id":  "ms_95",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "easy",
+        "question":  "Choose correct: She ___ cooking now.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "is"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "are"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "am"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "be"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "She -\u003e is."
+    },
+    {
+        "id":  "ms_96",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Vocabulary",
+        "difficulty":  "easy",
+        "question":  "Choose antonym of \u0027open\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Close"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Wide"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Big"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Large"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Open opposite is close."
+    },
+    {
+        "id":  "ms_97",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Inference",
+        "difficulty":  "medium",
+        "question":  "If someone runs fast, they are:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Slow"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Quick"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Lazy"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Tired"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "Running fast = quick."
+    },
+    {
+        "id":  "ms_98",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Vocabulary",
+        "difficulty":  "medium",
+        "question":  "Choose synonym of \u0027end\u0027.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Finish"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Start"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Open"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "Begin"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "End = finish."
+    },
+    {
+        "id":  "ms_99",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Grammar",
+        "difficulty":  "easy",
+        "question":  "Choose correct: We ___ ready.",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "is"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "are"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "am"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "be"
+                        }
+                    ],
+        "correctAnswer":  "b",
+        "explanation":  "We -\u003e are."
+    },
+    {
+        "id":  "ms_100",
+        "exam":  "milliy-sertifikat",
+        "topic":  "Structure",
+        "difficulty":  "easy",
+        "question":  "Clear writing needs:",
+        "options":  [
+                        {
+                            "id":  "a",
+                            "text":  "Organization"
+                        },
+                        {
+                            "id":  "b",
+                            "text":  "Random ideas"
+                        },
+                        {
+                            "id":  "c",
+                            "text":  "Long sentences only"
+                        },
+                        {
+                            "id":  "d",
+                            "text":  "No structure"
+                        }
+                    ],
+        "correctAnswer":  "a",
+        "explanation":  "Organization improves clarity."
+    }
+]
