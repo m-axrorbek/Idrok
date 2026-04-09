@@ -54,7 +54,10 @@ function buildQuestionSnapshots(questions = []) {
 
 export function ExamProvider({ children }) {
   const { currentUser } = useAuthContext();
-  const [latestResult, setLatestResult] = useState(getLatestResult());
+  const [latestResult, setLatestResult] = useState(() => {
+    const storedLatestResult = getLatestResult();
+    return storedLatestResult?.userId === currentUser?.id ? storedLatestResult : null;
+  });
   const [leaderboard, setLeaderboard] = useState(getLeaderboard());
   const [userResults, setUserResults] = useState([]);
   const [questionFeed, setQuestionFeed] = useState({});
@@ -63,13 +66,15 @@ export function ExamProvider({ children }) {
   const [questionFeedError, setQuestionFeedError] = useState("");
 
   useEffect(() => {
-    setLatestResult(getLatestResult());
+    const storedLatestResult = getLatestResult();
+    setLatestResult(storedLatestResult?.userId === currentUser?.id ? storedLatestResult : null);
     setLeaderboard(getLeaderboard());
     setUserResults(currentUser ? getResultsByUser(currentUser.id) : []);
   }, [currentUser]);
 
   const refreshExamData = useCallback(() => {
-    setLatestResult(getLatestResult());
+    const storedLatestResult = getLatestResult();
+    setLatestResult(storedLatestResult?.userId === currentUser?.id ? storedLatestResult : null);
     setLeaderboard(getLeaderboard());
     setUserResults(currentUser ? getResultsByUser(currentUser.id) : []);
   }, [currentUser]);
@@ -113,9 +118,26 @@ export function ExamProvider({ children }) {
 
       const currentUserId = currentUser?.id;
       const storedSession = currentUserId ? getActiveExamSession(currentUserId, category) : null;
-      const storedQuestions = storedSession
+      const offlineSeconds = storedSession?.savedAt
+        ? Math.max(0, Math.floor((Date.now() - storedSession.savedAt) / 1000))
+        : 0;
+      const isExpiredStoredSession = Boolean(
+        storedSession
+        && storedSession.remainingSeconds != null
+        && storedSession.remainingSeconds - offlineSeconds <= 0
+      );
+
+      if (isExpiredStoredSession && currentUserId) {
+        clearActiveExamSession(currentUserId, category);
+      }
+
+      const storedQuestions = storedSession && !isExpiredStoredSession
         ? resolveSessionQuestions(questionPool, storedSession.questionIds)
         : [];
+
+      if (storedSession && !isExpiredStoredSession && !storedQuestions.length && currentUserId) {
+        clearActiveExamSession(currentUserId, category);
+      }
 
       if (storedQuestions.length) {
         return storedQuestions;
@@ -127,18 +149,6 @@ export function ExamProvider({ children }) {
         questionCount: EXAM_SESSION_QUESTION_COUNT,
       });
 
-      if (currentUserId && selectedQuestions.length) {
-        const startedAt = Date.now();
-        saveActiveExamSession(currentUserId, category, {
-          questionIds: selectedQuestions.map((question) => question.id),
-          answers: {},
-          currentIndex: 0,
-          remainingSeconds: null,
-          questionTimings: {},
-          startedAt,
-          savedAt: startedAt,
-        });
-      }
 
       return selectedQuestions;
     },

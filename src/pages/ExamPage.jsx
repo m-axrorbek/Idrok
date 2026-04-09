@@ -88,7 +88,6 @@ export default function ExamPage() {
     questionFeedError,
     refreshQuestionFeed,
     saveExamSessionProgress,
-    clearExamSessionProgress,
     startExamSession,
     submitExam,
   } = useExam();
@@ -115,6 +114,41 @@ export default function ExamPage() {
   const questionsRef = useRef([]);
   const hasSubmittedRef = useRef(false);
   const timeoutRedirectRef = useRef(null);
+
+  function finalizeExam({ isTimedOut = false, answerMap = answersRef.current, forcedRemaining = remainingSeconds } = {}) {
+    if (hasSubmittedRef.current || !exam) {
+      return null;
+    }
+
+    hasSubmittedRef.current = true;
+    setIsSubmitting(true);
+
+    try {
+      const result = submitExam({
+        category: exam.slug,
+        answers: answerMap,
+        elapsedSeconds: TOTAL_SECONDS - forcedRemaining,
+        questionTimings: questionTimingsRef.current,
+        questions,
+      });
+
+      if (isTimedOut) {
+        setTimeoutResult(result);
+        setIsTimeoutVisible(true);
+        timeoutRedirectRef.current = window.setTimeout(() => {
+          navigateToResults(result, true);
+        }, 1600);
+        return result;
+      }
+
+      navigateToResults(result, false);
+      return result;
+    } catch (error) {
+      hasSubmittedRef.current = false;
+      setIsSubmitting(false);
+      throw error;
+    }
+  }
 
   useEffect(() => {
     setQuestions([]);
@@ -225,6 +259,14 @@ export default function ExamPage() {
       return;
     }
 
+    const hasAnswers = Object.keys(answers).length > 0;
+    const hasTiming = Object.values(questionTimings).some((seconds) => Number(seconds) > 0);
+    const hasMeaningfulProgress = hasAnswers || hasTiming || currentIndex > 0 || remainingSeconds < TOTAL_SECONDS;
+
+    if (!hasMeaningfulProgress) {
+      return;
+    }
+
     const snapshot = {
       questionIds: questions.map((question) => question.id),
       answers,
@@ -260,36 +302,6 @@ export default function ExamPage() {
         percentage: result.percentage,
       },
     });
-  }
-
-  function finalizeExam({ isTimedOut = false, answerMap = answersRef.current, forcedRemaining = remainingSeconds } = {}) {
-    if (hasSubmittedRef.current || !exam) {
-      return null;
-    }
-
-    hasSubmittedRef.current = true;
-    setIsSubmitting(true);
-    clearExamSessionProgress(category);
-
-    const result = submitExam({
-      category: exam.slug,
-      answers: answerMap,
-      elapsedSeconds: TOTAL_SECONDS - forcedRemaining,
-      questionTimings: questionTimingsRef.current,
-      questions,
-    });
-
-    if (isTimedOut) {
-      setTimeoutResult(result);
-      setIsTimeoutVisible(true);
-      timeoutRedirectRef.current = window.setTimeout(() => {
-        navigateToResults(result, true);
-      }, 1600);
-      return result;
-    }
-
-    navigateToResults(result, false);
-    return result;
   }
 
   useEffect(() => {

@@ -1,4 +1,4 @@
-﻿import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { BarChart3, ImageOff, LogOut, Mail, Save, ShieldCheck, Trophy, Upload, UserCircle2 } from "lucide-react";
 import useAuth from "@/hooks/useAuth";
 import useExam from "@/hooks/useExam";
@@ -201,7 +201,7 @@ export default function ProfileDialog({ open, onOpenChange }) {
 
   return (
     <Dialog open={open} onOpenChange={onOpenChange}>
-      <DialogContent className="max-w-3xl">
+      <DialogContent className="max-h-[calc(100vh-1rem)] overflow-y-auto overscroll-contain max-sm:w-[calc(100%-1rem)] sm:max-h-[90vh] sm:max-w-3xl">
         <DialogHeader>
           <DialogTitle>{t("profile.title")}</DialogTitle>
           <DialogDescription>{t("profile.description")}</DialogDescription>
