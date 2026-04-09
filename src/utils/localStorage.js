@@ -1,4 +1,5 @@
-import { generateId } from "@/lib/utils";
+﻿import { generateId } from "@/lib/utils";
+import { translations } from "@/data/translations";
 
 export const STORAGE_KEYS = {
   users: "bilimscore_users",
@@ -50,6 +51,27 @@ function readStorage(key, fallback) {
 
 function writeStorage(key, value) {
   window.localStorage.setItem(key, JSON.stringify(value));
+}
+
+function getTranslationValue(language, path) {
+  return path.split(".").reduce((value, key) => value?.[key], translations[language]);
+}
+
+function interpolateMessage(value, params = {}) {
+  if (typeof value !== "string") {
+    return value;
+  }
+
+  return Object.entries(params).reduce(
+    (result, [key, replacement]) => result.replaceAll(`{${key}}`, String(replacement)),
+    value
+  );
+}
+
+export function getLocalizedMessage(path, params = {}) {
+  const language = window.localStorage.getItem(STORAGE_KEYS.language) === "uz" ? "uz" : "en";
+  const value = getTranslationValue(language, path) ?? getTranslationValue("en", path) ?? path;
+  return interpolateMessage(value, params);
 }
 
 function normalizeQuestionIdList(questionIds) {
@@ -236,7 +258,7 @@ export function initializeStorage() {
   }
 
   if (!window.localStorage.getItem(STORAGE_KEYS.language)) {
-    window.localStorage.setItem(STORAGE_KEYS.language, "en");
+    window.localStorage.setItem(STORAGE_KEYS.language, "uz");
   }
 }
 
@@ -259,7 +281,7 @@ export function registerUser(payload) {
   const existingUser = users.find((user) => user.email.toLowerCase() === email);
 
   if (existingUser) {
-    throw new Error("An account with this email already exists.");
+    throw new Error(getLocalizedMessage("errors.accountExists"));
   }
 
   const cleanName = payload.name.trim();
@@ -287,7 +309,7 @@ export function loginUser({ email, password }) {
   );
 
   if (!user) {
-    throw new Error("Invalid email or password.");
+    throw new Error(getLocalizedMessage("errors.invalidCredentials"));
   }
 
   writeStorage(STORAGE_KEYS.currentUser, { id: user.id });
@@ -297,18 +319,18 @@ export function loginUser({ email, password }) {
 
 export function updateUserProfile(userId, payload) {
   if (!userId) {
-    throw new Error("No active user session.");
+    throw new Error(getLocalizedMessage("errors.noActiveSession"));
   }
 
   if (!payload || typeof payload !== "object") {
-    throw new Error("Profile update payload is invalid.");
+    throw new Error(getLocalizedMessage("errors.invalidProfilePayload"));
   }
 
   const users = getUsers();
   const currentUser = users.find((user) => user.id === userId);
 
   if (!currentUser) {
-    throw new Error("User account could not be found.");
+    throw new Error(getLocalizedMessage("errors.userNotFound"));
   }
 
   const nextName = typeof payload.name === "string" ? payload.name.trim() : currentUser.name;
@@ -316,11 +338,11 @@ export function updateUserProfile(userId, payload) {
   const nextPasswordCandidate = typeof payload.password === "string" ? payload.password.trim() : "";
 
   if (!nextName) {
-    throw new Error("Name is required.");
+    throw new Error(getLocalizedMessage("errors.nameRequired"));
   }
 
   if (!nextEmail) {
-    throw new Error("Email is required.");
+    throw new Error(getLocalizedMessage("errors.emailRequired"));
   }
 
   const conflictingUser = users.find(
@@ -328,11 +350,11 @@ export function updateUserProfile(userId, payload) {
   );
 
   if (conflictingUser) {
-    throw new Error("An account with this email already exists.");
+    throw new Error(getLocalizedMessage("errors.accountExists"));
   }
 
   if (nextPasswordCandidate && nextPasswordCandidate.length < 6) {
-    throw new Error("Password must be at least 6 characters.");
+    throw new Error(getLocalizedMessage("errors.passwordMinLength"));
   }
 
   let nextAvatar = currentUser.avatar;
@@ -546,4 +568,6 @@ export function clearActiveExamSession(userId, category) {
   delete nextStore[userId];
   writeStorage(STORAGE_KEYS.activeExamSessions, nextStore);
 }
+
+
 

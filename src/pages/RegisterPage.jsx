@@ -24,14 +24,14 @@ export default function RegisterPage() {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isPasswordVisible, setIsPasswordVisible] = useState(false);
 
-  if (currentUser) {
-    return <Navigate to="/dashboard" replace />;
-  }
-
   const avatarPreview = useMemo(
     () => formState.avatar || getDefaultAvatarForName(formState.name || "BilimScore Student"),
     [formState.avatar, formState.name]
   );
+
+  if (currentUser) {
+    return <Navigate to="/dashboard" replace />;
+  }
 
   const handleChange = (event) => {
     const { name, value } = event.target;
@@ -47,7 +47,7 @@ export default function RegisterPage() {
     }
 
     if (!file.type.startsWith("image/")) {
-      setError("Please choose a valid image file.");
+      setError(t("auth.validImageError"));
       return;
     }
 
@@ -58,7 +58,7 @@ export default function RegisterPage() {
       setError("");
     };
     reader.onerror = () => {
-      setError("Avatar image could not be loaded.");
+      setError(t("auth.imageLoadError"));
     };
     reader.readAsDataURL(file);
   };
@@ -67,7 +67,7 @@ export default function RegisterPage() {
     event.preventDefault();
 
     if (formState.password.length < 6) {
-      setError("Password must be at least 6 characters.");
+      setError(t("auth.passwordTooShort"));
       return;
     }
 
@@ -94,7 +94,7 @@ export default function RegisterPage() {
             </div>
             <div>
               <p className="font-display text-lg font-semibold">BilimScore</p>
-              <p className="text-xs text-muted-foreground">Student exam platform</p>
+              <p className="text-xs text-muted-foreground">{t("auth.studentPlatform")}</p>
             </div>
           </Link>
           <div className="flex items-center gap-2">
@@ -106,7 +106,7 @@ export default function RegisterPage() {
         <div className="mx-auto mt-12 flex max-w-xl justify-center">
           <Card className="w-full rounded-[32px] border-white/30 bg-white/72 dark:bg-slate-950/55">
             <CardHeader className="p-6 pb-4 min-[360px]:p-8 min-[360px]:pb-4">
-              <CardTitle className="text-3xl">{t("common.register")}</CardTitle>
+              <CardTitle className="text-3xl">{t("auth.registerTitle")}</CardTitle>
               <CardDescription>{t("auth.registerSubtitle")}</CardDescription>
             </CardHeader>
             <CardContent className="p-6 pt-2 min-[360px]:p-8 min-[360px]:pt-2">
@@ -114,19 +114,17 @@ export default function RegisterPage() {
                 <div className="rounded-[28px] border border-white/35 bg-white/55 p-4 dark:border-white/10 dark:bg-slate-900/45">
                   <div className="flex flex-col items-center gap-4 min-[420px]:flex-row">
                     <Avatar className="h-20 w-20 border-2 border-white/45 min-[420px]:h-24 min-[420px]:w-24">
-                      <AvatarImage src={avatarPreview} alt={formState.name || "Profile preview"} />
+                      <AvatarImage src={avatarPreview} alt={formState.name || t("auth.avatarPreview")} />
                       <AvatarFallback>{getInitials(formState.name || "BilimScore")}</AvatarFallback>
                     </Avatar>
                     <div className="min-w-0 flex-1 text-center min-[420px]:text-left">
-                      <p className="font-medium">Avatar preview</p>
-                      <p className="mt-1 text-sm text-muted-foreground">
-                        Agar rasm yuklamasangiz, familyangizga qarab avtomatik avatar tanlanadi.
-                      </p>
+                      <p className="font-medium">{t("auth.avatarPreview")}</p>
+                      <p className="mt-1 text-sm text-muted-foreground">{t("auth.avatarAutoNote")}</p>
                     </div>
                     <Label htmlFor="avatar-upload" className="w-full min-[420px]:w-auto">
                       <div className="flex h-12 cursor-pointer items-center justify-center gap-2 rounded-2xl border border-dashed border-primary/35 bg-primary/5 px-4 text-sm font-medium text-primary transition-all hover:bg-primary/10">
                         <Upload className="h-4 w-4" />
-                        Rasm yuklash
+                        {t("auth.uploadImage")}
                       </div>
                     </Label>
                     <Input id="avatar-upload" type="file" accept="image/*" className="hidden" onChange={handleAvatarChange} />
@@ -135,11 +133,11 @@ export default function RegisterPage() {
 
                 <div className="space-y-2">
                   <Label htmlFor="name">{t("auth.name")}</Label>
-                  <Input id="name" name="name" value={formState.name} onChange={handleChange} placeholder="Aziza Karimova" required />
+                  <Input id="name" name="name" value={formState.name} onChange={handleChange} placeholder={t("auth.namePlaceholder")} required />
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="email">{t("auth.email")}</Label>
-                  <Input id="email" name="email" type="email" value={formState.email} onChange={handleChange} placeholder="you@example.com" required />
+                  <Input id="email" name="email" type="email" value={formState.email} onChange={handleChange} placeholder={t("auth.emailPlaceholder")} required />
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="password">{t("auth.password")}</Label>
@@ -150,7 +148,7 @@ export default function RegisterPage() {
                       type={isPasswordVisible ? "text" : "password"}
                       value={formState.password}
                       onChange={handleChange}
-                      placeholder="At least 6 characters"
+                      placeholder={t("auth.atLeastSix")}
                       className="pr-12"
                       required
                     />
@@ -167,7 +165,7 @@ export default function RegisterPage() {
                 </div>
                 {error ? <p className="text-sm text-destructive">{error}</p> : null}
                 <Button type="submit" className="w-full" size="lg" disabled={isSubmitting}>
-                  {isSubmitting ? "Creating account..." : t("auth.createAccount")}
+                  {isSubmitting ? t("auth.creatingAccount") : t("auth.createAccount")}
                 </Button>
               </form>
               <p className="mt-6 text-sm text-muted-foreground">

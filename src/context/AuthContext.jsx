@@ -1,6 +1,7 @@
-import { createContext, useContext, useEffect, useState } from "react";
+﻿import { createContext, useContext, useEffect, useState } from "react";
 import {
   getCurrentUser,
+  getLocalizedMessage,
   initializeStorage,
   loginUser,
   logoutUser,
@@ -34,7 +35,7 @@ export function AuthProvider({ children }) {
 
   const handleUpdateProfile = (payload) => {
     if (!currentUser) {
-      throw new Error("No active user session.");
+      throw new Error(getLocalizedMessage("errors.noActiveSession"));
     }
 
     const updatedUser = updateUserProfile(currentUser.id, payload);

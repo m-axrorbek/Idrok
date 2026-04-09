@@ -96,7 +96,11 @@ export function calculateScore(questions, answers, questionTimings = {}) {
   };
 }
 
-export function buildPerformanceSeries(results, fallbackLabel) {
+export function buildPerformanceSeries(
+  results,
+  fallbackLabel,
+  labelResolver = (result) => result.category.toUpperCase()
+) {
   const recent = [...results].slice(0, 6).reverse();
 
   if (!recent.length) {
@@ -107,7 +111,7 @@ export function buildPerformanceSeries(results, fallbackLabel) {
   }
 
   return {
-    labels: recent.map((result) => result.category.toUpperCase()),
+    labels: recent.map((result) => labelResolver(result)),
     data: recent.map((result) => result.percentage),
   };
 }

@@ -1,2027 +1,1822 @@
-﻿[
-    {
-        "id":  "ms_1",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "easy",
-        "question":  "Choose the correct sentence.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "She go to school every day."
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "She goes to school every day."
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "She going to school every day."
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "She gone to school every day."
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "Present simple tense requires \u0027goes\u0027 with \u0027she\u0027."
-    },
-    {
-        "id":  "ms_2",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Vocabulary",
-        "difficulty":  "easy",
-        "question":  "Choose the synonym of \u0027big\u0027.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Small"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Large"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Short"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Tiny"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "Big and large have similar meanings."
-    },
-    {
-        "id":  "ms_3",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "medium",
-        "question":  "Choose the correct form: If I ___ time, I would help you.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "have"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "had"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "will have"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "having"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "Second conditional uses \u0027had\u0027."
-    },
-    {
-        "id":  "ms_4",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Reading",
-        "difficulty":  "medium",
-        "question":  "If a text says \u0027the city never sleeps\u0027, it means:",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "People are always active"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "The city is quiet"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Everyone sleeps early"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "The city is closed"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "It means the city is active all the time."
-    },
-    {
-        "id":  "ms_5",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Word Choice",
-        "difficulty":  "medium",
-        "question":  "Choose the best connector: He was tired, ___ he continued working.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "because"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "however"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "so"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "and"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "However shows contrast."
-    },
-    {
-        "id":  "ms_6",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "medium",
-        "question":  "Choose the correct sentence.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Neither he nor his friends is coming."
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Neither he nor his friends are coming."
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Neither he nor his friends be coming."
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Neither he nor his friends coming."
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "Verb agrees with the closest subject."
-    },
-    {
-        "id":  "ms_7",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Vocabulary",
-        "difficulty":  "easy",
-        "question":  "Choose antonym of \u0027easy\u0027.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Hard"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Simple"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Clear"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Light"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "Hard is opposite of easy."
-    },
-    {
-        "id":  "ms_8",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Inference",
-        "difficulty":  "medium",
-        "question":  "If a student hesitates while speaking, it means:",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "He is confident"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "He is unsure"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "He finished early"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "He is bored"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "Hesitation shows uncertainty."
-    },
-    {
-        "id":  "ms_9",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "easy",
-        "question":  "Choose correct tense: She ___ already finished.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "has"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "have"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "had"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "is"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "Present perfect uses \u0027has\u0027."
-    },
-    {
-        "id":  "ms_10",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Vocabulary",
-        "difficulty":  "medium",
-        "question":  "Choose the closest meaning of \u0027important\u0027.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Significant"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Small"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Weak"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Slow"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "Important = significant."
-    },
-    {
-        "id":  "ms_26",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "medium",
-        "question":  "Choose the correct sentence.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "She don\u0027t like coffee."
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "She doesn\u0027t like coffee."
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "She not like coffee."
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "She no like coffee."
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "Correct form: does not -\u003e doesn\u0027t."
-    },
-    {
-        "id":  "ms_27",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Vocabulary",
-        "difficulty":  "easy",
-        "question":  "Choose synonym of \u0027fast\u0027.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Quick"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Slow"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Late"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Long"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "Fast = quick."
-    },
-    {
-        "id":  "ms_28",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "medium",
-        "question":  "Choose correct form: He ___ playing football.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "like"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "likes"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "liked"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "liking"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "He + likes."
-    },
-    {
-        "id":  "ms_29",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Reading",
-        "difficulty":  "medium",
-        "question":  "If text says \u0027widely used\u0027, it means:",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Rare"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Popular"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Unknown"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Old"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "Widely used = popular."
-    },
-    {
-        "id":  "ms_30",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Word Choice",
-        "difficulty":  "medium",
-        "question":  "Choose correct connector: It was raining, ___ we stayed home.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "so"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "but"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "because"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "although"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "So shows result."
-    },
-    {
-        "id":  "ms_31",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "medium",
-        "question":  "Choose correct tense: They ___ to school yesterday.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "go"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "went"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "gone"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "going"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "Past simple -\u003e went."
-    },
-    {
-        "id":  "ms_32",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Vocabulary",
-        "difficulty":  "easy",
-        "question":  "Choose antonym of \u0027hot\u0027.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Cold"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Warm"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Cool"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Light"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "Hot opposite is cold."
-    },
-    {
-        "id":  "ms_33",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Inference",
-        "difficulty":  "medium",
-        "question":  "If someone speaks fluently, they:",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Speak slowly"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Speak smoothly"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Speak badly"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Speak loudly"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "Fluently = smoothly."
-    },
-    {
-        "id":  "ms_34",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "easy",
-        "question":  "Choose correct form: I ___ a book now.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "read"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "am reading"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "reads"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "reading"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "Present continuous -\u003e am reading."
-    },
-    {
-        "id":  "ms_35",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Vocabulary",
-        "difficulty":  "medium",
-        "question":  "Choose synonym of \u0027happy\u0027.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Sad"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Glad"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Angry"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Tired"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "Happy = glad."
-    },
-    {
-        "id":  "ms_36",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "medium",
-        "question":  "Choose correct: If she ___ earlier, she would catch the bus.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "leave"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "left"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "leaves"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "leaving"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "Second conditional."
-    },
-    {
-        "id":  "ms_37",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Reading",
-        "difficulty":  "medium",
-        "question":  "Main idea of paragraph is:",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Example"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Central point"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Title"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Ending"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "Main idea = central point."
-    },
-    {
-        "id":  "ms_38",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Vocabulary",
-        "difficulty":  "medium",
-        "question":  "Choose meaning of \u0027develop\u0027.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Grow"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Stop"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Break"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Lose"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "Develop = grow."
-    },
-    {
-        "id":  "ms_39",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Word Choice",
-        "difficulty":  "medium",
-        "question":  "Choose correct connector: He studied hard, ___ he passed.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "so"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "but"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "although"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "however"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "So shows result."
-    },
-    {
-        "id":  "ms_40",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "easy",
-        "question":  "Choose correct sentence.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "He have a car."
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "He has a car."
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "He having a car."
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "He hading a car."
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "He -\u003e has."
-    },
-    {
-        "id":  "ms_51",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "easy",
-        "question":  "Choose correct: They ___ playing now.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "is"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "are"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "am"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "be"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "They -\u003e are."
-    },
-    {
-        "id":  "ms_52",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Vocabulary",
-        "difficulty":  "easy",
-        "question":  "Choose synonym of \u0027small\u0027.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Tiny"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Big"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Large"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Tall"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "Small = tiny."
-    },
-    {
-        "id":  "ms_53",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "medium",
-        "question":  "Choose correct tense: I ___ him yesterday.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "see"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "saw"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "seen"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "seeing"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "Past simple -\u003e saw."
-    },
-    {
-        "id":  "ms_54",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Reading",
-        "difficulty":  "medium",
-        "question":  "Supporting details are:",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Main idea"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Extra explanations"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Title"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Conclusion"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "They support main idea."
-    },
-    {
-        "id":  "ms_55",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Word Choice",
-        "difficulty":  "medium",
-        "question":  "Choose connector: She was tired, ___ she finished work.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "but"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "so"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "because"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "and"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "But shows contrast."
-    },
-    {
-        "id":  "ms_56",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "easy",
-        "question":  "Choose correct: He ___ a student.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "are"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "is"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "am"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "be"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "He -\u003e is."
-    },
-    {
-        "id":  "ms_57",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Vocabulary",
-        "difficulty":  "medium",
-        "question":  "Choose meaning of \u0027important\u0027.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Necessary"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Small"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Weak"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Short"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "Important = necessary."
-    },
-    {
-        "id":  "ms_58",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Inference",
-        "difficulty":  "medium",
-        "question":  "If someone speaks confidently, they:",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Are unsure"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Are sure"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Are tired"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Are bored"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "Confidence shows certainty."
-    },
-    {
-        "id":  "ms_59",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "easy",
-        "question":  "Choose correct: We ___ happy.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "is"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "are"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "am"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "be"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "We -\u003e are."
-    },
-    {
-        "id":  "ms_60",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Vocabulary",
-        "difficulty":  "medium",
-        "question":  "Choose synonym of \u0027start\u0027.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Begin"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Stop"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "End"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Close"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "Start = begin."
-    },
-    {
-        "id":  "ms_61",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "medium",
-        "question":  "Choose correct: If I ___ rich, I would travel.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "am"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "was"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "were"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "be"
-                        }
-                    ],
-        "correctAnswer":  "c",
-        "explanation":  "Second conditional -\u003e were."
-    },
-    {
-        "id":  "ms_62",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Reading",
-        "difficulty":  "medium",
-        "question":  "Conclusion means:",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Beginning"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Ending summary"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Example"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Title"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "Conclusion summarizes."
-    },
-    {
-        "id":  "ms_63",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Vocabulary",
-        "difficulty":  "medium",
-        "question":  "Choose meaning of \u0027improve\u0027.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Enhance"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Destroy"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Break"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Stop"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "Improve = enhance."
-    },
-    {
-        "id":  "ms_64",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Word Choice",
-        "difficulty":  "medium",
-        "question":  "Choose correct: He was late ___ traffic.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "because"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "because of"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "so"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "but"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "Because of + noun."
-    },
-    {
-        "id":  "ms_65",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "easy",
-        "question":  "Choose correct: She ___ English.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "study"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "studies"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "studying"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "studied"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "She -\u003e studies."
-    },
-    {
-        "id":  "ms_66",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "medium",
-        "question":  "Choose correct: They ___ finished their work.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "has"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "have"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "had"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "is"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "They -\u003e have (present perfect)."
-    },
-    {
-        "id":  "ms_67",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Vocabulary",
-        "difficulty":  "medium",
-        "question":  "Choose synonym of \u0027important\u0027.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Necessary"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Small"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Weak"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Short"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "Important = necessary."
-    },
-    {
-        "id":  "ms_68",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Inference",
-        "difficulty":  "medium",
-        "question":  "If a person is confident, they:",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Feel unsure"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Feel certain"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Feel tired"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Feel bored"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "Confidence means certainty."
-    },
-    {
-        "id":  "ms_69",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "easy",
-        "question":  "Choose correct: She ___ playing piano.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "is"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "are"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "am"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "be"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "She -\u003e is."
-    },
-    {
-        "id":  "ms_70",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Vocabulary",
-        "difficulty":  "easy",
-        "question":  "Choose antonym of \u0027happy\u0027.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Sad"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Glad"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Joyful"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Excited"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "Happy opposite is sad."
-    },
-    {
-        "id":  "ms_71",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "medium",
-        "question":  "Choose correct: If I ___ more time, I would travel.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "have"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "had"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "will have"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "having"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "Second conditional uses \u0027had\u0027."
-    },
-    {
-        "id":  "ms_72",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Reading",
-        "difficulty":  "medium",
-        "question":  "Main idea means:",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Central point"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Example"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Title"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Ending"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "Main idea = central idea."
-    },
-    {
-        "id":  "ms_73",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Vocabulary",
-        "difficulty":  "medium",
-        "question":  "Choose synonym of \u0027start\u0027.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Begin"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "End"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Stop"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Finish"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "Start = begin."
-    },
-    {
-        "id":  "ms_74",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Word Choice",
-        "difficulty":  "medium",
-        "question":  "Choose connector: He was tired, ___ he continued.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "however"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "so"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "because"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "and"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "However shows contrast."
-    },
-    {
-        "id":  "ms_75",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "easy",
-        "question":  "Choose correct: We ___ going home.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "is"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "are"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "am"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "be"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "We -\u003e are."
-    },
-    {
-        "id":  "ms_76",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Vocabulary",
-        "difficulty":  "medium",
-        "question":  "Choose synonym of \u0027result\u0027.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Outcome"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Start"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Reason"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Cause"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "Result = outcome."
-    },
-    {
-        "id":  "ms_77",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "easy",
-        "question":  "Choose correct: I ___ happy.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "is"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "am"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "are"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "be"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "I -\u003e am."
-    },
-    {
-        "id":  "ms_78",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Inference",
-        "difficulty":  "medium",
-        "question":  "If someone is nervous, they:",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Are calm"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Feel worried"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Are happy"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Are confident"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "Nervous = worried."
-    },
-    {
-        "id":  "ms_79",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Vocabulary",
-        "difficulty":  "medium",
-        "question":  "Choose meaning of \u0027challenge\u0027.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Difficulty"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Easy task"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Nothing"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Answer"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "Challenge = difficulty."
-    },
-    {
-        "id":  "ms_80",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Structure",
-        "difficulty":  "easy",
-        "question":  "A good essay should:",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Be organized"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Be random"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Be short only"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Be unclear"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "Organization is key."
-    },
-    {
-        "id":  "ms_81",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Vocabulary",
-        "difficulty":  "medium",
-        "question":  "Choose synonym of \u0027help\u0027.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Assist"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Stop"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Break"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Leave"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "Help = assist."
-    },
-    {
-        "id":  "ms_82",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "easy",
-        "question":  "Choose correct: He ___ my friend.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "are"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "is"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "am"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "be"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "He -\u003e is."
-    },
-    {
-        "id":  "ms_83",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Inference",
-        "difficulty":  "medium",
-        "question":  "If someone is tired, they:",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Have energy"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Need rest"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Are happy"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Are excited"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "Tired people need rest."
-    },
-    {
-        "id":  "ms_84",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Vocabulary",
-        "difficulty":  "medium",
-        "question":  "Choose meaning of \u0027finish\u0027.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Start"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "End"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Break"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Open"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "Finish = end."
-    },
-    {
-        "id":  "ms_85",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "easy",
-        "question":  "Choose correct: I ___ a student.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "is"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "are"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "am"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "be"
-                        }
-                    ],
-        "correctAnswer":  "c",
-        "explanation":  "I -\u003e am."
-    },
-    {
-        "id":  "ms_86",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Vocabulary",
-        "difficulty":  "easy",
-        "question":  "Choose antonym of \u0027old\u0027.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "New"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Ancient"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Long"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Wide"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "Old opposite is new."
-    },
-    {
-        "id":  "ms_87",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "medium",
-        "question":  "Choose correct: They ___ finished homework.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "has"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "have"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "is"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "are"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "They -\u003e have."
-    },
-    {
-        "id":  "ms_88",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Inference",
-        "difficulty":  "medium",
-        "question":  "If a task is easy, it is:",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Difficult"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Simple"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Hard"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Complex"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "Easy = simple."
-    },
-    {
-        "id":  "ms_89",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Vocabulary",
-        "difficulty":  "medium",
-        "question":  "Choose synonym of \u0027quick\u0027.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Fast"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Slow"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Late"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Weak"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "Quick = fast."
-    },
-    {
-        "id":  "ms_90",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Structure",
-        "difficulty":  "easy",
-        "question":  "A paragraph should have:",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "One main idea"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Many unrelated ideas"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Only questions"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Only answers"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "One paragraph = one idea."
-    },
-    {
-        "id":  "ms_91",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "medium",
-        "question":  "Choose correct: If I ___ rich, I would buy a house.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "am"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "was"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "were"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "be"
-                        }
-                    ],
-        "correctAnswer":  "c",
-        "explanation":  "Second conditional uses \u0027were\u0027."
-    },
-    {
-        "id":  "ms_92",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Vocabulary",
-        "difficulty":  "medium",
-        "question":  "Choose meaning of \u0027increase\u0027.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Grow"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Stop"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Break"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Lose"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "Increase = grow."
-    },
-    {
-        "id":  "ms_93",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Inference",
-        "difficulty":  "medium",
-        "question":  "If someone smiles, they are likely:",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Happy"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Angry"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Sad"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Tired"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "Smile shows happiness."
-    },
-    {
-        "id":  "ms_94",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Vocabulary",
-        "difficulty":  "medium",
-        "question":  "Choose synonym of \u0027smart\u0027.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Intelligent"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Weak"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Slow"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Lazy"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "Smart = intelligent."
-    },
-    {
-        "id":  "ms_95",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "easy",
-        "question":  "Choose correct: She ___ cooking now.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "is"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "are"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "am"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "be"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "She -\u003e is."
-    },
-    {
-        "id":  "ms_96",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Vocabulary",
-        "difficulty":  "easy",
-        "question":  "Choose antonym of \u0027open\u0027.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Close"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Wide"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Big"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Large"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "Open opposite is close."
-    },
-    {
-        "id":  "ms_97",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Inference",
-        "difficulty":  "medium",
-        "question":  "If someone runs fast, they are:",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Slow"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Quick"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Lazy"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Tired"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "Running fast = quick."
-    },
-    {
-        "id":  "ms_98",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Vocabulary",
-        "difficulty":  "medium",
-        "question":  "Choose synonym of \u0027end\u0027.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Finish"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Start"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Open"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "Begin"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "End = finish."
-    },
-    {
-        "id":  "ms_99",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Grammar",
-        "difficulty":  "easy",
-        "question":  "Choose correct: We ___ ready.",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "is"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "are"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "am"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "be"
-                        }
-                    ],
-        "correctAnswer":  "b",
-        "explanation":  "We -\u003e are."
-    },
-    {
-        "id":  "ms_100",
-        "exam":  "milliy-sertifikat",
-        "topic":  "Structure",
-        "difficulty":  "easy",
-        "question":  "Clear writing needs:",
-        "options":  [
-                        {
-                            "id":  "a",
-                            "text":  "Organization"
-                        },
-                        {
-                            "id":  "b",
-                            "text":  "Random ideas"
-                        },
-                        {
-                            "id":  "c",
-                            "text":  "Long sentences only"
-                        },
-                        {
-                            "id":  "d",
-                            "text":  "No structure"
-                        }
-                    ],
-        "correctAnswer":  "a",
-        "explanation":  "Organization improves clarity."
-    }
+[
+  {
+    "id": "ms_1",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Causal Logic",
+    "difficulty": "extra-hard",
+    "question": "Bir tadqiqotda ertalab erta turadigan talabalar yuqori natija ko‘rsatgani aniqlandi. Shundan kelib chiqib, 'erta turish muvaffaqiyat sababidir' degan xulosa chiqarildi. Quyidagilardan qaysi biri bu xulosani ENG KUCHLI zaiflashtiradi?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ba’zi kech turadigan talabalar ham yuqori natija ko‘rsatgan"
+      },
+      {
+        "id": "b",
+        "text": "Erta turadigan talabalar odatda tartibli va reja bilan ishlaydi"
+      },
+      {
+        "id": "c",
+        "text": "Erta turish sog‘liq uchun foydali"
+      },
+      {
+        "id": "d",
+        "text": "Talabalar ko‘pincha kechasi o‘qiydi"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Bu yerda sabab noto‘g‘ri bog‘langan. Asl sabab — tartib va intizom."
+  },
+  {
+    "id": "ms_2",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Formal Logic",
+    "difficulty": "extra-hard",
+    "question": "Agar barcha A lar B bo‘lsa, va hech bir B C emas bo‘lsa, quyidagilardan qaysi biri majburiy to‘g‘ri?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hech bir A C emas"
+      },
+      {
+        "id": "b",
+        "text": "Ba’zi A lar C emas"
+      },
+      {
+        "id": "c",
+        "text": "Barcha C lar A emas"
+      },
+      {
+        "id": "d",
+        "text": "Ba’zi C lar B emas"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "A ⊂ B va B ∩ C = ∅ → A ∩ C = ∅"
+  },
+  {
+    "id": "ms_3",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Inference",
+    "difficulty": "extra-hard",
+    "question": "Muallif: 'Ko‘pchilik muvaffaqiyatni omad bilan izohlaydi, ammo ular mehnatni e’tibordan chetda qoldiradi.' Bu fikrdan qaysi xulosa chiqadi?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Omad muvaffaqiyatning asosiy sababi"
+      },
+      {
+        "id": "b",
+        "text": "Mehnat muvaffaqiyatda muhim rol o‘ynaydi"
+      },
+      {
+        "id": "c",
+        "text": "Muvaffaqiyat tasodifiy"
+      },
+      {
+        "id": "d",
+        "text": "Mehnat muhim emas"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Muallif asosiy sabab sifatida mehnatni ko‘rsatmoqda."
+  },
+  {
+    "id": "ms_4",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Paradox",
+    "difficulty": "extra-hard",
+    "question": "Bir shaharda jinoyatlar kamaydi, lekin xavfsizlik hissi ham kamaydi. Quyidagilardan qaysi biri bu qarama-qarshilikni eng yaxshi tushuntiradi?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Odamlar jinoyatlar haqida ko‘proq eshitmoqda"
+      },
+      {
+        "id": "b",
+        "text": "Jinoyatlar haqiqatan kamaygan"
+      },
+      {
+        "id": "c",
+        "text": "Politsiya soni oshgan"
+      },
+      {
+        "id": "d",
+        "text": "Shahar kengaygan"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Media ta’siri odamlarning hissiyotini o‘zgartiradi."
+  },
+  {
+    "id": "ms_5",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Conditional Logic",
+    "difficulty": "extra-hard",
+    "question": "Agar A → B va B → C bo‘lsa, lekin C noto‘g‘ri bo‘lsa, quyidagilardan qaysi biri to‘g‘ri bo‘lishi mumkin?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A to‘g‘ri"
+      },
+      {
+        "id": "b",
+        "text": "A noto‘g‘ri"
+      },
+      {
+        "id": "c",
+        "text": "B to‘g‘ri"
+      },
+      {
+        "id": "d",
+        "text": "B noto‘g‘ri"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "C noto‘g‘ri → B noto‘g‘ri → A noto‘g‘ri bo‘lishi mumkin"
+  },
+  {
+    "id": "ms_6",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Trap Logic",
+    "difficulty": "extra-hard",
+    "question": "Bir mahsulot reklamasida: 'Bu mahsulotni ishlatganlarning 90% muvaffaqiyatga erishgan' deyiladi. Qaysi variant bu fikrni shubha ostiga qo‘yadi?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mahsulot foydali bo‘lishi mumkin"
+      },
+      {
+        "id": "b",
+        "text": "Muvaffaqiyatga erishganlar allaqachon kuchli bo‘lgan"
+      },
+      {
+        "id": "c",
+        "text": "Mahsulot mashhur"
+      },
+      {
+        "id": "d",
+        "text": "Ko‘pchilik uni ishlatadi"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Selection bias."
+  },
+  {
+    "id": "ms_7",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Inference",
+    "difficulty": "extra-hard",
+    "question": "Agar 'hech bir muvaffaqiyat oson kelmaydi' degan gap to‘g‘ri bo‘lsa, quyidagilardan qaysi biri noto‘g‘ri?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Har bir muvaffaqiyat mehnat talab qiladi"
+      },
+      {
+        "id": "b",
+        "text": "Ba’zi muvaffaqiyatlar oson keladi"
+      },
+      {
+        "id": "c",
+        "text": "Muvaffaqiyat uchun harakat kerak"
+      },
+      {
+        "id": "d",
+        "text": "Muvaffaqiyat qiyinchilik bilan bog‘liq"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Universal gapga zid."
+  },
+  {
+    "id": "ms_8",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Formal Logic",
+    "difficulty": "extra-hard",
+    "question": "Ba’zi A lar B va barcha B lar C bo‘lsa, qaysi xulosa majburiy emas?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ba’zi A lar C"
+      },
+      {
+        "id": "b",
+        "text": "Barcha A lar C"
+      },
+      {
+        "id": "c",
+        "text": "Ba’zi C lar A"
+      },
+      {
+        "id": "d",
+        "text": "Barcha B lar C"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Faqat ba’zi A lar C."
+  },
+  {
+    "id": "ms_9",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Paradox",
+    "difficulty": "extra-hard",
+    "question": "Odamlar sog‘lom ovqatlanishga o‘tmoqda, lekin semizlik oshmoqda. Eng yaxshi tushuntirish?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Odamlar kamroq harakat qilmoqda"
+      },
+      {
+        "id": "b",
+        "text": "Sog‘lom ovqat foydasiz"
+      },
+      {
+        "id": "c",
+        "text": "Ovqat arzonlashgan"
+      },
+      {
+        "id": "d",
+        "text": "Semizlik kamaygan"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Lifestyle factor."
+  },
+  {
+    "id": "ms_10",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Trap",
+    "difficulty": "extra-hard",
+    "question": "Agar biror natija ikki omilga bog‘liq bo‘lsa, faqat bittasini oshirish natijani oshiradimi?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Har doim"
+      },
+      {
+        "id": "b",
+        "text": "Hech qachon"
+      },
+      {
+        "id": "c",
+        "text": "Har doim emas"
+      },
+      {
+        "id": "d",
+        "text": "Faqat ba’zan"
+      }
+    ],
+    "correctAnswer": "c",
+    "explanation": "Multi-variable system."
+  },
+  {
+    "id": "ms_11",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Causal Logic",
+    "difficulty": "hard",
+    "question": "Bir tadqiqotda sport bilan shug‘ullanuvchilar kamroq kasal bo‘lishi aniqlangan. 'Sport kasallikni kamaytiradi' degan xulosa chiqarildi. Qaysi variant bu xulosani eng kuchli zaiflashtiradi?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sport foydali"
+      },
+      {
+        "id": "b",
+        "text": "Sportchilar sog‘lom turmush tarziga ega"
+      },
+      {
+        "id": "c",
+        "text": "Sport mashhur"
+      },
+      {
+        "id": "d",
+        "text": "Kasal odamlar sport qilmaydi"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "To‘g‘ri javob yashirin omil yoki muqobil sababni ko‘rsatadi: Sportchilar sog‘lom turmush tarziga ega."
+  },
+  {
+    "id": "ms_12",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Formal Logic",
+    "difficulty": "hard",
+    "question": "Agar barcha A lar B va ba’zi B lar C bo‘lsa, qaysi xulosa majburiy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ba’zi A lar C"
+      },
+      {
+        "id": "b",
+        "text": "Barcha A lar C"
+      },
+      {
+        "id": "c",
+        "text": "Hech biri emas"
+      },
+      {
+        "id": "d",
+        "text": "Aniqlanmaydi"
+      }
+    ],
+    "correctAnswer": "d",
+    "explanation": "Berilgan premisalardan kelib chiqadigan eng to‘g‘ri natija shu: Aniqlanmaydi."
+  },
+  {
+    "id": "ms_13",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Formal Logic",
+    "difficulty": "hard",
+    "question": "Agar 'hech bir talabalar kechikmaydi' noto‘g‘ri bo‘lsa, nimani anglatadi?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hech kim kechikmaydi"
+      },
+      {
+        "id": "b",
+        "text": "Ba’zi talabalar kechikadi"
+      },
+      {
+        "id": "c",
+        "text": "Barcha talabalar kechikadi"
+      },
+      {
+        "id": "d",
+        "text": "Aniq emas"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Berilgan premisalardan kelib chiqadigan eng to‘g‘ri natija shu: Ba’zi talabalar kechikadi."
+  },
+  {
+    "id": "ms_14",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Conditional Logic",
+    "difficulty": "hard",
+    "question": "Agar A → B va B noto‘g‘ri bo‘lsa, A haqida nima deyish mumkin?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A noto‘g‘ri"
+      },
+      {
+        "id": "b",
+        "text": "A to‘g‘ri"
+      },
+      {
+        "id": "c",
+        "text": "Aniqlanmaydi"
+      },
+      {
+        "id": "d",
+        "text": "A majburiy noto‘g‘ri"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Implikatsiya qoidalari asosida mos javob shu: A noto‘g‘ri."
+  },
+  {
+    "id": "ms_15",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Trap Logic",
+    "difficulty": "hard",
+    "question": "Bir kompaniyada reklamadan keyin sotuv oshdi. Qaysi variant noto‘g‘ri xulosa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reklama ta’sir qilgan bo‘lishi mumkin"
+      },
+      {
+        "id": "b",
+        "text": "Reklama sabab bo‘lgan"
+      },
+      {
+        "id": "c",
+        "text": "Boshqa omillar ham bo‘lishi mumkin"
+      },
+      {
+        "id": "d",
+        "text": "Talab oshgan bo‘lishi mumkin"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Bu savolda mantiqiy xato yoki noto‘g‘ri umumlashtirish shu variant bilan ochiladi: Reklama sabab bo‘lgan."
+  },
+  {
+    "id": "ms_16",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Formal Logic",
+    "difficulty": "hard",
+    "question": "Agar barcha B lar C va ba’zi A lar B bo‘lsa, qaysi xulosa to‘g‘ri?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ba’zi A lar C"
+      },
+      {
+        "id": "b",
+        "text": "Barcha A lar C"
+      },
+      {
+        "id": "c",
+        "text": "Hech biri emas"
+      },
+      {
+        "id": "d",
+        "text": "Aniqlanmaydi"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Berilgan premisalardan kelib chiqadigan eng to‘g‘ri natija shu: Ba’zi A lar C."
+  },
+  {
+    "id": "ms_17",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Causal Logic",
+    "difficulty": "hard",
+    "question": "Bir mahsulotni ishlatganlar muvaffaqiyatga erishgan. Qaysi variant bu xulosani kuchsizlantiradi?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mahsulot mashhur"
+      },
+      {
+        "id": "b",
+        "text": "Muvaffaqiyatli odamlar uni ko‘proq ishlatadi"
+      },
+      {
+        "id": "c",
+        "text": "Mahsulot foydali"
+      },
+      {
+        "id": "d",
+        "text": "Mahsulot arzon"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "To‘g‘ri javob yashirin omil yoki muqobil sababni ko‘rsatadi: Muvaffaqiyatli odamlar uni ko‘proq ishlatadi."
+  },
+  {
+    "id": "ms_18",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Formal Logic",
+    "difficulty": "hard",
+    "question": "Agar barcha A lar B emas bo‘lsa, qaysi xulosa to‘g‘ri?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A ∩ B = ∅"
+      },
+      {
+        "id": "b",
+        "text": "Ba’zi A lar B"
+      },
+      {
+        "id": "c",
+        "text": "Barcha B lar A"
+      },
+      {
+        "id": "d",
+        "text": "Aniqlanmaydi"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Berilgan premisalardan kelib chiqadigan eng to‘g‘ri natija shu: A ∩ B = ∅."
+  },
+  {
+    "id": "ms_19",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Trap Logic",
+    "difficulty": "hard",
+    "question": "Ko‘p o‘qigan talabalar yaxshi natija ko‘rsatdi. Qaysi xulosa noto‘g‘ri?",
+    "options": [
+      {
+        "id": "a",
+        "text": "O‘qish foydali"
+      },
+      {
+        "id": "b",
+        "text": "O‘qish sabab"
+      },
+      {
+        "id": "c",
+        "text": "Boshqa omillar ham bor"
+      },
+      {
+        "id": "d",
+        "text": "Intizom muhim"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Bu savolda mantiqiy xato yoki noto‘g‘ri umumlashtirish shu variant bilan ochiladi: O‘qish sabab."
+  },
+  {
+    "id": "ms_20",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Formal Logic",
+    "difficulty": "hard",
+    "question": "Agar 'barcha A lar B' noto‘g‘ri bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ba’zi A lar B emas"
+      },
+      {
+        "id": "b",
+        "text": "Hech biri emas"
+      },
+      {
+        "id": "c",
+        "text": "Barcha A lar B"
+      },
+      {
+        "id": "d",
+        "text": "Aniq emas"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Berilgan premisalardan kelib chiqadigan eng to‘g‘ri natija shu: Ba’zi A lar B emas."
+  },
+  {
+    "id": "ms_21",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Conditional Logic",
+    "difficulty": "hard",
+    "question": "Agar A → B va A to‘g‘ri bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "B noto‘g‘ri"
+      },
+      {
+        "id": "b",
+        "text": "B to‘g‘ri"
+      },
+      {
+        "id": "c",
+        "text": "Aniqlanmaydi"
+      },
+      {
+        "id": "d",
+        "text": "B mumkin emas"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Implikatsiya qoidalari asosida mos javob shu: B to‘g‘ri."
+  },
+  {
+    "id": "ms_22",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Trap Logic",
+    "difficulty": "hard",
+    "question": "Qaysi holatda sabab-natija xato?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A sabab B"
+      },
+      {
+        "id": "b",
+        "text": "A va B birga bo‘lgan"
+      },
+      {
+        "id": "c",
+        "text": "A B dan oldin bo‘lgan"
+      },
+      {
+        "id": "d",
+        "text": "A B ni keltirib chiqargan"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Bu savolda mantiqiy xato yoki noto‘g‘ri umumlashtirish shu variant bilan ochiladi: A va B birga bo‘lgan."
+  },
+  {
+    "id": "ms_23",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Formal Logic",
+    "difficulty": "hard",
+    "question": "Agar ba’zi A lar B va ba’zi B lar C bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ba’zi A lar C"
+      },
+      {
+        "id": "b",
+        "text": "Hech biri emas"
+      },
+      {
+        "id": "c",
+        "text": "Majburiy emas"
+      },
+      {
+        "id": "d",
+        "text": "Barcha A lar C"
+      }
+    ],
+    "correctAnswer": "c",
+    "explanation": "Berilgan premisalardan kelib chiqadigan eng to‘g‘ri natija shu: Majburiy emas."
+  },
+  {
+    "id": "ms_24",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Formal Logic",
+    "difficulty": "hard",
+    "question": "Agar hech bir A C emas bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A ∩ C = ∅"
+      },
+      {
+        "id": "b",
+        "text": "Ba’zi A lar C"
+      },
+      {
+        "id": "c",
+        "text": "Barcha C lar A"
+      },
+      {
+        "id": "d",
+        "text": "Aniqlanmaydi"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Berilgan premisalardan kelib chiqadigan eng to‘g‘ri natija shu: A ∩ C = ∅."
+  },
+  {
+    "id": "ms_25",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Logic",
+    "difficulty": "hard",
+    "question": "Agar natija ikki omilga bog‘liq bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bitta omil yetarli"
+      },
+      {
+        "id": "b",
+        "text": "Har doim natija bo‘ladi"
+      },
+      {
+        "id": "c",
+        "text": "Bitta omil yetmasligi mumkin"
+      },
+      {
+        "id": "d",
+        "text": "Natija yo‘q"
+      }
+    ],
+    "correctAnswer": "c",
+    "explanation": "To‘g‘ri javob: Bitta omil yetmasligi mumkin."
+  },
+  {
+    "id": "ms_36",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Causal Logic",
+    "difficulty": "hard",
+    "question": "Tadqiqot: onlayn darsga qatnashganlar yuqori natija ko‘rsatdi. 'Onlayn dars natijani oshiradi' xulosasini qaysi variant eng kuchli zaiflashtiradi?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Onlayn darslar qulay"
+      },
+      {
+        "id": "b",
+        "text": "Faol va intizomli talabalar ko‘proq onlayn darsga qatnashadi"
+      },
+      {
+        "id": "c",
+        "text": "O‘qituvchilar tajribali"
+      },
+      {
+        "id": "d",
+        "text": "Talabalar darsni yozib oladi"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "To‘g‘ri javob yashirin omil yoki muqobil sababni ko‘rsatadi: Faol va intizomli talabalar ko‘proq onlayn darsga qatnashadi."
+  },
+  {
+    "id": "ms_37",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Formal Logic",
+    "difficulty": "hard",
+    "question": "Agar barcha A lar B va barcha C lar B bo‘lsa, qaysi xulosa majburiy emas?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A va C kesishishi mumkin"
+      },
+      {
+        "id": "b",
+        "text": "A va C aloqasiz bo‘lishi mumkin"
+      },
+      {
+        "id": "c",
+        "text": "Barcha A lar C"
+      },
+      {
+        "id": "d",
+        "text": "A va C umumiy elementga ega bo‘lishi mumkin"
+      }
+    ],
+    "correctAnswer": "c",
+    "explanation": "Berilgan premisalardan kelib chiqadigan eng to‘g‘ri natija shu: Barcha A lar C."
+  },
+  {
+    "id": "ms_38",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Conditional Logic",
+    "difficulty": "hard",
+    "question": "Agar A → B, B → C, lekin C noto‘g‘ri bo‘lsa, qaysi xulosa to‘g‘ri?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A noto‘g‘ri bo‘lishi mumkin"
+      },
+      {
+        "id": "b",
+        "text": "A to‘g‘ri"
+      },
+      {
+        "id": "c",
+        "text": "B to‘g‘ri"
+      },
+      {
+        "id": "d",
+        "text": "C to‘g‘ri"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Implikatsiya qoidalari asosida mos javob shu: A noto‘g‘ri bo‘lishi mumkin."
+  },
+  {
+    "id": "ms_39",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Paradox",
+    "difficulty": "hard",
+    "question": "Bir shaharda velosiped yo‘llari ko‘paydi va mashina tirbandligi oshdi. Eng yaxshi tushuntirish?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Velosipedlar mashinalarni to‘smoqda"
+      },
+      {
+        "id": "b",
+        "text": "Yangi yo‘llar ko‘proq mashinalarni jalb qilgan"
+      },
+      {
+        "id": "c",
+        "text": "Odamlar velosiped ishlatmoqda"
+      },
+      {
+        "id": "d",
+        "text": "Yo‘llar toraygan"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Bu variant kuzatilgan holatdagi qarama-qarshilikni eng yaxshi tushuntiradi: Yangi yo‘llar ko‘proq mashinalarni jalb qilgan."
+  },
+  {
+    "id": "ms_40",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Formal Logic",
+    "difficulty": "hard",
+    "question": "Agar 'ba’zi A lar B emas' bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A ∩ B ≠ ∅"
+      },
+      {
+        "id": "b",
+        "text": "A ning bir qismi B dan tashqarida"
+      },
+      {
+        "id": "c",
+        "text": "Barcha A lar B emas"
+      },
+      {
+        "id": "d",
+        "text": "Barcha B lar A"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Berilgan premisalardan kelib chiqadigan eng to‘g‘ri natija shu: A ning bir qismi B dan tashqarida."
+  },
+  {
+    "id": "ms_41",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Trap Logic",
+    "difficulty": "hard",
+    "question": "Bir kursni tugatganlar ish topdi. Qaysi xulosa xato?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Kurs yordam bergan bo‘lishi mumkin"
+      },
+      {
+        "id": "b",
+        "text": "Kurs ish topishga sabab"
+      },
+      {
+        "id": "c",
+        "text": "Talab yuqori bo‘lgan"
+      },
+      {
+        "id": "d",
+        "text": "Boshqa omillar ham bor"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Bu savolda mantiqiy xato yoki noto‘g‘ri umumlashtirish shu variant bilan ochiladi: Kurs ish topishga sabab."
+  },
+  {
+    "id": "ms_42",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Conditional Logic",
+    "difficulty": "hard",
+    "question": "Agar A → B va ¬B bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "¬A"
+      },
+      {
+        "id": "b",
+        "text": "A"
+      },
+      {
+        "id": "c",
+        "text": "B"
+      },
+      {
+        "id": "d",
+        "text": "Aniqlanmaydi"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Implikatsiya qoidalari asosida mos javob shu: ¬A."
+  },
+  {
+    "id": "ms_43",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Formal Logic",
+    "difficulty": "hard",
+    "question": "Agar barcha A lar B va ba’zi C lar A bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ba’zi C lar B"
+      },
+      {
+        "id": "b",
+        "text": "Barcha C lar B"
+      },
+      {
+        "id": "c",
+        "text": "Hech biri emas"
+      },
+      {
+        "id": "d",
+        "text": "Aniqlanmaydi"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Berilgan premisalardan kelib chiqadigan eng to‘g‘ri natija shu: Ba’zi C lar B."
+  },
+  {
+    "id": "ms_44",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Logic",
+    "difficulty": "hard",
+    "question": "Agar ikkita hodisa birga sodir bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Biri sabab"
+      },
+      {
+        "id": "b",
+        "text": "Tasodif bo‘lishi mumkin"
+      },
+      {
+        "id": "c",
+        "text": "Majburiy bog‘liq"
+      },
+      {
+        "id": "d",
+        "text": "Har doim sabab"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "To‘g‘ri javob: Tasodif bo‘lishi mumkin."
+  },
+  {
+    "id": "ms_45",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Formal Logic",
+    "difficulty": "hard",
+    "question": "Agar 'hech bir A B emas' va 'ba’zi B lar C' bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ba’zi C lar A emas"
+      },
+      {
+        "id": "b",
+        "text": "Barcha C lar A"
+      },
+      {
+        "id": "c",
+        "text": "Ba’zi A lar C"
+      },
+      {
+        "id": "d",
+        "text": "Aniqlanmaydi"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Berilgan premisalardan kelib chiqadigan eng to‘g‘ri natija shu: Ba’zi C lar A emas."
+  },
+  {
+    "id": "ms_46",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Logic",
+    "difficulty": "hard",
+    "question": "Bir kompaniyada ish vaqti qisqartirildi va samaradorlik oshdi. Qaysi tushuntirish eng kuchli?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ishchilar ko‘proq dam olgan"
+      },
+      {
+        "id": "b",
+        "text": "Yangi menejer kelgan"
+      },
+      {
+        "id": "c",
+        "text": "Ish hajmi kamaygan"
+      },
+      {
+        "id": "d",
+        "text": "Bozor talab oshgan"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "To‘g‘ri javob: Ishchilar ko‘proq dam olgan."
+  },
+  {
+    "id": "ms_47",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Formal Logic",
+    "difficulty": "hard",
+    "question": "Agar barcha A lar B va barcha B lar C bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A ⊂ C"
+      },
+      {
+        "id": "b",
+        "text": "C ⊂ A"
+      },
+      {
+        "id": "c",
+        "text": "A va C aloqasiz"
+      },
+      {
+        "id": "d",
+        "text": "Hech biri emas"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Berilgan premisalardan kelib chiqadigan eng to‘g‘ri natija shu: A ⊂ C."
+  },
+  {
+    "id": "ms_48",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Logic",
+    "difficulty": "hard",
+    "question": "Agar natija 3 omilga bog‘liq bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "1 tasi yetadi"
+      },
+      {
+        "id": "b",
+        "text": "Hammasi kerak bo‘lishi mumkin"
+      },
+      {
+        "id": "c",
+        "text": "Faqat bittasi muhim"
+      },
+      {
+        "id": "d",
+        "text": "Natija tasodif"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "To‘g‘ri javob: Hammasi kerak bo‘lishi mumkin."
+  },
+  {
+    "id": "ms_49",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Trap Logic",
+    "difficulty": "hard",
+    "question": "Qaysi xulosa noto‘g‘ri umumlashtirish?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bir nechta holatdan umumiy xulosa chiqarish"
+      },
+      {
+        "id": "b",
+        "text": "Katta sampledan xulosa chiqarish"
+      },
+      {
+        "id": "c",
+        "text": "Statistik tahlil"
+      },
+      {
+        "id": "d",
+        "text": "Dalilga asoslanish"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Bu savolda mantiqiy xato yoki noto‘g‘ri umumlashtirish shu variant bilan ochiladi: Bir nechta holatdan umumiy xulosa chiqarish."
+  },
+  {
+    "id": "ms_50",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Conditional Logic",
+    "difficulty": "hard",
+    "question": "Agar A → B va B → C, lekin A noto‘g‘ri bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "C noto‘g‘ri"
+      },
+      {
+        "id": "b",
+        "text": "Hech narsa majburiy emas"
+      },
+      {
+        "id": "c",
+        "text": "B noto‘g‘ri"
+      },
+      {
+        "id": "d",
+        "text": "C to‘g‘ri"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Implikatsiya qoidalari asosida mos javob shu: Hech narsa majburiy emas."
+  },
+  {
+    "id": "ms_51",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Trap Logic",
+    "difficulty": "hard",
+    "question": "Bir dori ishlatildi va kasallik kamaydi. Qaysi xulosa noto‘g‘ri?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dori sabab bo‘lishi mumkin"
+      },
+      {
+        "id": "b",
+        "text": "Dori aniq sabab"
+      },
+      {
+        "id": "c",
+        "text": "Boshqa omillar bo‘lishi mumkin"
+      },
+      {
+        "id": "d",
+        "text": "Davr o‘zgargan"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Bu savolda mantiqiy xato yoki noto‘g‘ri umumlashtirish shu variant bilan ochiladi: Dori aniq sabab."
+  },
+  {
+    "id": "ms_52",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Formal Logic",
+    "difficulty": "hard",
+    "question": "Agar barcha A lar B emas bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A ∩ B = ∅"
+      },
+      {
+        "id": "b",
+        "text": "Ba’zi A lar B"
+      },
+      {
+        "id": "c",
+        "text": "Barcha B lar A"
+      },
+      {
+        "id": "d",
+        "text": "Aniqlanmaydi"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Berilgan premisalardan kelib chiqadigan eng to‘g‘ri natija shu: A ∩ B = ∅."
+  },
+  {
+    "id": "ms_53",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Logic",
+    "difficulty": "hard",
+    "question": "Qaysi variant eng kuchli sababni ko‘rsatadi?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Birga sodir bo‘lish"
+      },
+      {
+        "id": "b",
+        "text": "Oldin sodir bo‘lish"
+      },
+      {
+        "id": "c",
+        "text": "Boshqa omillar yo‘qligi"
+      },
+      {
+        "id": "d",
+        "text": "Tasodif"
+      }
+    ],
+    "correctAnswer": "c",
+    "explanation": "To‘g‘ri javob: Boshqa omillar yo‘qligi."
+  },
+  {
+    "id": "ms_54",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Formal Logic",
+    "difficulty": "hard",
+    "question": "Agar ba’zi A lar B va ba’zi B lar C emas bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ba’zi A lar C emas"
+      },
+      {
+        "id": "b",
+        "text": "Barcha A lar C"
+      },
+      {
+        "id": "c",
+        "text": "Aniqlanmaydi"
+      },
+      {
+        "id": "d",
+        "text": "Hech biri emas"
+      }
+    ],
+    "correctAnswer": "c",
+    "explanation": "Berilgan premisalardan kelib chiqadigan eng to‘g‘ri natija shu: Aniqlanmaydi."
+  },
+  {
+    "id": "ms_55",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Formal Logic",
+    "difficulty": "hard",
+    "question": "Agar 'barcha muvaffaqiyat sababli' bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hech biri tasodifiy emas"
+      },
+      {
+        "id": "b",
+        "text": "Ba’zilari tasodifiy"
+      },
+      {
+        "id": "c",
+        "text": "Sabab yo‘q"
+      },
+      {
+        "id": "d",
+        "text": "Aniqlanmaydi"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Berilgan premisalardan kelib chiqadigan eng to‘g‘ri natija shu: Hech biri tasodifiy emas."
+  },
+  {
+    "id": "ms_56",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Trap Logic",
+    "difficulty": "hard",
+    "question": "Qaysi variant correlation emas causation?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A va B birga sodir bo‘lgan"
+      },
+      {
+        "id": "b",
+        "text": "A B ni keltirib chiqarganligi isbotlangan"
+      },
+      {
+        "id": "c",
+        "text": "A B dan oldin sodir bo‘lgan"
+      },
+      {
+        "id": "d",
+        "text": "A va B bog‘liq"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Bu savolda mantiqiy xato yoki noto‘g‘ri umumlashtirish shu variant bilan ochiladi: A B ni keltirib chiqarganligi isbotlangan."
+  },
+  {
+    "id": "ms_57",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Conditional Logic",
+    "difficulty": "hard",
+    "question": "Agar A → B va ¬A bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "B noto‘g‘ri"
+      },
+      {
+        "id": "b",
+        "text": "B to‘g‘ri"
+      },
+      {
+        "id": "c",
+        "text": "Aniqlanmaydi"
+      },
+      {
+        "id": "d",
+        "text": "B majburiy emas"
+      }
+    ],
+    "correctAnswer": "c",
+    "explanation": "Implikatsiya qoidalari asosida mos javob shu: Aniqlanmaydi."
+  },
+  {
+    "id": "ms_58",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Formal Logic",
+    "difficulty": "hard",
+    "question": "Agar barcha A lar B va ba’zi B lar C bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A va C kesishadi"
+      },
+      {
+        "id": "b",
+        "text": "Majburiy emas"
+      },
+      {
+        "id": "c",
+        "text": "Barcha A lar C"
+      },
+      {
+        "id": "d",
+        "text": "Hech biri emas"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Berilgan premisalardan kelib chiqadigan eng to‘g‘ri natija shu: Majburiy emas."
+  },
+  {
+    "id": "ms_59",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Logic",
+    "difficulty": "hard",
+    "question": "Qaysi variant eng kuchli dalil?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shaxsiy fikr"
+      },
+      {
+        "id": "b",
+        "text": "Statistik isbot"
+      },
+      {
+        "id": "c",
+        "text": "Taxmin"
+      },
+      {
+        "id": "d",
+        "text": "Misol"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "To‘g‘ri javob: Statistik isbot."
+  },
+  {
+    "id": "ms_60",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Formal Logic",
+    "difficulty": "hard",
+    "question": "Agar hech bir A B emas va ba’zi C lar B bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ba’zi C lar A emas"
+      },
+      {
+        "id": "b",
+        "text": "Barcha C lar A"
+      },
+      {
+        "id": "c",
+        "text": "Ba’zi A lar C"
+      },
+      {
+        "id": "d",
+        "text": "Aniqlanmaydi"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Berilgan premisalardan kelib chiqadigan eng to‘g‘ri natija shu: Ba’zi C lar A emas."
+  },
+  {
+    "id": "ms_61",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Logic",
+    "difficulty": "hard",
+    "question": "Agar natija bir nechta omilga bog‘liq bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Har doim 1 ta sabab yetadi"
+      },
+      {
+        "id": "b",
+        "text": "Ba’zan barcha kerak"
+      },
+      {
+        "id": "c",
+        "text": "Hech biri kerak emas"
+      },
+      {
+        "id": "d",
+        "text": "Tasodif"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "To‘g‘ri javob: Ba’zan barcha kerak."
+  },
+  {
+    "id": "ms_62",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Formal Logic",
+    "difficulty": "hard",
+    "question": "Agar barcha A lar B va barcha B lar C emas bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hech bir A C emas"
+      },
+      {
+        "id": "b",
+        "text": "Ba’zi A lar C"
+      },
+      {
+        "id": "c",
+        "text": "Barcha C lar A"
+      },
+      {
+        "id": "d",
+        "text": "Aniqlanmaydi"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Berilgan premisalardan kelib chiqadigan eng to‘g‘ri natija shu: Hech bir A C emas."
+  },
+  {
+    "id": "ms_63",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Logic",
+    "difficulty": "hard",
+    "question": "Qaysi variant weakest argument?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dalil bilan"
+      },
+      {
+        "id": "b",
+        "text": "Statistika bilan"
+      },
+      {
+        "id": "c",
+        "text": "Taxmin bilan"
+      },
+      {
+        "id": "d",
+        "text": "Isbot bilan"
+      }
+    ],
+    "correctAnswer": "c",
+    "explanation": "To‘g‘ri javob: Taxmin bilan."
+  },
+  {
+    "id": "ms_64",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Conditional Logic",
+    "difficulty": "hard",
+    "question": "Agar A → B va B → C va C → D bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A → D"
+      },
+      {
+        "id": "b",
+        "text": "D → A"
+      },
+      {
+        "id": "c",
+        "text": "B → A"
+      },
+      {
+        "id": "d",
+        "text": "Aniqlanmaydi"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Implikatsiya qoidalari asosida mos javob shu: A → D."
+  },
+  {
+    "id": "ms_65",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Trap Logic",
+    "difficulty": "hard",
+    "question": "Qaysi variant false cause?",
+    "options": [
+      {
+        "id": "a",
+        "text": "A dan keyin B bo‘ldi → A sabab"
+      },
+      {
+        "id": "b",
+        "text": "A isbotlangan sabab"
+      },
+      {
+        "id": "c",
+        "text": "A va B bog‘liq emas"
+      },
+      {
+        "id": "d",
+        "text": "B boshqa sababga ega"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Bu savolda mantiqiy xato yoki noto‘g‘ri umumlashtirish shu variant bilan ochiladi: A dan keyin B bo‘ldi → A sabab."
+  },
+  {
+    "id": "ms_66",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Formal Logic",
+    "difficulty": "hard",
+    "question": "Agar 'ba’zi A lar B emas' bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A ning bir qismi B dan tashqarida"
+      },
+      {
+        "id": "b",
+        "text": "Barcha A lar B"
+      },
+      {
+        "id": "c",
+        "text": "Barcha B lar A"
+      },
+      {
+        "id": "d",
+        "text": "Aniqlanmaydi"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Berilgan premisalardan kelib chiqadigan eng to‘g‘ri natija shu: A ning bir qismi B dan tashqarida."
+  },
+  {
+    "id": "ms_67",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Trap Logic",
+    "difficulty": "hard",
+    "question": "Qaysi xulosa overgeneralization?",
+    "options": [
+      {
+        "id": "a",
+        "text": "1 ta misoldan umumiy xulosa"
+      },
+      {
+        "id": "b",
+        "text": "Katta statistikadan xulosa"
+      },
+      {
+        "id": "c",
+        "text": "Ilmiy tahlil"
+      },
+      {
+        "id": "d",
+        "text": "Ma’lumot asosida"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Bu savolda mantiqiy xato yoki noto‘g‘ri umumlashtirish shu variant bilan ochiladi: 1 ta misoldan umumiy xulosa."
+  },
+  {
+    "id": "ms_68",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Conditional Logic",
+    "difficulty": "hard",
+    "question": "Agar A → B va B → C, lekin B noto‘g‘ri bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A noto‘g‘ri bo‘lishi mumkin"
+      },
+      {
+        "id": "b",
+        "text": "C noto‘g‘ri"
+      },
+      {
+        "id": "c",
+        "text": "A to‘g‘ri"
+      },
+      {
+        "id": "d",
+        "text": "Aniqlanmaydi"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Implikatsiya qoidalari asosida mos javob shu: A noto‘g‘ri bo‘lishi mumkin."
+  },
+  {
+    "id": "ms_69",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Logic",
+    "difficulty": "hard",
+    "question": "Qaysi variant eng kuchli isbot?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shaxsiy tajriba"
+      },
+      {
+        "id": "b",
+        "text": "Statistik natija"
+      },
+      {
+        "id": "c",
+        "text": "Taxmin"
+      },
+      {
+        "id": "d",
+        "text": "Gap"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "To‘g‘ri javob: Statistik natija."
+  },
+  {
+    "id": "ms_70",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Formal Logic",
+    "difficulty": "hard",
+    "question": "Agar barcha A lar B va hech bir B C emas bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A ∩ C = ∅"
+      },
+      {
+        "id": "b",
+        "text": "Ba’zi A lar C"
+      },
+      {
+        "id": "c",
+        "text": "Barcha C lar A"
+      },
+      {
+        "id": "d",
+        "text": "Aniqlanmaydi"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Berilgan premisalardan kelib chiqadigan eng to‘g‘ri natija shu: A ∩ C = ∅."
+  },
+  {
+    "id": "ms_71",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Trap Logic",
+    "difficulty": "hard",
+    "question": "Qaysi variant logical fallacy?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dalil bilan isbot"
+      },
+      {
+        "id": "b",
+        "text": "Correlationni sabab deb olish"
+      },
+      {
+        "id": "c",
+        "text": "Statistika"
+      },
+      {
+        "id": "d",
+        "text": "Tahlil"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Bu savolda mantiqiy xato yoki noto‘g‘ri umumlashtirish shu variant bilan ochiladi: Correlationni sabab deb olish."
+  },
+  {
+    "id": "ms_72",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Formal Logic",
+    "difficulty": "hard",
+    "question": "Agar ba’zi A lar B va barcha B lar C bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ba’zi A lar C"
+      },
+      {
+        "id": "b",
+        "text": "Barcha A lar C"
+      },
+      {
+        "id": "c",
+        "text": "Hech biri emas"
+      },
+      {
+        "id": "d",
+        "text": "Aniqlanmaydi"
+      }
+    ],
+    "correctAnswer": "a",
+    "explanation": "Berilgan premisalardan kelib chiqadigan eng to‘g‘ri natija shu: Ba’zi A lar C."
+  },
+  {
+    "id": "ms_73",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Logic",
+    "difficulty": "hard",
+    "question": "Qaysi variant strongest reasoning?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Taxmin"
+      },
+      {
+        "id": "b",
+        "text": "Dalil + tahlil"
+      },
+      {
+        "id": "c",
+        "text": "Fikr"
+      },
+      {
+        "id": "d",
+        "text": "Gap"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "To‘g‘ri javob: Dalil + tahlil."
+  },
+  {
+    "id": "ms_74",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Conditional Logic",
+    "difficulty": "hard",
+    "question": "Agar A → B va B → C, va C to‘g‘ri bo‘lsa:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A to‘g‘ri"
+      },
+      {
+        "id": "b",
+        "text": "B to‘g‘ri bo‘lishi mumkin"
+      },
+      {
+        "id": "c",
+        "text": "A noto‘g‘ri"
+      },
+      {
+        "id": "d",
+        "text": "Aniqlanmaydi"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Implikatsiya qoidalari asosida mos javob shu: B to‘g‘ri bo‘lishi mumkin."
+  },
+  {
+    "id": "ms_75",
+    "category": "milliy-sertifikat",
+    "exam": "milliy-sertifikat",
+    "topic": "Trap Logic",
+    "difficulty": "hard",
+    "question": "Qaysi variant eng kuchli xulosa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dalilsiz fikr"
+      },
+      {
+        "id": "b",
+        "text": "Dalilga asoslangan xulosa"
+      },
+      {
+        "id": "c",
+        "text": "Taxmin"
+      },
+      {
+        "id": "d",
+        "text": "Shubha"
+      }
+    ],
+    "correctAnswer": "b",
+    "explanation": "Bu savolda mantiqiy xato yoki noto‘g‘ri umumlashtirish shu variant bilan ochiladi: Dalilga asoslangan xulosa."
+  }
 ]

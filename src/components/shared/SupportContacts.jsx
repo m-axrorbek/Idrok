@@ -1,10 +1,13 @@
-import { motion } from "framer-motion";
+﻿import { motion } from "framer-motion";
 import { ArrowUpRight, PhoneCall, ShieldCheck, Sparkles } from "lucide-react";
+import useLanguage from "@/hooks/useLanguage";
 import { supportContacts } from "@/data/support";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 
 export default function SupportContacts({ compact = false }) {
+  const { t } = useLanguage();
+
   return (
     <Card className="overflow-hidden rounded-[28px] border-white/30 bg-gradient-to-br from-sky-500/12 via-indigo-500/12 to-purple-500/12 min-[360px]:rounded-[36px]">
       <CardContent className="p-5 min-[360px]:p-6 sm:p-8">
@@ -12,18 +15,18 @@ export default function SupportContacts({ compact = false }) {
           <div className="max-w-2xl">
             <Badge variant="secondary" className="w-fit border-white/30 bg-white/60 px-3 py-1.5 dark:bg-slate-900/50">
               <Sparkles className="mr-2 h-3.5 w-3.5" />
-              Bog'lanish uchun
+              {t("support.badge")}
             </Badge>
             <h3 className="mt-4 font-display text-2xl font-semibold leading-tight min-[360px]:text-3xl">
-              Savol bo'lsa, biz bilan bevosita bog'laning.
+              {t("support.title")}
             </h3>
             <p className="mt-3 max-w-xl text-sm leading-6 text-muted-foreground min-[360px]:text-base">
-              BilimScore bo'yicha savollar, takliflar yoki hamkorlik uchun quyidagi raqamlar orqali tez va qulay tarzda murojaat qilishingiz mumkin.
+              {t("support.description")}
             </p>
             {!compact ? (
               <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/60 px-4 py-2 text-sm text-muted-foreground dark:border-white/10 dark:bg-slate-900/50">
                 <ShieldCheck className="h-4 w-4 text-emerald-500" />
-                Tezkor aloqa va ishonchli support
+                {t("support.trusted")}
               </div>
             ) : null}
           </div>
@@ -54,7 +57,7 @@ export default function SupportContacts({ compact = false }) {
                       className="inline-flex h-9 shrink-0 items-center gap-1.5 rounded-full border border-primary/20 bg-primary/10 px-3 text-xs font-semibold text-primary transition-all duration-300 hover:bg-primary hover:text-white"
                     >
                       <PhoneCall className="h-3.5 w-3.5" />
-                      Call
+                      {t("support.call")}
                     </a>
                   </div>
 

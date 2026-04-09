@@ -1,7 +1,9 @@
-import { useEffect, useMemo, useState } from "react";
+﻿import { useEffect, useMemo, useState } from "react";
 import { BarChart3, ImageOff, LogOut, Mail, Save, ShieldCheck, Trophy, Upload, UserCircle2 } from "lucide-react";
 import useAuth from "@/hooks/useAuth";
 import useExam from "@/hooks/useExam";
+import useLanguage from "@/hooks/useLanguage";
+import { getLocalizedExamBySlug } from "@/data/exams";
 import { getDefaultAvatarForName } from "@/utils/localStorage";
 import { getInitials } from "@/lib/utils";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
@@ -35,6 +37,7 @@ function MetricChip({ label, value, icon: Icon }) {
 export default function ProfileDialog({ open, onOpenChange }) {
   const { currentUser, logout, updateProfile } = useAuth();
   const { userResults } = useExam();
+  const { t } = useLanguage();
   const [activeTab, setActiveTab] = useState("overview");
   const [profileForm, setProfileForm] = useState({
     name: "",
@@ -82,7 +85,7 @@ export default function ProfileDialog({ open, onOpenChange }) {
   const averageScore = totalTests
     ? Math.round(userResults.reduce((total, result) => total + result.percentage, 0) / totalTests)
     : 0;
-  const latestCategory = userResults[0]?.category?.toUpperCase() ?? "No exams yet";
+  const latestCategory = getLocalizedExamBySlug(userResults[0]?.category, t)?.name ?? t("profile.noExamsYet");
 
   const handleProfileFieldChange = (event) => {
     const { name, value } = event.target;
@@ -102,7 +105,7 @@ export default function ProfileDialog({ open, onOpenChange }) {
     }
 
     if (!file.type.startsWith("image/")) {
-      setError("Please choose a valid image file.");
+      setError(t("profile.validImageError"));
       return;
     }
 
@@ -118,7 +121,7 @@ export default function ProfileDialog({ open, onOpenChange }) {
       setSuccess("");
     };
     reader.onerror = () => {
-      setError("Avatar image could not be loaded.");
+      setError(t("profile.imageLoadError"));
     };
     reader.readAsDataURL(file);
   };
@@ -136,7 +139,7 @@ export default function ProfileDialog({ open, onOpenChange }) {
     event.preventDefault();
 
     if (!profileForm.name.trim() || !profileForm.email.trim()) {
-      setError("Name and email are required.");
+      setError(t("profile.nameEmailRequired"));
       return;
     }
 
@@ -154,7 +157,7 @@ export default function ProfileDialog({ open, onOpenChange }) {
         avatarMode: updatedUser.avatarSource === "uploaded" ? "uploaded" : "generated",
       });
       setError("");
-      setSuccess("Profile updated successfully.");
+      setSuccess(t("profile.profileUpdated"));
       setActiveTab("overview");
     } catch (submissionError) {
       setError(submissionError.message);
@@ -168,12 +171,12 @@ export default function ProfileDialog({ open, onOpenChange }) {
     event.preventDefault();
 
     if (securityForm.password.length < 6) {
-      setError("Password must be at least 6 characters.");
+      setError(t("errors.passwordMinLength"));
       return;
     }
 
     if (securityForm.password !== securityForm.confirmPassword) {
-      setError("Passwords do not match.");
+      setError(t("profile.passwordsMismatch"));
       return;
     }
 
@@ -182,7 +185,7 @@ export default function ProfileDialog({ open, onOpenChange }) {
       updateProfile({ password: securityForm.password });
       setSecurityForm({ password: "", confirmPassword: "" });
       setError("");
-      setSuccess("Password updated successfully.");
+      setSuccess(t("profile.passwordUpdated"));
     } catch (submissionError) {
       setError(submissionError.message);
       setSuccess("");
@@ -200,17 +203,15 @@ export default function ProfileDialog({ open, onOpenChange }) {
     <Dialog open={open} onOpenChange={onOpenChange}>
       <DialogContent className="max-w-3xl">
         <DialogHeader>
-          <DialogTitle>Profile center</DialogTitle>
-          <DialogDescription>
-            Profilingizni ko'ring, yangilang va akkaunt xavfsizligini shu joydan boshqaring.
-          </DialogDescription>
+          <DialogTitle>{t("profile.title")}</DialogTitle>
+          <DialogDescription>{t("profile.description")}</DialogDescription>
         </DialogHeader>
 
         <Tabs value={activeTab} onValueChange={setActiveTab}>
           <TabsList className="w-full justify-start overflow-x-auto">
-            <TabsTrigger value="overview">Overview</TabsTrigger>
-            <TabsTrigger value="profile">Profile</TabsTrigger>
-            <TabsTrigger value="security">Security</TabsTrigger>
+            <TabsTrigger value="overview">{t("profile.overview")}</TabsTrigger>
+            <TabsTrigger value="profile">{t("profile.profile")}</TabsTrigger>
+            <TabsTrigger value="security">{t("profile.security")}</TabsTrigger>
           </TabsList>
 
           <TabsContent value="overview" className="space-y-4">
@@ -223,27 +224,27 @@ export default function ProfileDialog({ open, onOpenChange }) {
                 <div className="min-w-0 flex-1">
                   <div className="flex flex-wrap items-center gap-2">
                     <h3 className="font-display text-2xl font-semibold">{currentUser.name}</h3>
-                    <Badge variant="secondary">Student</Badge>
+                    <Badge variant="secondary">{t("common.student")}</Badge>
                   </div>
                   <p className="mt-2 flex items-center gap-2 text-sm text-muted-foreground">
                     <Mail className="h-4 w-4" />
                     <span className="break-all">{currentUser.email}</span>
                   </p>
                   <p className="mt-3 text-sm text-muted-foreground">
-                    Latest focus: <span className="font-medium text-foreground">{latestCategory}</span>
+                    {t("profile.latestFocus")}: <span className="font-medium text-foreground">{latestCategory}</span>
                   </p>
                 </div>
                 <Button variant="secondary" onClick={() => setActiveTab("profile")}>
                   <UserCircle2 className="h-4 w-4" />
-                  Edit profile
+                  {t("profile.editProfile")}
                 </Button>
               </div>
             </div>
 
             <div className="grid gap-3 md:grid-cols-3">
-              <MetricChip label="Tests completed" value={totalTests} icon={BarChart3} />
-              <MetricChip label="Best score" value={`${bestScore}%`} icon={Trophy} />
-              <MetricChip label="Average score" value={`${averageScore}%`} icon={ShieldCheck} />
+              <MetricChip label={t("profile.testsCompleted")} value={totalTests} icon={BarChart3} />
+              <MetricChip label={t("profile.bestScore")} value={`${bestScore}%`} icon={Trophy} />
+              <MetricChip label={t("profile.averageScore")} value={`${averageScore}%`} icon={ShieldCheck} />
             </div>
           </TabsContent>
 
@@ -252,26 +253,24 @@ export default function ProfileDialog({ open, onOpenChange }) {
               <div className="rounded-[28px] border border-white/35 bg-white/72 p-5 dark:border-white/10 dark:bg-slate-900/65">
                 <div className="flex flex-col gap-4 min-[520px]:flex-row min-[520px]:items-center">
                   <Avatar className="h-24 w-24 border-2 border-white/45">
-                    <AvatarImage src={avatarPreview} alt={profileForm.name || "Profile preview"} />
+                    <AvatarImage src={avatarPreview} alt={profileForm.name || t("profile.avatarPreview")} />
                     <AvatarFallback>{getInitials(profileForm.name || currentUser.name)}</AvatarFallback>
                   </Avatar>
                   <div className="min-w-0 flex-1">
-                    <p className="font-medium">Avatar preview</p>
-                    <p className="mt-1 text-sm text-muted-foreground">
-                      Upload qilsangiz rasm saqlanadi, aks holda ismga mos avtomatik avatar ishlatiladi.
-                    </p>
+                    <p className="font-medium">{t("profile.avatarPreview")}</p>
+                    <p className="mt-1 text-sm text-muted-foreground">{t("profile.avatarUploadNote")}</p>
                   </div>
                   <div className="flex w-full flex-col gap-2 min-[520px]:w-auto">
                     <Label htmlFor="profile-avatar-upload" className="w-full min-[520px]:w-auto">
                       <div className="flex h-11 cursor-pointer items-center justify-center gap-2 rounded-2xl border border-dashed border-primary/35 bg-primary/5 px-4 text-sm font-medium text-primary transition-all hover:bg-primary/10">
                         <Upload className="h-4 w-4" />
-                        Upload avatar
+                        {t("profile.uploadAvatar")}
                       </div>
                     </Label>
                     <Input id="profile-avatar-upload" type="file" accept="image/*" className="hidden" onChange={handleAvatarChange} />
                     <Button type="button" variant="secondary" onClick={handleResetAvatar}>
                       <ImageOff className="h-4 w-4" />
-                      Use generated avatar
+                      {t("profile.useGeneratedAvatar")}
                     </Button>
                   </div>
                 </div>
@@ -279,11 +278,11 @@ export default function ProfileDialog({ open, onOpenChange }) {
 
               <div className="grid gap-4 md:grid-cols-2">
                 <div className="space-y-2">
-                  <Label htmlFor="profile-name">Full name</Label>
+                  <Label htmlFor="profile-name">{t("profile.fullName")}</Label>
                   <Input id="profile-name" name="name" value={profileForm.name} onChange={handleProfileFieldChange} required />
                 </div>
                 <div className="space-y-2">
-                  <Label htmlFor="profile-email">Email</Label>
+                  <Label htmlFor="profile-email">{t("auth.email")}</Label>
                   <Input id="profile-email" name="email" type="email" value={profileForm.email} onChange={handleProfileFieldChange} required />
                 </div>
               </div>
@@ -295,7 +294,7 @@ export default function ProfileDialog({ open, onOpenChange }) {
                 </div>
                 <Button type="submit" disabled={isSavingProfile}>
                   <Save className="h-4 w-4" />
-                  {isSavingProfile ? "Saving..." : "Save changes"}
+                  {isSavingProfile ? t("profile.saving") : t("profile.saveChanges")}
                 </Button>
               </div>
             </form>
@@ -309,36 +308,34 @@ export default function ProfileDialog({ open, onOpenChange }) {
                     <ShieldCheck className="h-5 w-5" />
                   </div>
                   <div>
-                    <p className="font-medium">Security controls</p>
-                    <p className="mt-1 text-sm text-muted-foreground">
-                      Parolni yangilang yoki kerak bo'lsa shu yerdan sessiyani yakunlang.
-                    </p>
+                    <p className="font-medium">{t("profile.securityControls")}</p>
+                    <p className="mt-1 text-sm text-muted-foreground">{t("profile.securityDescription")}</p>
                   </div>
                 </div>
               </div>
 
               <div className="grid gap-4 md:grid-cols-2">
                 <div className="space-y-2">
-                  <Label htmlFor="profile-password">New password</Label>
+                  <Label htmlFor="profile-password">{t("profile.newPassword")}</Label>
                   <Input
                     id="profile-password"
                     name="password"
                     type="password"
                     value={securityForm.password}
                     onChange={handlePasswordFieldChange}
-                    placeholder="At least 6 characters"
+                    placeholder={t("auth.atLeastSix")}
                     required
                   />
                 </div>
                 <div className="space-y-2">
-                  <Label htmlFor="profile-password-confirm">Confirm password</Label>
+                  <Label htmlFor="profile-password-confirm">{t("profile.confirmPassword")}</Label>
                   <Input
                     id="profile-password-confirm"
                     name="confirmPassword"
                     type="password"
                     value={securityForm.confirmPassword}
                     onChange={handlePasswordFieldChange}
-                    placeholder="Repeat new password"
+                    placeholder={t("profile.repeatPassword")}
                     required
                   />
                 </div>
@@ -352,11 +349,11 @@ export default function ProfileDialog({ open, onOpenChange }) {
                 <div className="flex flex-col gap-2 min-[520px]:flex-row">
                   <Button type="button" variant="secondary" onClick={handleLogout}>
                     <LogOut className="h-4 w-4" />
-                    Logout
+                    {t("common.logout")}
                   </Button>
                   <Button type="submit" disabled={isSavingPassword}>
                     <ShieldCheck className="h-4 w-4" />
-                    {isSavingPassword ? "Updating..." : "Update password"}
+                    {isSavingPassword ? t("profile.updating") : t("profile.updatePassword")}
                   </Button>
                 </div>
               </div>

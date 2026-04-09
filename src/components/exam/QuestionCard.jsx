@@ -1,8 +1,11 @@
 ﻿import { motion } from "framer-motion";
+import useLanguage from "@/hooks/useLanguage";
 import { Badge } from "@/components/ui/badge";
-import { cn } from "@/lib/utils";
+import { cn, getDifficultyTranslationKey } from "@/lib/utils";
 
 export default function QuestionCard({ question, selectedAnswer, onSelect }) {
+  const { t } = useLanguage();
+
   return (
     <motion.div
       key={question.id}
@@ -15,7 +18,7 @@ export default function QuestionCard({ question, selectedAnswer, onSelect }) {
       <div>
         <div className="mb-3 flex flex-wrap items-center gap-2">
           <p className="text-xs uppercase tracking-[0.3em] text-primary/80">{question.topic}</p>
-          <Badge variant="secondary" className="capitalize">{question.difficulty}</Badge>
+          <Badge variant="secondary">{t(getDifficultyTranslationKey(question.difficulty))}</Badge>
         </div>
         <h3 className="font-display text-2xl font-semibold leading-tight">{question.question}</h3>
       </div>

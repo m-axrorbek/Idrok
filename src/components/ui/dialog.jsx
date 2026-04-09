@@ -22,6 +22,7 @@ const DialogContent = React.forwardRef(({ className, children, ...props }, ref) 
     <DialogOverlay />
     <DialogPrimitive.Content
       ref={ref}
+      aria-describedby={props["aria-describedby"] ?? undefined}
       className={cn(
         "fixed left-[50%] top-[50%] z-50 w-[calc(100%-2rem)] max-w-lg translate-x-[-50%] translate-y-[-50%] rounded-[28px] border border-white/20 bg-white/80 p-6 shadow-soft backdrop-blur-xl duration-200 dark:border-white/10 dark:bg-slate-950/85",
         className

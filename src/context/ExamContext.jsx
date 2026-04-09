@@ -7,6 +7,7 @@ import {
   getActiveExamSession,
   getLatestResult,
   getLeaderboard,
+  getLocalizedMessage,
   getQuestionHistory,
   getResultsByUser,
   saveActiveExamSession,
@@ -34,13 +35,29 @@ function resolveSessionQuestions(questionPool, questionIds = []) {
   return resolvedQuestions;
 }
 
+function buildQuestionSnapshots(questions = []) {
+  return questions.map((question) => ({
+    id: question.id,
+    topic: question.topic,
+    difficulty: question.difficulty,
+    question: question.question,
+    options: Array.isArray(question.options)
+      ? question.options.map((option) => ({
+          id: option.id,
+          text: option.text,
+        }))
+      : [],
+    correctAnswer: question.correctAnswer,
+    explanation: question.explanation ?? "",
+  }));
+}
+
 export function ExamProvider({ children }) {
   const { currentUser } = useAuthContext();
   const [latestResult, setLatestResult] = useState(getLatestResult());
   const [leaderboard, setLeaderboard] = useState(getLeaderboard());
   const [userResults, setUserResults] = useState([]);
   const [questionFeed, setQuestionFeed] = useState({});
-  const [questionSessions, setQuestionSessions] = useState({});
   const [questionFeedMeta, setQuestionFeedMeta] = useState({ provider: "START O'quv Markazi", updatedAt: null });
   const [questionFeedStatus, setQuestionFeedStatus] = useState("loading");
   const [questionFeedError, setQuestionFeedError] = useState("");
@@ -51,15 +68,11 @@ export function ExamProvider({ children }) {
     setUserResults(currentUser ? getResultsByUser(currentUser.id) : []);
   }, [currentUser]);
 
-  useEffect(() => {
-    setQuestionSessions({});
-  }, [currentUser?.id, questionFeed]);
-
-  const refreshExamData = () => {
+  const refreshExamData = useCallback(() => {
     setLatestResult(getLatestResult());
     setLeaderboard(getLeaderboard());
     setUserResults(currentUser ? getResultsByUser(currentUser.id) : []);
-  };
+  }, [currentUser]);
 
   const refreshQuestionFeed = useCallback(async () => {
     try {
@@ -76,7 +89,7 @@ export function ExamProvider({ children }) {
     } catch (error) {
       setQuestionFeed({});
       setQuestionFeedStatus("error");
-      setQuestionFeedError(error.message || "Questions could not be loaded.");
+      setQuestionFeedError(error.message || getLocalizedMessage("exam.feedErrorDescription"));
       throw error;
     }
   }, []);
@@ -95,56 +108,69 @@ export function ExamProvider({ children }) {
       const questionPool = questionFeed[category] ?? [];
 
       if (!questionPool.length) {
-        setQuestionSessions((current) => {
-          if (!current[category]) {
-            return current;
-          }
-
-          const nextSessions = { ...current };
-          delete nextSessions[category];
-          return nextSessions;
-        });
         return [];
       }
 
-      const storedSession = currentUser ? getActiveExamSession(currentUser.id, category) : null;
+      const currentUserId = currentUser?.id;
+      const storedSession = currentUserId ? getActiveExamSession(currentUserId, category) : null;
       const storedQuestions = storedSession
         ? resolveSessionQuestions(questionPool, storedSession.questionIds)
         : [];
 
       if (storedQuestions.length) {
-        setQuestionSessions((current) => ({
-          ...current,
-          [category]: storedQuestions,
-        }));
         return storedQuestions;
       }
 
       const selectedQuestions = buildExamSessionQuestions(questionPool, {
-        questionHistory: currentUser ? getQuestionHistory(currentUser.id, category) : [],
-        userResults: currentUser ? getResultsByUser(currentUser.id) : [],
+        questionHistory: currentUserId ? getQuestionHistory(currentUserId, category) : [],
+        userResults: currentUserId ? getResultsByUser(currentUserId) : [],
         questionCount: EXAM_SESSION_QUESTION_COUNT,
       });
 
-      setQuestionSessions((current) => ({
-        ...current,
-        [category]: selectedQuestions,
-      }));
+      if (currentUserId && selectedQuestions.length) {
+        const startedAt = Date.now();
+        saveActiveExamSession(currentUserId, category, {
+          questionIds: selectedQuestions.map((question) => question.id),
+          answers: {},
+          currentIndex: 0,
+          remainingSeconds: null,
+          questionTimings: {},
+          startedAt,
+          savedAt: startedAt,
+        });
+      }
 
       return selectedQuestions;
     },
-    [currentUser, questionFeed]
+    [currentUser?.id, questionFeed]
   );
 
   const getQuestionsByCategory = useCallback(
-    (category) => questionSessions[category] ?? [],
-    [questionSessions]
+    (category) => {
+      const currentUserId = currentUser?.id;
+      if (!currentUserId) {
+        return [];
+      }
+
+      const questionPool = questionFeed[category] ?? [];
+      if (!questionPool.length) {
+        return [];
+      }
+
+      const storedSession = getActiveExamSession(currentUserId, category);
+      return storedSession ? resolveSessionQuestions(questionPool, storedSession.questionIds) : [];
+    },
+    [currentUser?.id, questionFeed]
   );
 
   const getResultQuestions = useCallback(
     (result) => {
       if (!result?.category) {
         return [];
+      }
+
+      if (Array.isArray(result.questionSnapshots) && result.questionSnapshots.length) {
+        return result.questionSnapshots;
       }
 
       const questionPool = questionFeed[result.category] ?? [];
@@ -154,13 +180,9 @@ export function ExamProvider({ children }) {
         return result.questionIds.map((questionId) => questionMap.get(questionId)).filter(Boolean);
       }
 
-      if (questionSessions[result.category]?.length) {
-        return questionSessions[result.category];
-      }
-
       return questionPool;
     },
-    [questionFeed, questionSessions]
+    [questionFeed]
   );
 
   const getStoredExamSessionProgress = useCallback(
@@ -190,14 +212,17 @@ export function ExamProvider({ children }) {
     [currentUser]
   );
 
-  const submitExam = ({ category, answers, elapsedSeconds, questionTimings = {} }) => {
+  const submitExam = ({ category, answers, elapsedSeconds, questionTimings = {}, questions: providedQuestions = [] }) => {
     if (!currentUser) {
-      throw new Error("No active user session.");
+      throw new Error(getLocalizedMessage("errors.noActiveSession"));
     }
 
-    const questions = questionSessions[category] ?? [];
+    const questions = Array.isArray(providedQuestions) && providedQuestions.length
+      ? providedQuestions
+      : getQuestionsByCategory(category);
+
     if (!questions.length) {
-      throw new Error("This exam does not have a prepared question set yet.");
+      throw new Error(getLocalizedMessage("errors.questionsNotReady"));
     }
 
     const scorePayload = calculateScore(questions, answers, questionTimings);
@@ -212,6 +237,7 @@ export function ExamProvider({ children }) {
       questionCount: questions.length,
       questionIds,
       questionTopics,
+      questionSnapshots: buildQuestionSnapshots(questions),
       answers,
       questionTimings,
     });

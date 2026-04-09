@@ -1,19 +1,29 @@
-import { useEffect, useState } from "react";
+﻿import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Quote } from "lucide-react";
-import { testimonials } from "@/data/landing";
+import useLanguage from "@/hooks/useLanguage";
 import { Card, CardContent } from "@/components/ui/card";
 
 export default function TestimonialsCarousel() {
+  const { t } = useLanguage();
+  const testimonials = t("landing.testimonials") ?? [];
   const [activeIndex, setActiveIndex] = useState(0);
 
   useEffect(() => {
+    if (!testimonials.length) {
+      return undefined;
+    }
+
     const interval = window.setInterval(() => {
       setActiveIndex((current) => (current + 1) % testimonials.length);
     }, 4200);
 
     return () => window.clearInterval(interval);
-  }, []);
+  }, [testimonials]);
+
+  if (!testimonials.length) {
+    return null;
+  }
 
   const activeTestimonial = testimonials[activeIndex];
 
@@ -45,7 +55,7 @@ export default function TestimonialsCarousel() {
             type="button"
             onClick={() => setActiveIndex(index)}
             className={`h-2.5 rounded-full transition-all ${index === activeIndex ? "w-8 bg-primary" : "w-2.5 bg-primary/30"}`}
-            aria-label={`Show testimonial ${index + 1}`}
+            aria-label={t("landing.showStory", { index: index + 1 })}
           />
         ))}
       </div>

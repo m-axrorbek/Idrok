@@ -10,7 +10,7 @@ import {
 } from "@/components/ui/dropdown-menu";
 
 export default function LanguageSwitcher({ showLabel = false, className = "" }) {
-  const { language, setLanguage } = useLanguage();
+  const { language, setLanguage, t } = useLanguage();
 
   return (
     <DropdownMenu>
@@ -19,7 +19,7 @@ export default function LanguageSwitcher({ showLabel = false, className = "" }) 
           variant="secondary"
           size={showLabel ? "default" : "icon"}
           className={cn(showLabel ? "w-full justify-between rounded-2xl px-4" : "", className)}
-          aria-label="Toggle language"
+          aria-label={t("common.language")}
         >
           <Languages className="h-4 w-4" />
           {showLabel ? <span className="text-sm font-medium">{language === "uz" ? "O'zbekcha" : "English"}</span> : null}

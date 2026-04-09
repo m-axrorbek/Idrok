@@ -1,10 +1,11 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { AnimatePresence } from "framer-motion";
 import { Link, useNavigate, useParams } from "react-router-dom";
 import { ArrowLeft, ArrowRight, Clock3, RefreshCcw, TimerReset } from "lucide-react";
 import useAuth from "@/hooks/useAuth";
 import useExam from "@/hooks/useExam";
 import useLanguage from "@/hooks/useLanguage";
+import { localizeExam } from "@/data/exams";
 import PageTransition from "@/components/shared/PageTransition";
 import QuestionCard from "@/components/exam/QuestionCard";
 import QuestionNavigator from "@/components/exam/QuestionNavigator";
@@ -21,11 +22,11 @@ import {
 } from "@/components/ui/dialog";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
-import { formatDuration } from "@/lib/utils";
+import { formatDuration, getDifficultyTranslationKey } from "@/lib/utils";
 
 const TOTAL_SECONDS = 600;
 
-function FeedStateCard({ title, description, isRetryVisible = false, onRetry }) {
+function FeedStateCard({ title, description, backLabel, isRetryVisible = false, onRetry }) {
   return (
     <PageTransition>
       <Card className="rounded-[28px] min-[360px]:rounded-[32px]">
@@ -36,11 +37,11 @@ function FeedStateCard({ title, description, isRetryVisible = false, onRetry }) 
             {isRetryVisible ? (
               <Button className="w-full min-[420px]:w-auto" onClick={onRetry}>
                 <RefreshCcw className="h-4 w-4" />
-                Qayta yuklash
+                {backLabel.retry}
               </Button>
             ) : null}
             <Button variant="secondary" className="w-full min-[420px]:w-auto" asChild>
-              <Link to="/dashboard">Back to dashboard</Link>
+              <Link to="/practice">{backLabel.back}</Link>
             </Button>
           </div>
         </CardContent>
@@ -57,21 +58,21 @@ function isSameQuestionSet(left = [], right = []) {
   return left.every((questionId, index) => questionId === right[index]);
 }
 
-function getSaveStatus(lastSavedAt) {
+function getSaveStatus(lastSavedAt, t) {
   if (!lastSavedAt) {
-    return "Auto-save active";
+    return t("exam.autoSaveActive");
   }
 
   const diffInSeconds = Math.max(0, Math.round((Date.now() - lastSavedAt) / 1000));
   if (diffInSeconds <= 4) {
-    return "Saved just now";
+    return t("exam.savedJustNow");
   }
 
   if (diffInSeconds < 60) {
-    return `Saved ${diffInSeconds}s ago`;
+    return t("exam.savedSecondsAgo", { value: diffInSeconds });
   }
 
-  return `Saved at ${new Date(lastSavedAt).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}`;
+  return `${t("exam.savedAt")} ${new Date(lastSavedAt).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}`;
 }
 
 export default function ExamPage() {
@@ -81,7 +82,6 @@ export default function ExamPage() {
   const {
     getExamBySlug,
     getQuestionPoolByCategory,
-    getQuestionsByCategory,
     getStoredExamSessionProgress,
     questionFeedMeta,
     questionFeedStatus,
@@ -93,9 +93,9 @@ export default function ExamPage() {
     submitExam,
   } = useExam();
   const { t } = useLanguage();
-  const exam = getExamBySlug(category);
+  const exam = useMemo(() => localizeExam(getExamBySlug(category), t), [category, getExamBySlug, t]);
   const questionPool = getQuestionPoolByCategory(category);
-  const questions = getQuestionsByCategory(category);
+  const [questions, setQuestions] = useState([]);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState({});
   const [questionTimings, setQuestionTimings] = useState({});
@@ -117,6 +117,7 @@ export default function ExamPage() {
   const timeoutRedirectRef = useRef(null);
 
   useEffect(() => {
+    setQuestions([]);
     setCurrentIndex(0);
     setAnswers({});
     setQuestionTimings({});
@@ -168,18 +169,26 @@ export default function ExamPage() {
 
   useEffect(() => {
     if (!exam || questionFeedStatus !== "ready") {
+      setQuestions([]);
       setIsSessionReady(false);
       return;
     }
 
     if (!questionPool.length) {
+      setQuestions([]);
       setIsSessionReady(true);
       return;
     }
 
-    startExamSession(category);
+    if (questions.length) {
+      setIsSessionReady(true);
+      return;
+    }
+
+    const nextQuestions = startExamSession(category);
+    setQuestions(nextQuestions);
     setIsSessionReady(true);
-  }, [category, exam, questionFeedStatus, questionPool.length, startExamSession]);
+  }, [category, exam?.slug, questionFeedStatus, questionPool.length, questions.length, startExamSession]);
 
   useEffect(() => {
     if (!isSessionReady || !questions.length || isSessionHydrated) {
@@ -267,6 +276,7 @@ export default function ExamPage() {
       answers: answerMap,
       elapsedSeconds: TOTAL_SECONDS - forcedRemaining,
       questionTimings: questionTimingsRef.current,
+      questions,
     });
 
     if (isTimedOut) {
@@ -316,11 +326,17 @@ export default function ExamPage() {
     return () => window.clearInterval(interval);
   }, [isSessionHydrated, questionFeedStatus, questions.length, isTimeoutVisible]);
 
+  const actionLabels = {
+    back: t("common.backToPractice"),
+    retry: t("common.retryLoading"),
+  };
+
   if (!exam) {
     return (
       <FeedStateCard
-        title="Exam not found"
-        description="The requested exam track is not available right now."
+        title={t("exam.notFoundTitle")}
+        description={t("exam.notFoundDescription")}
+        backLabel={actionLabels}
       />
     );
   }
@@ -328,8 +344,9 @@ export default function ExamPage() {
   if (questionFeedStatus === "loading") {
     return (
       <FeedStateCard
-        title="START savollari yuklanmoqda"
-        description="Savollar START O'quv Markazi tomonidan yuborilgan feed orqali olinmoqda. Bir necha soniyadan keyin qayta urinib ko'ring."
+        title={t("exam.feedLoadingTitle")}
+        description={t("exam.feedLoadingDescription", { provider: questionFeedMeta.provider })}
+        backLabel={actionLabels}
       />
     );
   }
@@ -337,19 +354,21 @@ export default function ExamPage() {
   if (questionFeedStatus === "error") {
     return (
       <FeedStateCard
-        title="Savollarni yuklab bo'lmadi"
-        description={questionFeedError || "Savollar feed'iga ulanib bo'lmadi."}
+        title={t("exam.feedErrorTitle")}
+        description={questionFeedError || t("exam.feedErrorDescription")}
+        backLabel={actionLabels}
         isRetryVisible
         onRetry={() => refreshQuestionFeed().catch(() => {})}
       />
     );
   }
 
-  if (!isSessionReady) {
+  if (!isSessionReady || (!questions.length && questionPool.length)) {
     return (
       <FeedStateCard
-        title="10 ta savol tanlanmoqda"
-        description="Bu urinish uchun random savollar tayyorlanmoqda. Bir necha soniyadan keyin test boshlanadi."
+        title={t("exam.preparingTitle")}
+        description={t("exam.preparingDescription")}
+        backLabel={actionLabels}
       />
     );
   }
@@ -357,8 +376,9 @@ export default function ExamPage() {
   if (!questionPool.length) {
     return (
       <FeedStateCard
-        title="Savollar hali joylanmagan"
-        description={"Bu imtihon uchun savollar hali " + questionFeedMeta.provider + " tomonidan joylanmagan."}
+        title={t("exam.noQuestionsTitle")}
+        description={t("exam.noQuestionsDescription", { provider: questionFeedMeta.provider })}
+        backLabel={actionLabels}
         isRetryVisible
         onRetry={() => refreshQuestionFeed().catch(() => {})}
       />
@@ -368,8 +388,9 @@ export default function ExamPage() {
   if (!questions.length || !isSessionHydrated) {
     return (
       <FeedStateCard
-        title="10 ta savol tanlanmoqda"
-        description="Bu urinish uchun random savollar tayyorlanmoqda. Bir necha soniyadan keyin test boshlanadi."
+        title={t("exam.preparingTitle")}
+        description={t("exam.preparingDescription")}
+        backLabel={actionLabels}
       />
     );
   }
@@ -379,6 +400,8 @@ export default function ExamPage() {
   const remainingCount = questions.length - answeredCount;
   const progressValue = Math.round((answeredCount / questions.length) * 100);
   const isComplete = answeredCount === questions.length;
+  const isLastQuestion = currentIndex === questions.length - 1;
+  const shouldPromoteFinish = isLastQuestion || isComplete;
   const currentQuestionTime = questionTimings[currentQuestion.id] ?? 0;
   const averageQuestionTime = answeredCount ? Math.round((TOTAL_SECONDS - remainingSeconds) / Math.max(answeredCount, 1)) : 0;
 
@@ -394,23 +417,21 @@ export default function ExamPage() {
             <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-white/10 text-amber-300">
               <TimerReset className="h-7 w-7" />
             </div>
-            <Badge variant="secondary" className="mt-6 bg-white/10 text-white">Vaqt tugadi</Badge>
-            <h2 className="mt-4 font-display text-3xl font-semibold min-[360px]:text-4xl">Savollar oynasi yopildi</h2>
-            <p className="mx-auto mt-4 max-w-xl text-white/75">
-              Imtihon avtomatik yakunlandi. Natijalaringiz tayyorlanmoqda.
-            </p>
+            <Badge variant="secondary" className="mt-6 bg-white/10 text-white">{t("exam.timeoutBadge")}</Badge>
+            <h2 className="mt-4 font-display text-3xl font-semibold min-[360px]:text-4xl">{t("exam.timeoutTitle")}</h2>
+            <p className="mx-auto mt-4 max-w-xl text-white/75">{t("exam.timeoutDescription")}</p>
             {timeoutResult ? (
               <div className="mx-auto mt-8 grid max-w-2xl gap-3 sm:grid-cols-3">
                 <div className="rounded-[24px] bg-white/10 p-4 backdrop-blur-sm">
-                  <p className="text-sm text-white/70">To'g'ri</p>
+                  <p className="text-sm text-white/70">{t("results.correct")}</p>
                   <p className="mt-2 font-display text-3xl font-semibold">{timeoutResult.correct}</p>
                 </div>
                 <div className="rounded-[24px] bg-white/10 p-4 backdrop-blur-sm">
-                  <p className="text-sm text-white/70">Xato</p>
+                  <p className="text-sm text-white/70">{t("results.wrong")}</p>
                   <p className="mt-2 font-display text-3xl font-semibold">{timeoutResult.wrong}</p>
                 </div>
                 <div className="rounded-[24px] bg-white/10 p-4 backdrop-blur-sm">
-                  <p className="text-sm text-white/70">Natija</p>
+                  <p className="text-sm text-white/70">{t("results.score")}</p>
                   <p className="mt-2 font-display text-3xl font-semibold">{timeoutResult.percentage}%</p>
                 </div>
               </div>
@@ -423,20 +444,30 @@ export default function ExamPage() {
 
   return (
     <PageTransition className="space-y-3 min-[360px]:space-y-4">
+      <div className="flex flex-col gap-3 min-[420px]:flex-row min-[420px]:items-center min-[420px]:justify-between">
+        <Button variant="secondary" className="w-full min-[420px]:w-auto" asChild>
+          <Link to="/practice">
+            <ArrowLeft className="h-4 w-4" />
+            {t("common.backToPractice")}
+          </Link>
+        </Button>
+        <Badge variant="secondary" className="w-fit">{questionFeedMeta.provider}</Badge>
+      </div>
+
       <Card className="overflow-hidden rounded-[28px] bg-gradient-to-br from-sky-500 via-indigo-500 to-purple-600 text-white min-[360px]:rounded-[32px]">
         <CardContent className="grid gap-6 p-5 min-[360px]:p-6 lg:grid-cols-[1fr_220px] lg:items-center sm:gap-8 sm:p-8">
           <div className="min-w-0">
             <div className="flex flex-wrap items-center gap-3">
               <Badge variant="secondary" className="bg-white/15 text-white">{exam.name}</Badge>
-              <Badge variant="secondary" className="bg-white/15 text-white">{questions.length} questions</Badge>
-              <Badge variant="secondary" className="bg-white/15 text-white">{questionFeedMeta.provider}</Badge>
+              <Badge variant="secondary" className="bg-white/15 text-white">{t("exam.questionCount", { count: questions.length })}</Badge>
+              <Badge variant="secondary" className="bg-white/15 text-white">{t("exam.separateMode")}</Badge>
             </div>
             <h2 className="mt-5 break-words font-display text-3xl font-semibold leading-tight min-[360px]:text-4xl">{exam.subtitle}</h2>
-            <p className="mt-3 max-w-2xl break-words text-white/80">START O'quv Markazi tomonidan yuklangan savollar asosida imtihonni ishlayapsiz.</p>
+            <p className="mt-3 max-w-2xl break-words text-white/80">{t("exam.providerDescription", { provider: questionFeedMeta.provider })}</p>
             <div className="mt-5 flex flex-wrap gap-3 text-sm text-white/80">
-              <span>{getSaveStatus(lastSavedAt)}</span>
-              {wasRestored ? <span>Session restored</span> : null}
-              {sessionStartedAt ? <span>Started {new Date(sessionStartedAt).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}</span> : null}
+              <span>{getSaveStatus(lastSavedAt, t)}</span>
+              {wasRestored ? <span>{t("exam.sessionRestored")}</span> : null}
+              {sessionStartedAt ? <span>{t("exam.startedAt")} {new Date(sessionStartedAt).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" })}</span> : null}
             </div>
             <div className="mt-6 max-w-xl">
               <div className="flex flex-col gap-2 text-sm text-white/80 min-[380px]:flex-row min-[380px]:items-center min-[380px]:justify-between">
@@ -461,7 +492,7 @@ export default function ExamPage() {
               </CardTitle>
               <div className="flex flex-wrap gap-2">
                 <Badge variant="secondary">{currentQuestion.topic}</Badge>
-                <Badge variant="secondary" className="capitalize">{currentQuestion.difficulty}</Badge>
+                <Badge variant="secondary">{t(getDifficultyTranslationKey(currentQuestion.difficulty))}</Badge>
               </div>
             </div>
           </CardHeader>
@@ -476,16 +507,16 @@ export default function ExamPage() {
             </AnimatePresence>
             <div className="grid gap-3 text-sm text-muted-foreground min-[420px]:grid-cols-3">
               <div className="rounded-[24px] bg-white/45 p-4 dark:bg-slate-900/50">
-                <p>Current question time</p>
+                <p>{t("exam.currentQuestionTime")}</p>
                 <p className="mt-2 font-display text-2xl font-semibold text-foreground">{formatDuration(currentQuestionTime)}</p>
               </div>
               <div className="rounded-[24px] bg-white/45 p-4 dark:bg-slate-900/50">
-                <p>Average pace</p>
+                <p>{t("exam.averagePace")}</p>
                 <p className="mt-2 font-display text-2xl font-semibold text-foreground">{formatDuration(averageQuestionTime)}</p>
               </div>
               <div className="rounded-[24px] bg-white/45 p-4 dark:bg-slate-900/50">
-                <p>Saved state</p>
-                <p className="mt-2 font-display text-xl font-semibold text-foreground">{getSaveStatus(lastSavedAt)}</p>
+                <p>{t("exam.savedState")}</p>
+                <p className="mt-2 font-display text-xl font-semibold text-foreground">{getSaveStatus(lastSavedAt, t)}</p>
               </div>
             </div>
             <div className="flex flex-col gap-3">
@@ -498,18 +529,37 @@ export default function ExamPage() {
                 <ArrowLeft className="h-4 w-4" />
                 {t("exam.previous")}
               </Button>
-              <div className="grid w-full gap-3 min-[420px]:flex min-[420px]:w-auto">
-                <Button variant="secondary" className="w-full min-[420px]:w-auto" onClick={handleSubmitAttempt}>
-                  Imtihonni yakunlash
-                </Button>
-                <Button
-                  className="w-full min-[420px]:w-auto"
-                  onClick={() => setCurrentIndex((current) => Math.min(current + 1, questions.length - 1))}
-                  disabled={currentIndex === questions.length - 1}
-                >
-                  {t("exam.next")}
-                  <ArrowRight className="h-4 w-4" />
-                </Button>
+              <div className="grid w-full gap-3 min-[420px]:flex min-[420px]:items-center min-[420px]:justify-start">
+                {shouldPromoteFinish ? (
+                  <>
+                    <Button className="w-full min-[420px]:w-auto" onClick={handleSubmitAttempt}>
+                      {t("exam.submit")}
+                    </Button>
+                    {!isLastQuestion ? (
+                      <Button
+                        variant="secondary"
+                        className="w-full min-[420px]:w-auto"
+                        onClick={() => setCurrentIndex((current) => Math.min(current + 1, questions.length - 1))}
+                      >
+                        {t("exam.next")}
+                        <ArrowRight className="h-4 w-4" />
+                      </Button>
+                    ) : null}
+                  </>
+                ) : (
+                  <>
+                    <Button variant="secondary" className="w-full min-[420px]:w-auto" onClick={handleSubmitAttempt}>
+                      {t("exam.submit")}
+                    </Button>
+                    <Button
+                      className="w-full min-[420px]:w-auto"
+                      onClick={() => setCurrentIndex((current) => Math.min(current + 1, questions.length - 1))}
+                    >
+                      {t("exam.next")}
+                      <ArrowRight className="h-4 w-4" />
+                    </Button>
+                  </>
+                )}
               </div>
             </div>
           </CardContent>
@@ -517,19 +567,21 @@ export default function ExamPage() {
 
         <Card>
           <CardHeader className="p-4 pb-0 min-[360px]:p-6 min-[360px]:pb-0">
-            <CardTitle className="flex items-center gap-2 break-words"><Clock3 className="h-5 w-5 shrink-0 text-primary" /> Smart navigation</CardTitle>
+            <CardTitle className="flex items-center gap-2 break-words"><Clock3 className="h-5 w-5 shrink-0 text-primary" /> {t("exam.smartNavigation")}</CardTitle>
           </CardHeader>
           <CardContent className="space-y-5 p-4 min-[360px]:p-6">
             <QuestionNavigator questions={questions} answers={answers} currentIndex={currentIndex} onSelect={setCurrentIndex} />
             <div className="rounded-[24px] bg-white/45 p-4 text-sm dark:bg-slate-900/50">
               {isComplete ? (
-                <p className="font-medium text-emerald-500">Barcha savollarga javob berildi. Endi imtihonni yakunlashingiz mumkin.</p>
+                <p className="font-medium text-emerald-500">{t("exam.allAnswered")}</p>
+              ) : isLastQuestion ? (
+                <p className="font-medium text-amber-500">{t("exam.finishPrompt", { remaining: remainingCount })}</p>
               ) : (
-                <p className="text-muted-foreground">Yakunlashdan oldin barcha {questions.length} ta savolga javob bering.</p>
+                <p className="text-muted-foreground">{t("exam.answerAllPrompt", { count: questions.length })}</p>
               )}
             </div>
             <div className="rounded-[24px] bg-white/45 p-4 text-sm dark:bg-slate-900/50">
-              <p className="text-muted-foreground">Question timing spread</p>
+              <p className="text-muted-foreground">{t("exam.timingSpread")}</p>
               <div className="mt-3 space-y-2">
                 {questions.map((question, index) => (
                   <div key={question.id} className="flex items-center justify-between gap-3">
@@ -544,64 +596,65 @@ export default function ExamPage() {
       </div>
 
       <Dialog open={dialogMode !== null} onOpenChange={(open) => setDialogMode(open ? dialogMode : null)}>
-        <DialogContent className="w-[calc(100%-1.5rem)] max-w-lg rounded-[28px] p-5 min-[360px]:p-6">
-          {dialogMode === "incomplete" ? (
-            <>
-              <DialogHeader>
-                <DialogTitle>Test tugallanmagan</DialogTitle>
-                <DialogDescription>
-                  Siz testni to'liq tugatmadingiz. {remainingCount} ta savol hali javobsiz qolgan.
-                </DialogDescription>
-              </DialogHeader>
-              <div className="grid gap-3 sm:grid-cols-2">
-                <div className="rounded-[24px] bg-white/45 p-4 dark:bg-slate-900/50">
-                  <p className="text-sm text-muted-foreground">Javob berildi</p>
-                  <p className="mt-2 font-display text-3xl font-semibold">{answeredCount}</p>
+        {dialogMode !== null ? (
+          <DialogContent className="w-[calc(100%-1.5rem)] max-w-lg rounded-[28px] p-5 min-[360px]:p-6">
+            {dialogMode === "incomplete" ? (
+              <>
+                <DialogHeader>
+                  <DialogTitle>{t("exam.incompleteTitle")}</DialogTitle>
+                  <DialogDescription>
+                    {t("exam.incompleteDescription", { remaining: remainingCount })}
+                  </DialogDescription>
+                </DialogHeader>
+                <div className="grid gap-3 sm:grid-cols-2">
+                  <div className="rounded-[24px] bg-white/45 p-4 dark:bg-slate-900/50">
+                    <p className="text-sm text-muted-foreground">{t("exam.answered")}</p>
+                    <p className="mt-2 font-display text-3xl font-semibold">{answeredCount}</p>
+                  </div>
+                  <div className="rounded-[24px] bg-white/45 p-4 dark:bg-slate-900/50">
+                    <p className="text-sm text-muted-foreground">{t("exam.remaining")}</p>
+                    <p className="mt-2 font-display text-3xl font-semibold">{remainingCount}</p>
+                  </div>
                 </div>
-                <div className="rounded-[24px] bg-white/45 p-4 dark:bg-slate-900/50">
-                  <p className="text-sm text-muted-foreground">Qolgan savol</p>
-                  <p className="mt-2 font-display text-3xl font-semibold">{remainingCount}</p>
+                <DialogFooter>
+                  <Button className="w-full sm:w-auto" onClick={() => setDialogMode(null)}>
+                    {t("exam.returnToQuestions")}
+                  </Button>
+                </DialogFooter>
+              </>
+            ) : (
+              <>
+                <DialogHeader>
+                  <DialogTitle>{t("exam.summary")}</DialogTitle>
+                  <DialogDescription>{t("exam.summaryDescription")}</DialogDescription>
+                </DialogHeader>
+                <div className="grid gap-3 sm:grid-cols-2">
+                  <div className="rounded-[24px] bg-white/45 p-4 dark:bg-slate-900/50">
+                    <p className="text-sm text-muted-foreground">{t("exam.answered")}</p>
+                    <p className="mt-2 font-display text-3xl font-semibold">{answeredCount}</p>
+                  </div>
+                  <div className="rounded-[24px] bg-white/45 p-4 dark:bg-slate-900/50">
+                    <p className="text-sm text-muted-foreground">{t("exam.sessionTime")}</p>
+                    <p className="mt-2 font-display text-3xl font-semibold">{formatDuration(TOTAL_SECONDS - remainingSeconds)}</p>
+                  </div>
                 </div>
-              </div>
-              <DialogFooter>
-                <Button className="w-full sm:w-auto" onClick={() => setDialogMode(null)}>
-                  Savollarga qaytish
-                </Button>
-              </DialogFooter>
-            </>
-          ) : (
-            <>
-              <DialogHeader>
-                <DialogTitle>{t("exam.summary")}</DialogTitle>
-                <DialogDescription>Barcha savollar belgilangan. Imtihonni yakunlab natijalarni ko'rishingiz mumkin.</DialogDescription>
-              </DialogHeader>
-              <div className="grid gap-3 sm:grid-cols-2">
-                <div className="rounded-[24px] bg-white/45 p-4 dark:bg-slate-900/50">
-                  <p className="text-sm text-muted-foreground">Javob berildi</p>
-                  <p className="mt-2 font-display text-3xl font-semibold">{answeredCount}</p>
-                </div>
-                <div className="rounded-[24px] bg-white/45 p-4 dark:bg-slate-900/50">
-                  <p className="text-sm text-muted-foreground">Session time</p>
-                  <p className="mt-2 font-display text-3xl font-semibold">{formatDuration(TOTAL_SECONDS - remainingSeconds)}</p>
-                </div>
-              </div>
-              <DialogFooter>
-                <Button variant="secondary" className="w-full sm:w-auto" onClick={() => setDialogMode(null)}>
-                  Davom etish
-                </Button>
-                <Button
-                  className="w-full sm:w-auto"
-                  onClick={() => finalizeExam({ isTimedOut: false })}
-                  disabled={isSubmitting}
-                >
-                  {isSubmitting ? "Submitting..." : "Natijalarni ko'rish"}
-                </Button>
-              </DialogFooter>
-            </>
-          )}
-        </DialogContent>
+                <DialogFooter>
+                  <Button variant="secondary" className="w-full sm:w-auto" onClick={() => setDialogMode(null)}>
+                    {t("common.continue")}
+                  </Button>
+                  <Button
+                    className="w-full sm:w-auto"
+                    onClick={() => finalizeExam({ isTimedOut: false })}
+                    disabled={isSubmitting}
+                  >
+                    {isSubmitting ? t("exam.submitting") : t("results.viewReview")}
+                  </Button>
+                </DialogFooter>
+              </>
+            )}
+          </DialogContent>
+        ) : null}
       </Dialog>
     </PageTransition>
   );
 }
-

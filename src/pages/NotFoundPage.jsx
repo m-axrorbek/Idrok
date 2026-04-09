@@ -1,11 +1,14 @@
 import { Link } from "react-router-dom";
 import { Compass } from "lucide-react";
+import useLanguage from "@/hooks/useLanguage";
 import PageTransition from "@/components/shared/PageTransition";
 import GradientBackdrop from "@/components/shared/GradientBackdrop";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 
 export default function NotFoundPage() {
+  const { t } = useLanguage();
+
   return (
     <PageTransition>
       <div className="relative min-h-screen overflow-hidden px-4 py-10">
@@ -17,14 +20,14 @@ export default function NotFoundPage() {
                 <Compass className="h-7 w-7" />
               </div>
               <p className="mt-6 text-sm uppercase tracking-[0.3em] text-primary/80">404</p>
-              <h1 className="mt-3 font-display text-4xl font-semibold">This page drifted out of the learning flow.</h1>
-              <p className="mt-4 text-muted-foreground">Let's get you back to a place where scores, charts, and simulations are actually happening.</p>
+              <h1 className="mt-3 font-display text-4xl font-semibold">{t("notFound.title")}</h1>
+              <p className="mt-4 text-muted-foreground">{t("notFound.description")}</p>
               <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
                 <Button asChild>
-                  <Link to="/">Go home</Link>
+                  <Link to="/">{t("notFound.goHome")}</Link>
                 </Button>
                 <Button variant="secondary" asChild>
-                  <Link to="/dashboard">Open dashboard</Link>
+                  <Link to="/dashboard">{t("notFound.openDashboard")}</Link>
                 </Button>
               </div>
             </CardContent>

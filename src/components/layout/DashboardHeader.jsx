@@ -1,7 +1,8 @@
-import { useState } from "react";
-import { Link } from "react-router-dom";
+import { useMemo, useState } from "react";
+import { Link, useLocation } from "react-router-dom";
 import { ChevronDown, Home, LogOut, Menu, UserCircle2 } from "lucide-react";
 import useAuth from "@/hooks/useAuth";
+import useLanguage from "@/hooks/useLanguage";
 import { getInitials } from "@/lib/utils";
 import ProfileDialog from "@/components/layout/ProfileDialog";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
@@ -19,9 +20,32 @@ import ThemeToggle from "@/components/shared/ThemeToggle";
 import { SidebarNavigation } from "@/components/layout/AppSidebar";
 
 export default function DashboardHeader() {
+  const location = useLocation();
   const { currentUser, logout } = useAuth();
+  const { t } = useLanguage();
   const [isProfileOpen, setIsProfileOpen] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+  const pageMeta = useMemo(() => {
+    if (location.pathname.startsWith("/practice")) {
+      return {
+        title: t("practice.title"),
+        subtitle: t("practice.headerSubtitle"),
+      };
+    }
+
+    if (location.pathname.startsWith("/results")) {
+      return {
+        title: t("common.results"),
+        subtitle: t("results.headerSubtitle"),
+      };
+    }
+
+    return {
+      title: t("common.dashboard"),
+      subtitle: t("dashboard.headerSubtitle"),
+    };
+  }, [location.pathname, t]);
 
   const openProfileFromMenu = () => {
     setIsMenuOpen(false);
@@ -46,7 +70,7 @@ export default function DashboardHeader() {
                 <SidebarNavigation onNavigate={() => setIsMenuOpen(false)} />
               </div>
               <div className="mt-6 space-y-3 min-[660px]:hidden">
-                <p className="px-1 text-[10px] uppercase tracking-[0.22em] text-primary/75">Quick controls</p>
+                <p className="px-1 text-[10px] uppercase tracking-[0.22em] text-primary/75">{t("header.quickControls")}</p>
                 <button
                   type="button"
                   onClick={openProfileFromMenu}
@@ -59,7 +83,7 @@ export default function DashboardHeader() {
                     </Avatar>
                     <div className="min-w-0">
                       <p className="truncate text-sm font-semibold">{currentUser?.name}</p>
-                      <p className="truncate text-xs text-muted-foreground">Profile</p>
+                      <p className="truncate text-xs text-muted-foreground">{t("common.profile")}</p>
                     </div>
                   </div>
                   <UserCircle2 className="h-4 w-4 shrink-0 text-muted-foreground" />
@@ -70,10 +94,11 @@ export default function DashboardHeader() {
             </SheetContent>
           </Sheet>
           <div className="min-w-0 flex-1">
-            <p className="text-[10px] uppercase tracking-[0.22em] text-primary/80 min-[360px]:text-xs min-[360px]:tracking-[0.28em]">Workspace</p>
+            <p className="text-[10px] uppercase tracking-[0.22em] text-primary/80 min-[360px]:text-xs min-[360px]:tracking-[0.28em]">{t("common.workspace")}</p>
             <h1 className="break-words font-display text-lg font-semibold leading-tight min-[360px]:text-xl">
-              Student Dashboard
+              {pageMeta.title}
             </h1>
+            <p className="mt-1 text-sm text-muted-foreground">{pageMeta.subtitle}</p>
           </div>
         </div>
 
@@ -96,16 +121,16 @@ export default function DashboardHeader() {
             <DropdownMenuContent align="end" className="w-52 max-w-[calc(100vw-2rem)]">
               <DropdownMenuItem asChild>
                 <Link to="/dashboard" className="flex w-full items-center gap-2">
-                  <Home className="h-4 w-4" /> Dashboard
+                  <Home className="h-4 w-4" /> {t("common.dashboard")}
                 </Link>
               </DropdownMenuItem>
               <DropdownMenuItem onSelect={() => setIsProfileOpen(true)}>
                 <UserCircle2 className="h-4 w-4 shrink-0" />
-                <span>Profile</span>
+                <span>{t("common.profile")}</span>
               </DropdownMenuItem>
               <DropdownMenuSeparator />
               <DropdownMenuItem onClick={logout}>
-                <LogOut className="h-4 w-4" /> Logout
+                <LogOut className="h-4 w-4" /> {t("common.logout")}
               </DropdownMenuItem>
             </DropdownMenuContent>
           </DropdownMenu>

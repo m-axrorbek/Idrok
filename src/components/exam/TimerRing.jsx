@@ -1,6 +1,8 @@
+import useLanguage from "@/hooks/useLanguage";
 import { formatDuration } from "@/lib/utils";
 
 export default function TimerRing({ totalSeconds, remainingSeconds }) {
+  const { t } = useLanguage();
   const radius = 54;
   const circumference = 2 * Math.PI * radius;
   const progress = remainingSeconds / totalSeconds;
@@ -29,7 +31,7 @@ export default function TimerRing({ totalSeconds, remainingSeconds }) {
         </defs>
       </svg>
       <div className="relative text-center">
-        <p className="text-xs uppercase tracking-[0.3em] text-muted-foreground">Timer</p>
+        <p className="text-xs uppercase tracking-[0.3em] text-muted-foreground">{t("exam.timer")}</p>
         <p className="mt-2 font-display text-2xl font-semibold">{formatDuration(remainingSeconds)}</p>
       </div>
     </div>

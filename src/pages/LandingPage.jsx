@@ -1,8 +1,7 @@
-import { Link } from "react-router-dom";
+﻿import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
 import { ArrowRight, BadgeCheck, BrainCircuit, Sparkles, Trophy } from "lucide-react";
 import { examCatalog } from "@/data/exams";
-import { featureItems, landingStats } from "@/data/landing";
 import useAuth from "@/hooks/useAuth";
 import useLanguage from "@/hooks/useLanguage";
 import LandingNavbar from "@/components/layout/LandingNavbar";
@@ -23,6 +22,8 @@ export default function LandingPage() {
   const { currentUser } = useAuth();
   const { t } = useLanguage();
   const primaryHref = currentUser ? "/dashboard" : "/register";
+  const featureItems = t("landing.features") ?? [];
+  const landingStats = t("landing.stats") ?? [];
 
   return (
     <PageTransition>
@@ -33,7 +34,7 @@ export default function LandingPage() {
           <div className="surface-grid absolute inset-0 opacity-30" />
           <div className="container relative grid items-center gap-12 lg:grid-cols-[1.05fr_0.95fr]">
             <div>
-              <Badge className="mb-6">Interactive prep for Uzbekistan's top exams</Badge>
+              <Badge className="mb-6">{t("landing.heroBadge")}</Badge>
               <motion.h1
                 initial={{ opacity: 0, y: 18 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -58,7 +59,7 @@ export default function LandingPage() {
               >
                 <Button asChild size="lg">
                   <Link to={primaryHref}>
-                    {currentUser ? "Open dashboard" : t("common.register")}
+                    {currentUser ? t("landing.heroPrimary") : t("common.register")}
                     <ArrowRight className="h-4 w-4" />
                   </Link>
                 </Button>
@@ -87,16 +88,16 @@ export default function LandingPage() {
                   <div className="grid gap-4 sm:grid-cols-[1.1fr_0.9fr]">
                     <div className="rounded-[28px] bg-gradient-to-br from-sky-500 to-indigo-600 p-5 text-white shadow-glow">
                       <div className="flex items-center justify-between">
-                        <p className="text-sm font-medium text-white/80">Today's readiness</p>
+                        <p className="text-sm font-medium text-white/80">{t("landing.todayReadiness")}</p>
                         <Sparkles className="h-5 w-5" />
                       </div>
                       <p className="mt-8 font-display text-5xl font-semibold">86%</p>
-                      <p className="mt-3 text-sm text-white/80">You're on track for a stronger mock this week.</p>
+                      <p className="mt-3 text-sm text-white/80">{t("landing.onTrack")}</p>
                     </div>
                     <div className="grid gap-4">
                       <div className="glass-panel rounded-[28px] p-5">
                         <div className="flex items-center justify-between">
-                          <p className="text-sm font-medium">Recent growth</p>
+                          <p className="text-sm font-medium">{t("landing.recentGrowth")}</p>
                           <BadgeCheck className="h-5 w-5 text-emerald-500" />
                         </div>
                         <p className="mt-4 font-display text-3xl font-semibold">+18%</p>
@@ -104,28 +105,28 @@ export default function LandingPage() {
                       </div>
                       <div className="glass-panel rounded-[28px] p-5">
                         <div className="flex items-center justify-between">
-                          <p className="text-sm font-medium">Progress insights</p>
+                          <p className="text-sm font-medium">{t("landing.progressInsightsTitle")}</p>
                           <BrainCircuit className="h-5 w-5 text-primary" />
                         </div>
-                        <p className="mt-4 text-sm text-muted-foreground">See your weak topics, track streaks, and stay focused on the next step.</p>
+                        <p className="mt-4 text-sm text-muted-foreground">{t("landing.progressInsightsCopy")}</p>
                       </div>
                     </div>
                   </div>
                   <div className="grid gap-4 sm:grid-cols-3">
                     <div className="glass-panel rounded-[28px] p-5">
                       <BrainCircuit className="h-5 w-5 text-primary" />
-                      <p className="mt-4 font-display text-2xl font-semibold">10 min</p>
-                      <p className="text-sm text-muted-foreground">Focused mock sessions</p>
+                      <p className="mt-4 font-display text-2xl font-semibold">{t("landing.focusedSessionsHeading")}</p>
+                      <p className="text-sm text-muted-foreground">{t("landing.focusedSessions")}</p>
                     </div>
                     <div className="glass-panel rounded-[28px] p-5">
                       <Trophy className="h-5 w-5 text-amber-500" />
-                      <p className="mt-4 font-display text-2xl font-semibold">Live rank</p>
-                      <p className="text-sm text-muted-foreground">Leaderboard motivation</p>
+                      <p className="mt-4 font-display text-2xl font-semibold">{t("landing.liveRankHeading")}</p>
+                      <p className="text-sm text-muted-foreground">{t("landing.liveRank")}</p>
                     </div>
                     <div className="glass-panel rounded-[28px] p-5">
                       <Sparkles className="h-5 w-5 text-purple-500" />
-                      <p className="mt-4 font-display text-2xl font-semibold">Smooth UX</p>
-                      <p className="text-sm text-muted-foreground">Motion-first interactions</p>
+                      <p className="mt-4 font-display text-2xl font-semibold">{t("landing.smoothUxHeading")}</p>
+                      <p className="text-sm text-muted-foreground">{t("landing.smoothUx")}</p>
                     </div>
                   </div>
                 </CardContent>
@@ -136,7 +137,7 @@ export default function LandingPage() {
 
         <section id="features" className="container py-24">
           <SectionHeading
-            eyebrow="Why it feels sticky"
+            eyebrow={t("landing.whySticky")}
             title={t("landing.featureTitle")}
             description={t("landing.featureSubtitle")}
             align="center"
@@ -150,9 +151,9 @@ export default function LandingPage() {
 
         <section id="exams" className="container py-24">
           <SectionHeading
-            eyebrow="Exam tracks"
+            eyebrow={t("landing.examTracks")}
             title={t("landing.examsTitle")}
-            description="Move between English proficiency, certification, and evidence-based reading practice without leaving the same polished flow."
+            description={t("landing.examsDescription")}
           />
           <div className="mt-14 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
             {examCatalog.map((exam) => (
@@ -160,7 +161,7 @@ export default function LandingPage() {
                 key={exam.slug}
                 exam={exam}
                 to={currentUser ? `/exam/${exam.slug}` : "/register"}
-                actionLabel={currentUser ? "Start simulation" : "Create account"}
+                actionLabel={currentUser ? t("common.startExam") : t("landing.createAccount")}
               />
             ))}
           </div>
@@ -168,9 +169,9 @@ export default function LandingPage() {
 
         <section className="container py-24">
           <SectionHeading
-            eyebrow="Visible momentum"
+            eyebrow={t("landing.visibleMomentum")}
             title={t("landing.statsTitle")}
-            description="Progress should feel alive. BilimScore turns scores, streaks, and study habits into a dashboard worth returning to."
+            description={t("landing.statsDescription")}
             align="center"
           />
           <div className="mt-14 grid gap-6 sm:grid-cols-2 xl:grid-cols-4">
@@ -189,9 +190,9 @@ export default function LandingPage() {
 
         <section id="testimonials" className="container py-24">
           <SectionHeading
-            eyebrow="Loved by learners"
+            eyebrow={t("landing.lovedByLearners")}
             title={t("landing.testimonialsTitle")}
-            description="The experience stays light, motivating, and clear enough that students want to keep using it."
+            description={t("landing.testimonialsDescription")}
             align="center"
           />
           <div className="mt-14">
@@ -203,11 +204,11 @@ export default function LandingPage() {
           <Card className="overflow-hidden rounded-[36px] border-white/30 bg-gradient-to-r from-sky-500 via-indigo-500 to-purple-500 text-white">
             <CardContent className="flex flex-col gap-6 p-8 sm:flex-row sm:items-center sm:justify-between sm:p-10">
               <div>
-                <p className="text-sm uppercase tracking-[0.3em] text-white/75">Ready to begin?</p>
-                <h3 className="mt-3 font-display text-3xl font-semibold">Build daily momentum with a dashboard that actually feels rewarding.</h3>
+                <p className="text-sm uppercase tracking-[0.3em] text-white/75">{t("landing.readyToBegin")}</p>
+                <h3 className="mt-3 font-display text-3xl font-semibold">{t("landing.buildMomentum")}</h3>
               </div>
               <Button variant="secondary" size="lg" className="bg-white text-slate-900 hover:bg-white/90" asChild>
-                <Link to={primaryHref}>{currentUser ? "Open dashboard" : "Create account"}</Link>
+                <Link to={primaryHref}>{currentUser ? t("landing.heroPrimary") : t("landing.createAccount")}</Link>
               </Button>
             </CardContent>
           </Card>
@@ -218,3 +219,5 @@ export default function LandingPage() {
     </PageTransition>
   );
 }
+
+

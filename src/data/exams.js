@@ -1,4 +1,4 @@
-export const examCatalog = [
+﻿export const examCatalog = [
   {
     slug: "milliy-sertifikat",
     name: "Milliy Sertifikat",
@@ -43,4 +43,31 @@ export const examCatalog = [
 
 export function getExamBySlug(slug) {
   return examCatalog.find((exam) => exam.slug === slug);
+}
+
+function getTranslatedValue(t, path) {
+  if (typeof t !== "function") {
+    return null;
+  }
+
+  const value = t(path);
+  return value === path ? null : value;
+}
+
+export function localizeExam(exam, t) {
+  if (!exam) {
+    return exam;
+  }
+
+  return {
+    ...exam,
+    name: getTranslatedValue(t, `examCatalog.${exam.slug}.name`) ?? exam.name,
+    subtitle: getTranslatedValue(t, `examCatalog.${exam.slug}.subtitle`) ?? exam.subtitle,
+    description: getTranslatedValue(t, `examCatalog.${exam.slug}.description`) ?? exam.description,
+    level: getTranslatedValue(t, `examCatalog.${exam.slug}.level`) ?? exam.level,
+  };
+}
+
+export function getLocalizedExamBySlug(slug, t) {
+  return localizeExam(getExamBySlug(slug), t);
 }

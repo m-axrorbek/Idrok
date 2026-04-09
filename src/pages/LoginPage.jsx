@@ -59,7 +59,7 @@ export default function LoginPage() {
             </div>
             <div>
               <p className="font-display text-lg font-semibold">BilimScore</p>
-              <p className="text-xs text-muted-foreground">Student exam platform</p>
+              <p className="text-xs text-muted-foreground">{t("auth.studentPlatform")}</p>
             </div>
           </Link>
           <div className="flex items-center gap-2">
@@ -71,14 +71,14 @@ export default function LoginPage() {
         <div className="mx-auto mt-12 flex max-w-xl justify-center">
           <Card className="w-full rounded-[32px] border-white/30 bg-white/72 dark:bg-slate-950/55">
             <CardHeader className="p-6 pb-4 min-[360px]:p-8 min-[360px]:pb-4">
-              <CardTitle className="text-3xl">{t("common.login")}</CardTitle>
+              <CardTitle className="text-3xl">{t("auth.loginTitle")}</CardTitle>
               <CardDescription>{t("auth.loginSubtitle")}</CardDescription>
             </CardHeader>
             <CardContent className="p-6 pt-2 min-[360px]:p-8 min-[360px]:pt-2">
               <form onSubmit={handleSubmit} className="space-y-5">
                 <div className="space-y-2">
                   <Label htmlFor="email">{t("auth.email")}</Label>
-                  <Input id="email" name="email" type="email" value={formState.email} onChange={handleChange} placeholder="you@example.com" required />
+                  <Input id="email" name="email" type="email" value={formState.email} onChange={handleChange} placeholder={t("auth.emailPlaceholder")} required />
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="password">{t("auth.password")}</Label>
@@ -89,7 +89,7 @@ export default function LoginPage() {
                       type={isPasswordVisible ? "text" : "password"}
                       value={formState.password}
                       onChange={handleChange}
-                      placeholder="Enter your password"
+                      placeholder={t("auth.enterPassword")}
                       className="pr-12"
                       required
                     />
@@ -106,7 +106,7 @@ export default function LoginPage() {
                 </div>
                 {error ? <p className="text-sm text-destructive">{error}</p> : null}
                 <Button type="submit" className="w-full" size="lg" disabled={isSubmitting}>
-                  {isSubmitting ? "Signing in..." : t("common.login")}
+                  {isSubmitting ? t("auth.signingIn") : t("common.login")}
                 </Button>
               </form>
               <p className="mt-6 text-sm text-muted-foreground">
