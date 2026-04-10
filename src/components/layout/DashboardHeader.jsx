@@ -16,6 +16,7 @@ import {
 } from "@/components/ui/dropdown-menu";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import LanguageSwitcher from "@/components/shared/LanguageSwitcher";
+import LogoutConfirmDialog from "@/components/shared/LogoutConfirmDialog";
 import ThemeToggle from "@/components/shared/ThemeToggle";
 import { SidebarNavigation } from "@/components/layout/AppSidebar";
 
@@ -25,6 +26,7 @@ export default function DashboardHeader() {
   const { t } = useLanguage();
   const [isProfileOpen, setIsProfileOpen] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [isLogoutConfirmOpen, setIsLogoutConfirmOpen] = useState(false);
 
   const pageMeta = useMemo(() => {
     if (location.pathname.startsWith("/practice")) {
@@ -50,6 +52,17 @@ export default function DashboardHeader() {
   const openProfileFromMenu = () => {
     setIsMenuOpen(false);
     setIsProfileOpen(true);
+  };
+
+  const requestLogout = () => {
+    setIsMenuOpen(false);
+    setIsProfileOpen(false);
+    setIsLogoutConfirmOpen(true);
+  };
+
+  const confirmLogout = () => {
+    setIsLogoutConfirmOpen(false);
+    logout();
   };
 
   return (
@@ -129,14 +142,15 @@ export default function DashboardHeader() {
                 <span>{t("common.profile")}</span>
               </DropdownMenuItem>
               <DropdownMenuSeparator />
-              <DropdownMenuItem onClick={logout}>
+              <DropdownMenuItem onSelect={requestLogout}>
                 <LogOut className="h-4 w-4" /> {t("common.logout")}
               </DropdownMenuItem>
             </DropdownMenuContent>
           </DropdownMenu>
         </div>
       </div>
-      <ProfileDialog open={isProfileOpen} onOpenChange={setIsProfileOpen} />
+      <ProfileDialog open={isProfileOpen} onOpenChange={setIsProfileOpen} onRequestLogout={requestLogout} />
+      <LogoutConfirmDialog open={isLogoutConfirmOpen} onOpenChange={setIsLogoutConfirmOpen} onConfirm={confirmLogout} />
     </>
   );
 }

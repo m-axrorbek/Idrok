@@ -34,8 +34,8 @@ function MetricChip({ label, value, icon: Icon }) {
   );
 }
 
-export default function ProfileDialog({ open, onOpenChange }) {
-  const { currentUser, logout, updateProfile } = useAuth();
+export default function ProfileDialog({ open, onOpenChange, onRequestLogout }) {
+  const { currentUser, updateProfile } = useAuth();
   const { userResults } = useExam();
   const { t } = useLanguage();
   const [activeTab, setActiveTab] = useState("overview");
@@ -196,7 +196,7 @@ export default function ProfileDialog({ open, onOpenChange }) {
 
   const handleLogout = () => {
     onOpenChange(false);
-    logout();
+    onRequestLogout?.();
   };
 
   return (

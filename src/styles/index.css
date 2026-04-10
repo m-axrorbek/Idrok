@@ -90,11 +90,11 @@
 
 @layer components {
   .glass-panel {
-    @apply border border-white/45 bg-white/70 shadow-soft backdrop-blur-xl dark:border-white/10 dark:bg-slate-950/50;
+    @apply border border-white/45 bg-white/70 text-foreground shadow-soft backdrop-blur-xl dark:border-white/10 dark:bg-slate-950/50;
   }
 
   .glass-chip {
-    @apply border border-white/30 bg-white/55 backdrop-blur-md dark:border-white/10 dark:bg-slate-900/45;
+    @apply border border-white/30 bg-white/55 text-foreground backdrop-blur-md dark:border-white/10 dark:bg-slate-900/45;
   }
 
   .section-shell {

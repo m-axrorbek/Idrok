@@ -97,7 +97,8 @@ export default function LoginPage() {
                       type="button"
                       variant="ghost"
                       size="icon"
-                      className="absolute right-2 top-1/2 h-8 w-8 -translate-y-1/2 rounded-full text-muted-foreground"
+                      className="absolute right-2 top-1/2 h-8 w-8 -translate-y-1/2 rounded-full text-muted-foreground transition-colors hover:-translate-y-1/2 hover:bg-white/40 hover:text-foreground active:scale-100 dark:hover:bg-slate-800/70"
+                      aria-label={isPasswordVisible ? t("auth.hidePassword") : t("auth.showPassword")}
                       onClick={() => setIsPasswordVisible((current) => !current)}
                     >
                       {isPasswordVisible ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}

@@ -16,7 +16,7 @@ TabsList.displayName = TabsPrimitive.List.displayName;
 const TabsTrigger = React.forwardRef(({ className, ...props }, ref) => (
   <TabsPrimitive.Trigger
     ref={ref}
-    className={cn("inline-flex items-center justify-center whitespace-nowrap rounded-full px-4 py-2 text-sm font-medium transition-all data-[state=active]:bg-white data-[state=active]:text-foreground data-[state=active]:shadow-md dark:data-[state=active]:bg-slate-800", className)}
+    className={cn("inline-flex items-center justify-center whitespace-nowrap rounded-full px-4 py-2 text-sm font-medium text-foreground transition-all data-[state=inactive]:text-muted-foreground data-[state=active]:bg-white data-[state=active]:text-foreground data-[state=active]:shadow-md dark:data-[state=active]:bg-slate-800", className)}
     {...props}
   />
 ));

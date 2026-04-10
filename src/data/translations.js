@@ -32,6 +32,10 @@
       retryLoading: "Reload",
       minutesSimulation: "{value} min session",
       openPractice: "Open practice",
+      yes: "Yes",
+      no: "No",
+      logoutConfirmTitle: "Do you really want to sign out?",
+      logoutConfirmDescription: "Your current session will be closed and you will need to sign in again to continue.",
     },
     header: {
       quickControls: "Quick controls",
@@ -164,6 +168,8 @@
       passwordTooShort: "Password must be at least 6 characters.",
       namePlaceholder: "Aziza Karimova",
       emailPlaceholder: "you@example.com",
+      showPassword: "Show password",
+      hidePassword: "Hide password",
     },
     exam: {
       timer: "Timer",
@@ -367,6 +373,10 @@
       retryLoading: "Qayta yuklash",
       minutesSimulation: "{value} daqiqalik session",
       openPractice: "Practice sahifasini ochish",
+      yes: "Ha",
+      no: "Yo'q",
+      logoutConfirmTitle: "Rostdan ham akkauntdan chiqmoqchimisiz?",
+      logoutConfirmDescription: "Joriy sessiyangiz yopiladi va davom etish uchun qayta kirishingiz kerak bo'ladi.",
     },
     header: { quickControls: "Tezkor boshqaruvlar" },
     sidebar: {
@@ -497,6 +507,8 @@
       passwordTooShort: "Parol kamida 6 ta belgidan iborat bo'lishi kerak.",
       namePlaceholder: "Aziza Karimova",
       emailPlaceholder: "you@example.com",
+      showPassword: "Parolni ko'rsatish",
+      hidePassword: "Parolni yashirish",
     },
     exam: {
       timer: "Vaqt",

@@ -61,7 +61,7 @@ export function ExamProvider({ children }) {
   const [leaderboard, setLeaderboard] = useState(getLeaderboard());
   const [userResults, setUserResults] = useState([]);
   const [questionFeed, setQuestionFeed] = useState({});
-  const [questionFeedMeta, setQuestionFeedMeta] = useState({ provider: "START O'quv Markazi", updatedAt: null });
+  const [questionFeedMeta, setQuestionFeedMeta] = useState({ provider: "O'quv Markazi", updatedAt: null });
   const [questionFeedStatus, setQuestionFeedStatus] = useState("loading");
   const [questionFeedError, setQuestionFeedError] = useState("");
 

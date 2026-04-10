@@ -1,4 +1,4 @@
-const DEFAULT_PROVIDER_NAME = "START O'quv Markazi";
+const DEFAULT_PROVIDER_NAME = "O'quv Markazi";
 const CATEGORY_ENDPOINTS = {
   "milliy-sertifikat": "/data/questions/milliy-sertifikat.json",
   ielts: "/data/questions/ielts.json",

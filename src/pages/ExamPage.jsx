@@ -421,6 +421,14 @@ export default function ExamPage() {
     setDialogMode(isComplete ? "summary" : "incomplete");
   }
 
+  function goToPreviousQuestion() {
+    setCurrentIndex((current) => Math.max(current - 1, 0));
+  }
+
+  function goToNextQuestion() {
+    setCurrentIndex((current) => Math.min(current + 1, questions.length - 1));
+  }
+
   if (isTimeoutVisible) {
     return (
       <PageTransition>
@@ -517,25 +525,40 @@ export default function ExamPage() {
                 onSelect={(choice) => setAnswers((current) => ({ ...current, [currentQuestion.id]: choice }))}
               />
             </AnimatePresence>
-            <div className="grid gap-3 text-sm text-muted-foreground min-[420px]:grid-cols-3">
-              <div className="rounded-[24px] bg-white/45 p-4 dark:bg-slate-900/50">
-                <p>{t("exam.currentQuestionTime")}</p>
-                <p className="mt-2 font-display text-2xl font-semibold text-foreground">{formatDuration(currentQuestionTime)}</p>
-              </div>
-              <div className="rounded-[24px] bg-white/45 p-4 dark:bg-slate-900/50">
-                <p>{t("exam.averagePace")}</p>
-                <p className="mt-2 font-display text-2xl font-semibold text-foreground">{formatDuration(averageQuestionTime)}</p>
-              </div>
-              <div className="rounded-[24px] bg-white/45 p-4 dark:bg-slate-900/50">
-                <p>{t("exam.savedState")}</p>
-                <p className="mt-2 font-display text-xl font-semibold text-foreground">{getSaveStatus(lastSavedAt, t)}</p>
-              </div>
+            <div className="flex flex-col gap-3 md:hidden">
+              <Button variant="secondary" className="w-full" onClick={goToPreviousQuestion} disabled={currentIndex === 0}>
+                <ArrowLeft className="h-4 w-4" />
+                {t("exam.previous")}
+              </Button>
+              {shouldPromoteFinish ? (
+                <>
+                  <Button className="w-full" onClick={handleSubmitAttempt}>
+                    {t("exam.submit")}
+                  </Button>
+                  {!isLastQuestion ? (
+                    <Button variant="secondary" className="w-full" onClick={goToNextQuestion}>
+                      {t("exam.next")}
+                      <ArrowRight className="h-4 w-4" />
+                    </Button>
+                  ) : null}
+                </>
+              ) : (
+                <>
+                  <Button variant="secondary" className="w-full" onClick={handleSubmitAttempt}>
+                    {t("exam.submit")}
+                  </Button>
+                  <Button className="w-full" onClick={goToNextQuestion}>
+                    {t("exam.next")}
+                    <ArrowRight className="h-4 w-4" />
+                  </Button>
+                </>
+              )}
             </div>
-            <div className="flex flex-col gap-3">
+            <div className="hidden flex-col gap-3 md:flex">
               <Button
                 variant="secondary"
                 className="w-full min-[420px]:w-auto"
-                onClick={() => setCurrentIndex((current) => Math.max(current - 1, 0))}
+                onClick={goToPreviousQuestion}
                 disabled={currentIndex === 0}
               >
                 <ArrowLeft className="h-4 w-4" />
@@ -551,7 +574,7 @@ export default function ExamPage() {
                       <Button
                         variant="secondary"
                         className="w-full min-[420px]:w-auto"
-                        onClick={() => setCurrentIndex((current) => Math.min(current + 1, questions.length - 1))}
+                        onClick={goToNextQuestion}
                       >
                         {t("exam.next")}
                         <ArrowRight className="h-4 w-4" />
@@ -565,13 +588,27 @@ export default function ExamPage() {
                     </Button>
                     <Button
                       className="w-full min-[420px]:w-auto"
-                      onClick={() => setCurrentIndex((current) => Math.min(current + 1, questions.length - 1))}
+                      onClick={goToNextQuestion}
                     >
                       {t("exam.next")}
                       <ArrowRight className="h-4 w-4" />
                     </Button>
                   </>
                 )}
+              </div>
+            </div>
+            <div className="hidden gap-3 text-sm text-muted-foreground md:grid min-[420px]:grid-cols-3">
+              <div className="rounded-[24px] bg-white/45 p-4 dark:bg-slate-900/50">
+                <p>{t("exam.currentQuestionTime")}</p>
+                <p className="mt-2 font-display text-2xl font-semibold text-foreground">{formatDuration(currentQuestionTime)}</p>
+              </div>
+              <div className="rounded-[24px] bg-white/45 p-4 dark:bg-slate-900/50">
+                <p>{t("exam.averagePace")}</p>
+                <p className="mt-2 font-display text-2xl font-semibold text-foreground">{formatDuration(averageQuestionTime)}</p>
+              </div>
+              <div className="rounded-[24px] bg-white/45 p-4 dark:bg-slate-900/50">
+                <p>{t("exam.savedState")}</p>
+                <p className="mt-2 font-display text-xl font-semibold text-foreground">{getSaveStatus(lastSavedAt, t)}</p>
               </div>
             </div>
           </CardContent>

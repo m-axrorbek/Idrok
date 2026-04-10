@@ -15,7 +15,7 @@ const SheetOverlay = React.forwardRef(({ className, ...props }, ref) => (
 SheetOverlay.displayName = DialogPrimitive.Overlay.displayName;
 
 const sheetVariants = cva(
-  "fixed z-50 gap-4 border border-white/20 bg-white/85 p-6 shadow-soft backdrop-blur-xl transition ease-in-out dark:border-white/10 dark:bg-slate-950/85",
+  "fixed z-50 gap-4 border border-white/20 bg-white/85 p-6 text-foreground shadow-soft backdrop-blur-xl transition ease-in-out dark:border-white/10 dark:bg-slate-950/85",
   {
     variants: {
       side: {
