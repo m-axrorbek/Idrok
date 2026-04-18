@@ -1,5 +1,5 @@
 import { useMemo, useState } from "react";
-import { Link, useLocation } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { ChevronDown, Home, LogOut, Menu, UserCircle2 } from "lucide-react";
 import useAuth from "@/hooks/useAuth";
 import useLanguage from "@/hooks/useLanguage";
@@ -22,6 +22,7 @@ import { SidebarNavigation } from "@/components/layout/AppSidebar";
 
 export default function DashboardHeader() {
   const location = useLocation();
+  const navigate = useNavigate();
   const { currentUser, logout } = useAuth();
   const { t } = useLanguage();
   const [isProfileOpen, setIsProfileOpen] = useState(false);
@@ -63,6 +64,13 @@ export default function DashboardHeader() {
   const confirmLogout = () => {
     setIsLogoutConfirmOpen(false);
     logout();
+    navigate("/login", {
+      replace: true,
+      state: {
+        clearLoginForm: Date.now(),
+        from: "/dashboard",
+      },
+    });
   };
 
   return (
@@ -77,7 +85,7 @@ export default function DashboardHeader() {
             </SheetTrigger>
             <SheetContent side="left" className="w-[min(88vw,20rem)] rounded-r-[28px] p-5 min-[360px]:rounded-r-[32px]">
               <SheetHeader>
-                <SheetTitle>BilimScore</SheetTitle>
+                <SheetTitle>Idrok</SheetTitle>
               </SheetHeader>
               <div className="mt-6">
                 <SidebarNavigation onNavigate={() => setIsMenuOpen(false)} />

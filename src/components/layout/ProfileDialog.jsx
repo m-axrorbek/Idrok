@@ -73,7 +73,7 @@ export default function ProfileDialog({ open, onOpenChange, onRequestLogout }) {
       return profileForm.avatar;
     }
 
-    return getDefaultAvatarForName(profileForm.name || currentUser?.name || "BilimScore Student");
+    return getDefaultAvatarForName(profileForm.name || currentUser?.name || "Idrok Student");
   }, [currentUser?.name, profileForm.avatar, profileForm.avatarMode, profileForm.name]);
 
   if (!currentUser) {

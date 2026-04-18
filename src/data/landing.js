@@ -16,7 +16,7 @@ export const featureItems = [
 export const testimonials = [
   {
     name: "Malika, IELTS learner",
-    quote: "BilimScore makes short practice sessions feel rewarding. I always know what to improve next.",
+    quote: "Idrok makes short practice sessions feel rewarding. I always know what to improve next.",
   },
   {
     name: "Jahongir, CEFR prep",

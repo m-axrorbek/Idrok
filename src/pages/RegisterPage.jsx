@@ -1,4 +1,4 @@
-﻿import { useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { Link, Navigate, useNavigate } from "react-router-dom";
 import { Eye, EyeOff, Sparkles, Upload } from "lucide-react";
 import useAuth from "@/hooks/useAuth";
@@ -25,7 +25,7 @@ export default function RegisterPage() {
   const [isPasswordVisible, setIsPasswordVisible] = useState(false);
 
   const avatarPreview = useMemo(
-    () => formState.avatar || getDefaultAvatarForName(formState.name || "BilimScore Student"),
+    () => formState.avatar || getDefaultAvatarForName(formState.name || "Idrok Student"),
     [formState.avatar, formState.name]
   );
 
@@ -93,7 +93,7 @@ export default function RegisterPage() {
               <Sparkles className="h-5 w-5" />
             </div>
             <div>
-              <p className="font-display text-lg font-semibold">BilimScore</p>
+              <p className="font-display text-lg font-semibold">Idrok</p>
               <p className="text-xs text-muted-foreground">{t("auth.studentPlatform")}</p>
             </div>
           </Link>
@@ -115,7 +115,7 @@ export default function RegisterPage() {
                   <div className="flex flex-col items-center gap-4 min-[420px]:flex-row">
                     <Avatar className="h-20 w-20 border-2 border-white/45 min-[420px]:h-24 min-[420px]:w-24">
                       <AvatarImage src={avatarPreview} alt={formState.name || t("auth.avatarPreview")} />
-                      <AvatarFallback>{getInitials(formState.name || "BilimScore")}</AvatarFallback>
+                      <AvatarFallback>{getInitials(formState.name || "Idrok")}</AvatarFallback>
                     </Avatar>
                     <div className="min-w-0 flex-1 text-center min-[420px]:text-left">
                       <p className="font-medium">{t("auth.avatarPreview")}</p>

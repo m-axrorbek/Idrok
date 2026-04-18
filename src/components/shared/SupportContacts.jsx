@@ -7,6 +7,7 @@ import { Card, CardContent } from "@/components/ui/card";
 
 export default function SupportContacts({ compact = false }) {
   const { t } = useLanguage();
+  const isSingleContact = supportContacts.length === 1;
 
   return (
     <Card className="overflow-hidden rounded-[28px] border-white/30 bg-gradient-to-br from-sky-500/12 via-indigo-500/12 to-purple-500/12 min-[360px]:rounded-[36px]">
@@ -31,7 +32,7 @@ export default function SupportContacts({ compact = false }) {
             ) : null}
           </div>
 
-          <div className="grid w-full gap-3 lg:max-w-[40rem] lg:grid-cols-2">
+          <div className={`grid w-full gap-3 ${isSingleContact ? "lg:max-w-[20rem] lg:grid-cols-1" : "lg:max-w-[40rem] lg:grid-cols-2"}`}>
             {supportContacts.map((contact, index) => (
               <motion.div
                 key={contact.id}

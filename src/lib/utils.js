@@ -1,4 +1,4 @@
-﻿import { clsx } from "clsx";
+import { clsx } from "clsx";
 import { twMerge } from "tailwind-merge";
 
 export function cn(...inputs) {
@@ -9,7 +9,7 @@ export function generateId(prefix = "id") {
   return `${prefix}-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
 }
 
-export function getInitials(name = "BilimScore User") {
+export function getInitials(name = "Idrok User") {
   return name
     .split(" ")
     .filter(Boolean)

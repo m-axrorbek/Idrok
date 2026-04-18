@@ -1,16 +1,30 @@
-﻿import { generateId } from "@/lib/utils";
+import { generateId } from "@/lib/utils";
 import { translations } from "@/data/translations";
 
 export const STORAGE_KEYS = {
-  users: "bilimscore_users",
-  currentUser: "bilimscore_current_user",
-  results: "bilimscore_results",
-  theme: "bilimscore_theme",
-  language: "bilimscore_language",
-  latestResult: "bilimscore_latest_result",
-  mockLeaderboard: "bilimscore_mock_leaderboard",
-  questionHistory: "bilimscore_question_history",
-  activeExamSessions: "bilimscore_active_exam_sessions",
+  users: "idrok_users",
+  currentUser: "idrok_current_user",
+  results: "idrok_results",
+  theme: "idrok_theme",
+  language: "idrok_language",
+  latestResult: "idrok_latest_result",
+  mockLeaderboard: "idrok_mock_leaderboard",
+  questionHistory: "idrok_question_history",
+  activeExamSessions: "idrok_active_exam_sessions",
+};
+
+const LEGACY_STORAGE_PREFIX = ["bilim", "score"].join("");
+
+const LEGACY_STORAGE_KEYS = {
+  users: `${LEGACY_STORAGE_PREFIX}_users`,
+  currentUser: `${LEGACY_STORAGE_PREFIX}_current_user`,
+  results: `${LEGACY_STORAGE_PREFIX}_results`,
+  theme: `${LEGACY_STORAGE_PREFIX}_theme`,
+  language: `${LEGACY_STORAGE_PREFIX}_language`,
+  latestResult: `${LEGACY_STORAGE_PREFIX}_latest_result`,
+  mockLeaderboard: `${LEGACY_STORAGE_PREFIX}_mock_leaderboard`,
+  questionHistory: `${LEGACY_STORAGE_PREFIX}_question_history`,
+  activeExamSessions: `${LEGACY_STORAGE_PREFIX}_active_exam_sessions`,
 };
 
 const DEMO_USER_IDS = new Set([
@@ -22,8 +36,8 @@ const DEMO_USER_IDS = new Set([
 ]);
 
 const DEMO_EMAILS = new Set([
-  "student@bilimscore.uz",
-  "teacher@bilimscore.uz",
+  "student@idrok.uz",
+  "teacher@idrok.uz",
   "madina@example.com",
   "rustam@example.com",
   "sevara@example.com",
@@ -51,6 +65,17 @@ function readStorage(key, fallback) {
 
 function writeStorage(key, value) {
   window.localStorage.setItem(key, JSON.stringify(value));
+}
+
+function migrateLegacyStorage() {
+  Object.entries(STORAGE_KEYS).forEach(([name, key]) => {
+    const legacyKey = LEGACY_STORAGE_KEYS[name];
+    const legacyValue = legacyKey ? window.localStorage.getItem(legacyKey) : null;
+
+    if (window.localStorage.getItem(key) === null && legacyValue !== null) {
+      window.localStorage.setItem(key, legacyValue);
+    }
+  });
 }
 
 function getTranslationValue(language, path) {
@@ -127,8 +152,8 @@ export function isLikelyFemaleProfile(name = "") {
   return getLastName(name).toLowerCase().endsWith("a");
 }
 
-export function getDefaultAvatarForName(name = "BilimScore Student") {
-  const cleanName = name.trim() || "BilimScore Student";
+export function getDefaultAvatarForName(name = "Idrok Student") {
+  const cleanName = name.trim() || "Idrok Student";
   const style = isLikelyFemaleProfile(cleanName) ? "lorelei" : "adventurer-neutral";
   return `https://api.dicebear.com/9.x/${style}/svg?seed=${encodeURIComponent(cleanName)}`;
 }
@@ -232,6 +257,8 @@ function removeDemoContent() {
 }
 
 export function initializeStorage() {
+  migrateLegacyStorage();
+
   if (!window.localStorage.getItem(STORAGE_KEYS.users)) {
     writeStorage(STORAGE_KEYS.users, []);
   }
@@ -568,6 +595,3 @@ export function clearActiveExamSession(userId, category) {
   delete nextStore[userId];
   writeStorage(STORAGE_KEYS.activeExamSessions, nextStore);
 }
-
-
-

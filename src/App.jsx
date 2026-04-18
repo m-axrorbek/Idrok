@@ -24,7 +24,7 @@ function RouteFallback() {
     <div className="mx-auto flex min-h-screen w-full max-w-3xl items-center justify-center px-4 py-10">
       <Card className="w-full rounded-[28px] min-[360px]:rounded-[32px]">
         <CardContent className="p-8 text-center min-[360px]:p-10">
-          <p className="text-xs uppercase tracking-[0.3em] text-primary/80">BilimScore</p>
+          <p className="text-xs uppercase tracking-[0.3em] text-primary/80">Idrok</p>
           <h2 className="mt-4 font-display text-3xl font-semibold">{t("common.loadingRouteTitle")}</h2>
           <p className="mt-3 text-muted-foreground">{t("common.loadingRouteDescription")}</p>
         </CardContent>

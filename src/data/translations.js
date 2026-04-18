@@ -1,7 +1,7 @@
-﻿export const translations = {
+export const translations = {
   en: {
     common: {
-      brand: "BilimScore",
+      brand: "Idrok",
       brandTagline: "Premium prep flow",
       dashboard: "Dashboard",
       practice: "Practice",
@@ -56,10 +56,10 @@
       examsTitle: "Train with the exams that matter most.",
       examsDescription: "Move between certification paths and focused practice without leaving the same polished flow.",
       statsTitle: "Momentum you can actually see.",
-      statsDescription: "Progress should feel alive. BilimScore turns scores, streaks, and study habits into a dashboard worth returning to.",
+      statsDescription: "Progress should feel alive. Idrok turns scores, streaks, and study habits into a dashboard worth returning to.",
       testimonialsTitle: "Students keep returning because progress feels visible.",
       testimonialsDescription: "The experience stays light, motivating, and clear enough that students want to keep using it.",
-      footerCopy: "BilimScore turns preparation into a rhythm you want to keep.",
+      footerCopy: "Idrok turns preparation into a rhythm you want to keep.",
       whySticky: "Why it feels sticky",
       examTracks: "Exam tracks",
       visibleMomentum: "Visible momentum",
@@ -91,7 +91,7 @@
         { title: "Actionable analytics", description: "Review weak topics, pacing, and answer-level feedback right after each attempt." },
       ],
       testimonials: [
-        { name: "Malika, IELTS learner", quote: "BilimScore makes short practice sessions feel rewarding. I always know what to improve next." },
+        { name: "Malika, IELTS learner", quote: "Idrok makes short practice sessions feel rewarding. I always know what to improve next." },
         { name: "Jahongir, CEFR prep", quote: "The dashboard stays simple and keeps me focused on the next test instead of wasting time." },
         { name: "Javohir, SAT prep", quote: "The timer, motion, and feedback make this feel like a premium platform, not a basic quiz app." },
       ],
@@ -147,7 +147,7 @@
     auth: {
       loginTitle: "Welcome back",
       loginSubtitle: "Log in and continue your exam preparation from where you left off.",
-      registerTitle: "Create your BilimScore account",
+      registerTitle: "Create your Idrok account",
       registerSubtitle: "Register once and start tracking your progress in minutes.",
       name: "Full name",
       email: "Email",
@@ -306,7 +306,7 @@
     support: {
       badge: "Reach us",
       title: "If you have a question, contact us directly.",
-      description: "For BilimScore questions, suggestions, or partnerships, you can reach us quickly through the numbers below.",
+      description: "For Idrok questions, suggestions, or partnerships, you can reach us quickly through the numbers below.",
       trusted: "Fast contact and reliable support",
       call: "Call",
     },
@@ -342,7 +342,7 @@
   },
   uz: {
     common: {
-      brand: "BilimScore",
+      brand: "Idrok",
       brandTagline: "Premium tayyorgarlik oqimi",
       dashboard: "Dashboard",
       practice: "Practice",
@@ -395,10 +395,10 @@
       examsTitle: "Siz uchun muhim bo'lgan imtihonlar bilan tayyorlaning.",
       examsDescription: "Sertifikat yo'nalishlari va fokuslangan mashq o'rtasida bir xil qulay oqimda harakat qiling.",
       statsTitle: "Ko'rinadigan progress.",
-      statsDescription: "Progress ko'rinib turishi kerak. BilimScore ballar, odatlar va tayyorgarlik ritmini qayta ochishga arziydigan dashboardga aylantiradi.",
+      statsDescription: "Progress ko'rinib turishi kerak. Idrok ballar, odatlar va tayyorgarlik ritmini qayta ochishga arziydigan dashboardga aylantiradi.",
       testimonialsTitle: "Talabalar progress ko'rinib turgani uchun qayta keladi.",
       testimonialsDescription: "Tajriba yengil, motivatsion va aniq bo'lgani uchun undan doimiy foydalanish oson.",
-      footerCopy: "BilimScore tayyorgarlikni davom ettirishni istaydigan ritmga aylantiradi.",
+      footerCopy: "Idrok tayyorgarlikni davom ettirishni istaydigan ritmga aylantiradi.",
       whySticky: "Nega undan chiqib ketish qiyin",
       examTracks: "Imtihon yo'nalishlari",
       visibleMomentum: "Ko'rinadigan momentum",
@@ -430,7 +430,7 @@
         { title: "Amaliy analytics", description: "Har bir urinishdan keyin kuchsiz mavzular, temp va javob darajasidagi feedbackni ko'ring." },
       ],
       testimonials: [
-        { name: "Malika, IELTS tayyorgarligi", quote: "BilimScore qisqa practice sessionlarni ham foydali his qildiradi. Keyingi nimani yaxshilashni doim bilib turaman." },
+        { name: "Malika, IELTS tayyorgarligi", quote: "Idrok qisqa practice sessionlarni ham foydali his qildiradi. Keyingi nimani yaxshilashni doim bilib turaman." },
         { name: "Jahongir, CEFR tayyorgarligi", quote: "Dashboard sodda va toza. Diqqatimni behuda narsaga emas, keyingi testga qaratib turadi." },
         { name: "Javohir, SAT tayyorgarligi", quote: "Timer, animatsiya va feedback sabab bu oddiy quiz emas, premium platformadek seziladi." },
       ],
@@ -486,7 +486,7 @@
     auth: {
       loginTitle: "Xush kelibsiz",
       loginSubtitle: "Kiring va tayyorgarlikni to'xtagan joyingizdan davom ettiring.",
-      registerTitle: "BilimScore akkauntini yarating",
+      registerTitle: "Idrok akkauntini yarating",
       registerSubtitle: "Bir marta ro'yxatdan o'ting va progressni kuzatishni boshlang.",
       name: "Ism familiya",
       email: "Email",
@@ -645,7 +645,7 @@
     support: {
       badge: "Bog'lanish uchun",
       title: "Savol bo'lsa, biz bilan bevosita bog'laning.",
-      description: "BilimScore bo'yicha savollar, takliflar yoki hamkorlik uchun quyidagi raqamlar orqali tez va qulay tarzda murojaat qilishingiz mumkin.",
+      description: "Idrok bo'yicha savollar, takliflar yoki hamkorlik uchun quyidagi raqamlar orqali tez va qulay tarzda murojaat qilishingiz mumkin.",
       trusted: "Tezkor aloqa va ishonchli support",
       call: "Qo'ng'iroq",
     },

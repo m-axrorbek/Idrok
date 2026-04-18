@@ -1,4 +1,4 @@
-﻿import useLanguage from "@/hooks/useLanguage";
+import useLanguage from "@/hooks/useLanguage";
 import SupportContacts from "@/components/shared/SupportContacts";
 
 export default function SiteFooter() {
@@ -10,7 +10,7 @@ export default function SiteFooter() {
         <SupportContacts compact />
         <div className="flex flex-col gap-4 text-sm text-muted-foreground md:flex-row md:items-center md:justify-between">
           <div>
-            <p className="font-display text-base font-semibold text-foreground">BilimScore</p>
+            <p className="font-display text-base font-semibold text-foreground">Idrok</p>
             <p>{t("landing.footerDescription")}</p>
           </div>
           <p>{t("landing.footerMeta")}</p>

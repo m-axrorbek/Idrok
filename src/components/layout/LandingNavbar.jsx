@@ -1,4 +1,4 @@
-﻿import { Link } from "react-router-dom";
+import { Link } from "react-router-dom";
 import { BarChart3, BrainCircuit, GraduationCap, Menu, Sparkles } from "lucide-react";
 import useAuth from "@/hooks/useAuth";
 import useLanguage from "@/hooks/useLanguage";
@@ -24,7 +24,7 @@ function Logo() {
         <Sparkles className="h-5 w-5" />
       </div>
       <div>
-        <p className="font-display text-lg font-semibold">BilimScore</p>
+        <p className="font-display text-lg font-semibold">Idrok</p>
         <p className="text-xs text-muted-foreground">{t("landing.mvpTagline")}</p>
       </div>
     </Link>
@@ -73,7 +73,7 @@ export default function LandingNavbar() {
           </SheetTrigger>
           <SheetContent side="right" className="w-[90vw] rounded-l-[32px]">
             <SheetHeader>
-              <SheetTitle>BilimScore</SheetTitle>
+              <SheetTitle>Idrok</SheetTitle>
             </SheetHeader>
             <div className="mt-8 flex flex-col gap-3">
               {navItems.map((item) => (

@@ -1,4 +1,4 @@
-﻿import { Link, NavLink } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import { GaugeCircle, Home, Medal, Sparkles } from "lucide-react";
 import useLanguage from "@/hooks/useLanguage";
 import { Badge } from "@/components/ui/badge";
@@ -54,7 +54,7 @@ export default function AppSidebar() {
             <Sparkles className="h-5 w-5" />
           </div>
           <div>
-            <p className="font-display text-lg font-semibold">BilimScore</p>
+            <p className="font-display text-lg font-semibold">Idrok</p>
             <p className="text-xs text-muted-foreground">{t("common.brandTagline")}</p>
           </div>
         </Link>

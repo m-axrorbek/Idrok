@@ -1,5 +1,6 @@
-﻿import { useState } from "react";
+import { useState } from "react";
 import { Link, Navigate, useLocation, useNavigate } from "react-router-dom";
+import { useEffect, useRef } from "react";
 import { Eye, EyeOff, Sparkles } from "lucide-react";
 import useAuth from "@/hooks/useAuth";
 import useLanguage from "@/hooks/useLanguage";
@@ -21,6 +22,30 @@ export default function LoginPage() {
   const [error, setError] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isPasswordVisible, setIsPasswordVisible] = useState(false);
+  const formRef = useRef(null);
+
+  useEffect(() => {
+    if (!location.state?.clearLoginForm) {
+      return undefined;
+    }
+
+    const clearLoginInputs = () => {
+      setFormState({ email: "", password: "" });
+      setError("");
+      setIsSubmitting(false);
+      setIsPasswordVisible(false);
+
+      if (formRef.current) {
+        formRef.current.reset();
+        formRef.current.elements.email && (formRef.current.elements.email.value = "");
+        formRef.current.elements.password && (formRef.current.elements.password.value = "");
+      }
+    };
+
+    clearLoginInputs();
+    const timeoutId = window.setTimeout(clearLoginInputs, 50);
+    return () => window.clearTimeout(timeoutId);
+  }, [location.state?.clearLoginForm]);
 
   if (currentUser) {
     return <Navigate to="/dashboard" replace />;
@@ -58,7 +83,7 @@ export default function LoginPage() {
               <Sparkles className="h-5 w-5" />
             </div>
             <div>
-              <p className="font-display text-lg font-semibold">BilimScore</p>
+              <p className="font-display text-lg font-semibold">Idrok</p>
               <p className="text-xs text-muted-foreground">{t("auth.studentPlatform")}</p>
             </div>
           </Link>
@@ -75,10 +100,10 @@ export default function LoginPage() {
               <CardDescription>{t("auth.loginSubtitle")}</CardDescription>
             </CardHeader>
             <CardContent className="p-6 pt-2 min-[360px]:p-8 min-[360px]:pt-2">
-              <form onSubmit={handleSubmit} className="space-y-5">
+              <form ref={formRef} onSubmit={handleSubmit} className="space-y-5" autoComplete="off">
                 <div className="space-y-2">
                   <Label htmlFor="email">{t("auth.email")}</Label>
-                  <Input id="email" name="email" type="email" value={formState.email} onChange={handleChange} placeholder={t("auth.emailPlaceholder")} required />
+                  <Input id="email" name="email" type="email" value={formState.email} onChange={handleChange} placeholder={t("auth.emailPlaceholder")} autoComplete="off" required />
                 </div>
                 <div className="space-y-2">
                   <Label htmlFor="password">{t("auth.password")}</Label>
@@ -91,6 +116,7 @@ export default function LoginPage() {
                       onChange={handleChange}
                       placeholder={t("auth.enterPassword")}
                       className="pr-12"
+                      autoComplete="new-password"
                       required
                     />
                     <Button
