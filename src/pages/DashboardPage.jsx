@@ -1,4 +1,4 @@
-﻿import { useEffect, useState } from "react";
+import { useEffect, useMemo } from "react";
 import { Link } from "react-router-dom";
 import { ArrowRight, Flame, GraduationCap, Radar, Sparkles } from "lucide-react";
 import useAuth from "@/hooks/useAuth";
@@ -15,25 +15,6 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
-import { Skeleton } from "@/components/ui/skeleton";
-
-function DashboardSkeleton() {
-  return (
-    <div className="grid gap-3 min-[360px]:gap-4">
-      <Skeleton className="h-56 rounded-[28px] min-[360px]:rounded-[32px]" />
-      <div className="grid gap-3 lg:grid-cols-4 min-[360px]:gap-4">
-        <Skeleton className="h-36 rounded-[24px] min-[360px]:rounded-[28px]" />
-        <Skeleton className="h-36 rounded-[24px] min-[360px]:rounded-[28px]" />
-        <Skeleton className="h-36 rounded-[24px] min-[360px]:rounded-[28px]" />
-        <Skeleton className="h-36 rounded-[24px] min-[360px]:rounded-[28px]" />
-      </div>
-      <div className="grid gap-3 xl:grid-cols-[1.5fr_1fr] min-[360px]:gap-4">
-        <Skeleton className="h-[320px] rounded-[24px] min-[360px]:h-[360px] min-[360px]:rounded-[28px]" />
-        <Skeleton className="h-[320px] rounded-[24px] min-[360px]:h-[360px] min-[360px]:rounded-[28px]" />
-      </div>
-    </div>
-  );
-}
 
 function MetricCard({ label, value, icon: Icon, caption }) {
   return (
@@ -56,30 +37,34 @@ export default function DashboardPage() {
   const { currentUser } = useAuth();
   const { userResults, leaderboard, refreshExamData } = useExam();
   const { t, language } = useLanguage();
-  const [isLoading, setIsLoading] = useState(true);
-
   useEffect(() => {
     refreshExamData();
-    const timer = window.setTimeout(() => setIsLoading(false), 700);
-    return () => window.clearTimeout(timer);
   }, [refreshExamData]);
 
-  if (isLoading) {
-    return <DashboardSkeleton />;
-  }
+  const { totalTests, bestScore, averageScore, readiness, latestResult } = useMemo(() => {
+    const total = userResults.length;
+    const best = total ? Math.max(...userResults.map((result) => result.percentage)) : 0;
+    const average = total
+      ? Math.round(userResults.reduce((sum, result) => sum + result.percentage, 0) / total)
+      : 0;
 
-  const totalTests = userResults.length;
-  const bestScore = userResults.length ? Math.max(...userResults.map((result) => result.percentage)) : 0;
-  const averageScore = userResults.length
-    ? Math.round(userResults.reduce((total, result) => total + result.percentage, 0) / userResults.length)
-    : 0;
-  const readiness = clamp(Math.round((averageScore + bestScore) / 2) + totalTests * 3, 0, 100);
-  const performance = buildPerformanceSeries(
-    userResults,
-    t("dashboard.readyFallback"),
-    (result) => getLocalizedExamBySlug(result.category, t)?.name ?? result.category.toUpperCase()
+    return {
+      totalTests: total,
+      bestScore: best,
+      averageScore: average,
+      readiness: clamp(Math.round((average + best) / 2) + total * 3, 0, 100),
+      latestResult: userResults[0] ?? null,
+    };
+  }, [userResults]);
+
+  const performance = useMemo(
+    () => buildPerformanceSeries(
+      userResults,
+      t("dashboard.readyFallback"),
+      (result) => getLocalizedExamBySlug(result.category, t)?.name ?? result.category.toUpperCase()
+    ),
+    [t, userResults]
   );
-  const latestResult = userResults[0] ?? null;
 
   return (
     <PageTransition className="min-w-0 space-y-3 min-[360px]:space-y-4">

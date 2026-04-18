@@ -1,4 +1,5 @@
-﻿import { ArrowRight, BrainCircuit, CheckCheck, Clock3 } from "lucide-react";
+import { useMemo } from "react";
+import { ArrowRight, BrainCircuit, CheckCheck, Clock3 } from "lucide-react";
 import { Link } from "react-router-dom";
 import useExam from "@/hooks/useExam";
 import useLanguage from "@/hooks/useLanguage";
@@ -24,7 +25,10 @@ function PracticeFeature({ icon: Icon, title, description }) {
 export default function PracticePage() {
   const { examCatalog } = useExam();
   const { t } = useLanguage();
-  const localizedExamCatalog = examCatalog.map((exam) => localizeExam(exam, t));
+  const localizedExamCatalog = useMemo(
+    () => examCatalog.map((exam) => localizeExam(exam, t)),
+    [examCatalog, t]
+  );
 
   return (
     <PageTransition className="space-y-3 min-[360px]:space-y-4">

@@ -1,4 +1,4 @@
-import { createContext, useCallback, useContext, useEffect, useState } from "react";
+import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 import { useAuthContext } from "@/context/AuthContext";
 import { examCatalog, getExamBySlug } from "@/data/exams";
 import {
@@ -222,7 +222,7 @@ export function ExamProvider({ children }) {
     [currentUser]
   );
 
-  const submitExam = ({ category, answers, elapsedSeconds, questionTimings = {}, questions: providedQuestions = [] }) => {
+  const submitExam = useCallback(({ category, answers, elapsedSeconds, questionTimings = {}, questions: providedQuestions = [] }) => {
     if (!currentUser) {
       throw new Error(getLocalizedMessage("errors.noActiveSession"));
     }
@@ -258,31 +258,48 @@ export function ExamProvider({ children }) {
     setLeaderboard(getLeaderboard());
     setUserResults(getResultsByUser(currentUser.id));
     return result;
-  };
+  }, [currentUser, getQuestionsByCategory]);
+
+  const contextValue = useMemo(() => ({
+    examCatalog,
+    latestResult,
+    leaderboard,
+    userResults,
+    questionFeedMeta,
+    questionFeedStatus,
+    questionFeedError,
+    getExamBySlug,
+    getQuestionPoolByCategory,
+    startExamSession,
+    getQuestionsByCategory,
+    getResultQuestions,
+    getStoredExamSessionProgress,
+    saveExamSessionProgress,
+    clearExamSessionProgress,
+    refreshExamData,
+    refreshQuestionFeed,
+    submitExam,
+  }), [
+    latestResult,
+    leaderboard,
+    userResults,
+    questionFeedMeta,
+    questionFeedStatus,
+    questionFeedError,
+    getQuestionPoolByCategory,
+    startExamSession,
+    getQuestionsByCategory,
+    getResultQuestions,
+    getStoredExamSessionProgress,
+    saveExamSessionProgress,
+    clearExamSessionProgress,
+    refreshExamData,
+    refreshQuestionFeed,
+    submitExam,
+  ]);
 
   return (
-    <ExamContext.Provider
-      value={{
-        examCatalog,
-        latestResult,
-        leaderboard,
-        userResults,
-        questionFeedMeta,
-        questionFeedStatus,
-        questionFeedError,
-        getExamBySlug,
-        getQuestionPoolByCategory,
-        startExamSession,
-        getQuestionsByCategory,
-        getResultQuestions,
-        getStoredExamSessionProgress,
-        saveExamSessionProgress,
-        clearExamSessionProgress,
-        refreshExamData,
-        refreshQuestionFeed,
-        submitExam,
-      }}
-    >
+    <ExamContext.Provider value={contextValue}>
       {children}
     </ExamContext.Provider>
   );

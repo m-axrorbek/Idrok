@@ -1,4 +1,4 @@
-﻿import { useMemo } from "react";
+import { useMemo } from "react";
 import { ArcElement, Chart as ChartJS, Legend, Tooltip } from "chart.js";
 import { Doughnut } from "react-chartjs-2";
 import { Link, useLocation } from "react-router-dom";
@@ -110,25 +110,56 @@ export default function ResultsPage() {
   const strengths = topicStats.length
     ? [...topicStats].sort((left, right) => right.accuracy - left.accuracy).slice(0, 3).map((stat) => stat.topic)
     : allTopics.filter((topic) => !weakTopics.includes(topic)).slice(0, 3);
-  const performance = buildPerformanceSeries(
-    userResults,
-    exam?.name ?? t("dashboard.readyFallback"),
-    (entry) => getLocalizedExamBySlug(entry.category, t)?.name ?? entry.category.toUpperCase()
+  const performance = useMemo(
+    () => buildPerformanceSeries(
+      userResults,
+      exam?.name ?? t("dashboard.readyFallback"),
+      (entry) => getLocalizedExamBySlug(entry.category, t)?.name ?? entry.category.toUpperCase()
+    ),
+    [exam?.name, t, userResults]
   );
   const isDark = theme === "dark";
-  const chartData = {
-    labels: [t("results.correct"), t("results.wrong")],
-    datasets: [
-      {
-        data: [result?.correct ?? 0, result?.wrong ?? 0],
-        backgroundColor: ["rgba(34, 197, 94, 0.96)", "rgba(248, 113, 113, 0.94)"],
-        borderColor: ["rgba(255, 255, 255, 0.92)", "rgba(255, 255, 255, 0.92)"],
-        borderWidth: 3,
-        hoverOffset: 12,
-        spacing: 2,
+  const chartData = useMemo(
+    () => ({
+      labels: [t("results.correct"), t("results.wrong")],
+      datasets: [
+        {
+          data: [result?.correct ?? 0, result?.wrong ?? 0],
+          backgroundColor: ["rgba(34, 197, 94, 0.96)", "rgba(248, 113, 113, 0.94)"],
+          borderColor: ["rgba(255, 255, 255, 0.92)", "rgba(255, 255, 255, 0.92)"],
+          borderWidth: 3,
+          hoverOffset: 12,
+          spacing: 2,
+        },
+      ],
+    }),
+    [result?.correct, result?.wrong, t]
+  );
+  const doughnutOptions = useMemo(
+    () => ({
+      responsive: true,
+      cutout: "66%",
+      plugins: {
+        legend: {
+          position: "bottom",
+          labels: {
+            color: "white",
+            usePointStyle: true,
+            pointStyle: "circle",
+            padding: 18,
+          },
+        },
+        tooltip: {
+          backgroundColor: isDark ? "rgba(15, 23, 42, 0.96)" : "rgba(255, 255, 255, 0.96)",
+          titleColor: isDark ? "rgba(248, 250, 252, 1)" : "rgba(15, 23, 42, 1)",
+          bodyColor: isDark ? "rgba(226, 232, 240, 1)" : "rgba(51, 65, 85, 1)",
+          borderColor: "rgba(255, 255, 255, 0.18)",
+          borderWidth: 1,
+        },
       },
-    ],
-  };
+    }),
+    [isDark]
+  );
   const totalTrackedSeconds = result?.totalTrackedSeconds || result?.elapsedSeconds || 0;
   const averageSecondsPerQuestion = result?.averageSecondsPerQuestion || (result?.questionCount ? Math.round(totalTrackedSeconds / result.questionCount) : 0);
   const focusTopic = topicStats[0]?.topic ?? weakTopics[0] ?? t("results.balancedReview");
@@ -208,31 +239,7 @@ export default function ResultsPage() {
           </div>
           <div className="mx-auto w-full max-w-[260px] rounded-[28px] bg-white/10 p-4 backdrop-blur-sm min-[360px]:rounded-[32px] min-[360px]:p-5">
             <div className="h-[220px] min-[360px]:h-[260px]">
-              <Doughnut
-                data={chartData}
-                options={{
-                  responsive: true,
-                  cutout: "66%",
-                  plugins: {
-                    legend: {
-                      position: "bottom",
-                      labels: {
-                        color: "white",
-                        usePointStyle: true,
-                        pointStyle: "circle",
-                        padding: 18,
-                      },
-                    },
-                    tooltip: {
-                      backgroundColor: isDark ? "rgba(15, 23, 42, 0.96)" : "rgba(255, 255, 255, 0.96)",
-                      titleColor: isDark ? "rgba(248, 250, 252, 1)" : "rgba(15, 23, 42, 1)",
-                      bodyColor: isDark ? "rgba(226, 232, 240, 1)" : "rgba(51, 65, 85, 1)",
-                      borderColor: "rgba(255, 255, 255, 0.18)",
-                      borderWidth: 1,
-                    },
-                  },
-                }}
-              />
+              <Doughnut data={chartData} options={doughnutOptions} />
             </div>
             <div className="mt-4 grid gap-2">
               <div className="flex items-center justify-between rounded-2xl bg-white/12 px-3 py-2 text-sm text-white/90">
